@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:15:04Z",
+ "generated": "2026-12-13T11:44:28Z",
  "rows": [
   {
    "start_cash": 200,
@@ -10,7 +10,7 @@
    "trades": 123,
    "fees_paid_eur": 123.0,
    "max_drawdown_pct": -49.58,
-   "hold_all_pct": 32.13
+   "hold_all_pct": 33.16
   },
   {
    "start_cash": 200,
@@ -21,7 +21,7 @@
    "trades": 66,
    "fees_paid_eur": 198.0,
    "max_drawdown_pct": -88.84,
-   "hold_all_pct": 32.13
+   "hold_all_pct": 33.16
   },
   {
    "start_cash": 200,
@@ -32,7 +32,7 @@
    "trades": 71,
    "fees_paid_eur": 71.0,
    "max_drawdown_pct": -41.85,
-   "hold_all_pct": 32.13
+   "hold_all_pct": 33.16
   },
   {
    "start_cash": 200,
@@ -43,7 +43,7 @@
    "trades": 73,
    "fees_paid_eur": 219.0,
    "max_drawdown_pct": -82.27,
-   "hold_all_pct": 32.13
+   "hold_all_pct": 33.16
   }
  ],
  "note": "Same rules and same year, replayed with a small account. The minimum fee is charged on every buy and every sell."

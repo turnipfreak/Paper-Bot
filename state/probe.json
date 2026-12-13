@@ -1,0 +1,106 @@
+{
+ "SLVR.DE": {
+  "days": 253,
+  "last": 30.485,
+  "last_date": "2026-12-11",
+  "currency": "EUR",
+  "exchange": "GER",
+  "name": "Global X Silver Miners UCITS ETF USD Acc"
+ },
+ "SILV.L": {
+  "days": 254,
+  "last": 32.89,
+  "last_date": "2026-12-11",
+  "currency": "USD",
+  "exchange": "LSE",
+  "name": "Global X Silver Miners UCITS ETF USD Acc"
+ },
+ "SILV.MI": {
+  "days": 253,
+  "last": 30.48,
+  "last_date": "2026-12-11",
+  "currency": "EUR",
+  "exchange": "MIL",
+  "name": "Global X Silver Miners UCITS ETF USD Acc"
+ },
+ "PHAG.DE": {
+  "days": 0,
+  "last": null,
+  "last_date": null,
+  "name": null
+ },
+ "VZLC.DE": {
+  "days": 0,
+  "last": null,
+  "last_date": null,
+  "name": null
+ },
+ "PPFB.DE": {
+  "days": 253,
+  "last": 66.725,
+  "last_date": "2026-12-11",
+  "currency": "EUR",
+  "exchange": "GER",
+  "name": "iShares Physical Gold ETC"
+ },
+ "XAD5.DE": {
+  "days": 253,
+  "last": 329.32,
+  "last_date": "2026-12-11",
+  "currency": "EUR",
+  "exchange": "GER",
+  "name": "Xtrackers Physical Gold ETC (EUR)"
+ },
+ "SSLN.L": {
+  "days": 254,
+  "last": 3191.0,
+  "last_date": "2026-12-11",
+  "currency": "GBp",
+  "exchange": "LSE",
+  "name": "iShares Physical Silver ETC"
+ },
+ "PHAG.L": {
+  "days": 254,
+  "last": 39.35,
+  "last_date": "2026-12-11",
+  "currency": "USD",
+  "exchange": "LSE",
+  "name": "WisdomTree Physical Silver"
+ },
+ "PHAG.AS": {
+  "days": 255,
+  "last": 36.435,
+  "last_date": "2026-12-11",
+  "currency": "EUR",
+  "exchange": "AMS",
+  "name": "WisdomTree Physical Silver"
+ },
+ "OD7F.DE": {
+  "days": 0,
+  "last": null,
+  "last_date": null,
+  "name": null
+ },
+ "BRNT.L": {
+  "days": 254,
+  "last": 89.68,
+  "last_date": "2026-12-11",
+  "currency": "USD",
+  "exchange": "LSE",
+  "name": "WisdomTree Brent Crude Oil"
+ },
+ "BRNT.MI": {
+  "days": 253,
+  "last": 83.15,
+  "last_date": "2026-12-11",
+  "currency": "EUR",
+  "exchange": "MIL",
+  "name": "WisdomTree Brent Crude Oil"
+ },
+ "OD7F.F": {
+  "days": 0,
+  "last": null,
+  "last_date": null,
+  "name": null
+ }
+}

@@ -307,7 +307,7 @@ feeds:
 
   # ---------------- added 13 Dec: currency specialists ----------------
   - name: TradingView (euro & dollar news)
-    url: https://news.google.com/rss/search?q=site:tradingview.com+EUR%2FUSD+OR+EURUSD+OR+%22euro%22+OR+%22dollar+index%22+OR+GBP%2FEUR+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
+    url: https://news.google.com/rss/search?q=site:tradingview.com/news+EUR%2FUSD+OR+EURUSD+OR+%22euro%22+OR+%22dollar+index%22+OR+GBP%2FEUR+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
     assets: [eurusd, gbpeur, dollar_index]
     trust: 1
     match_topic: true

@@ -194,7 +194,12 @@ feeds:
     trust: 0.5
 
   - name: The Market Sniper (Francis Hunt, YouTube)
-    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCIGYZT06DvNHSY1zrwuFkAw
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A
+    assets: [silver, silver_miners, gold, dollar_index]
+    trust: 0.5
+
+  - name: Francis Hunt interviews (via Google News)
+    url: https://news.google.com/rss/search?q=%22Francis+Hunt%22+gold+OR+silver+OR+%22market+sniper%22&hl=en-GB&gl=GB&ceid=GB:en
     assets: [silver, silver_miners, gold, dollar_index]
     trust: 0.5
 

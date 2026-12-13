@@ -1,13 +1,171 @@
 {
- "generated": "2026-12-13T13:32:09Z",
- "headlines_total": 533,
- "price_points": 293,
+ "generated": "2026-12-13T15:17:56Z",
+ "headlines_total": 569,
+ "price_points": 313,
  "collecting_since": "2026-12-13T10:09:11Z",
  "min_sample": 20,
  "windows": {
   "1h": {
-   "by_source": [],
-   "by_asset": []
+   "by_source": [
+    {
+     "name": "RISK - crypto hacks & exploits",
+     "checked": 24,
+     "flat": 0,
+     "hit_rate": 16.7,
+     "avg_after_good": null,
+     "avg_after_bad": 0.144,
+     "avg_after_neutral": null,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 24,
+     "too_early": false
+    },
+    {
+     "name": "Cointelegraph",
+     "checked": 1,
+     "flat": 0,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.191,
+     "avg_after_neutral": 0.204,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 1,
+     "too_early": true
+    },
+    {
+     "name": "Decrypt",
+     "checked": 9,
+     "flat": 0,
+     "hit_rate": 22.2,
+     "avg_after_good": null,
+     "avg_after_bad": 0.092,
+     "avg_after_neutral": 0.173,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 9,
+     "too_early": true
+    },
+    {
+     "name": "The Block (via Google News)",
+     "checked": 4,
+     "flat": 0,
+     "hit_rate": 25.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.027,
+     "avg_after_neutral": 0.426,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 4,
+     "too_early": true
+    },
+    {
+     "name": "Litecoin news",
+     "checked": 4,
+     "flat": 0,
+     "hit_rate": 0.0,
+     "avg_after_good": -1.465,
+     "avg_after_bad": null,
+     "avg_after_neutral": -1.459,
+     "gap": null,
+     "n_good": 4,
+     "n_bad": 0,
+     "too_early": true
+    },
+    {
+     "name": "RISK - Rekt News (hack reports, via Google News)",
+     "checked": 0,
+     "flat": 0,
+     "hit_rate": null,
+     "avg_after_good": null,
+     "avg_after_bad": null,
+     "avg_after_neutral": 0.482,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 0,
+     "too_early": true
+    },
+    {
+     "name": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+     "checked": 8,
+     "flat": 0,
+     "hit_rate": 25.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.027,
+     "avg_after_neutral": 0.169,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 8,
+     "too_early": true
+    },
+    {
+     "name": "CoinDesk (via Google News - the direct feed blocks GitHub)",
+     "checked": 2,
+     "flat": 0,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.61,
+     "avg_after_neutral": 0.222,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 2,
+     "too_early": true
+    }
+   ],
+   "by_asset": [
+    {
+     "name": "ltc",
+     "checked": 13,
+     "flat": 0,
+     "hit_rate": 69.2,
+     "avg_after_good": -1.465,
+     "avg_after_bad": -1.457,
+     "avg_after_neutral": -1.395,
+     "gap": -0.008,
+     "n_good": 4,
+     "n_bad": 9,
+     "too_early": true
+    },
+    {
+     "name": "sol",
+     "checked": 15,
+     "flat": 0,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.191,
+     "avg_after_neutral": 0.203,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 15,
+     "too_early": true
+    },
+    {
+     "name": "btc",
+     "checked": 14,
+     "flat": 0,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.611,
+     "avg_after_neutral": 0.61,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 14,
+     "too_early": true
+    },
+    {
+     "name": "eth",
+     "checked": 10,
+     "flat": 0,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.772,
+     "avg_after_neutral": 0.766,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 10,
+     "too_early": true
+    }
+   ]
   },
   "4h": {
    "by_source": [],

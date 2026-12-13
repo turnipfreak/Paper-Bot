@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T13:31:39Z",
+ "time": "2026-12-13T15:17:23Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 83.15 is below its 50-day average (90.86); 20-day change -4.1%",
-   "news_score_24h": 4.0,
+   "news_score_24h": 3.5,
    "market_open": false,
    "price": 83.15,
    "currency": "EUR"
@@ -37,7 +37,7 @@
    "name": "National Bank of Greece",
    "action": "WAIT",
    "note": "market closed - price 16.45 is above its 50-day average (16.33); 20-day change -4.7%",
-   "news_score_24h": 1.5,
+   "news_score_24h": 3.0,
    "market_open": false,
    "price": 16.45,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 53.20 is below its 50-day average (62.35); 20-day change -15.1%",
-   "news_score_24h": 0.0,
+   "news_score_24h": -2.0,
    "market_open": false,
    "price": 53.2,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,734.70 is below its 50-day average (64,333.03); 20-day change -22.0%",
+   "note": "price 48,006.53 is below its 50-day average (64,338.46); 20-day change -21.6%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 47734.6992,
+   "price": 48006.5312,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,474.02 is below its 50-day average (1,856.18); 20-day change -13.7%",
+   "note": "price 1,483.30 is below its 50-day average (1,856.37); 20-day change -13.2%",
    "news_score_24h": -2.0,
    "market_open": true,
-   "price": 1474.02,
+   "price": 1483.3,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.67 is below its 50-day average (45.80); 20-day change -4.2%",
+   "note": "price 39.74 is below its 50-day average (45.81); 20-day change -4.0%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 39.672,
+   "price": 39.74,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.38 is below its 50-day average (76.95); 20-day change -20.3%",
+   "note": "price 57.63 is below its 50-day average (76.96); 20-day change -19.9%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 57.38,
+   "price": 57.63,
    "currency": "USD"
   }
  ],
@@ -121,8 +121,8 @@
    "items": 15
   },
   "Oil & Hormuz headlines": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=brent+crude+OR+hormuz+OR+opec&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "National Bank of Greece news": {
    "ok": true,
@@ -137,8 +137,8 @@
    "items": 48
   },
   "Greek economy (Athens stock exchange)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Athens+stock+exchange%22+OR+%22Greek+banks%22&hl=en-GB&gl=GB&ceid"
+   "ok": true,
+   "items": 50
   },
   "Trends Journal (site, via Google News)": {
    "ok": true,
@@ -248,14 +248,14 @@
  "news_scores_24h": {
   "silver": -1.0,
   "silver_miners": -1.0,
-  "oil": 4.0,
-  "nbg": 1.5,
-  "motor_oil": 0.0,
+  "oil": 3.5,
+  "nbg": 3.0,
+  "motor_oil": -2.0,
   "jumbo": 0.0,
   "gold": 0.0,
-  "brent_crude": 4.0,
-  "eurusd": -0.5,
-  "gbpeur": -1.5,
+  "brent_crude": 3.5,
+  "eurusd": -3.0,
+  "gbpeur": -3.0,
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
@@ -265,5 +265,5 @@
   "sol": -6.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 3
+ "new_headlines": 36
 }

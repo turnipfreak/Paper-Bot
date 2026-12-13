@@ -89,6 +89,25 @@ assets:
     currency: USD
     trade: false
 
+  # ---- currencies: watched for information only, never traded ----
+  - id: eurusd
+    name: Euro / US dollar - info only
+    ticker: EURUSD=X
+    currency: USD
+    trade: false
+
+  - id: gbpeur
+    name: Pound / euro - info only
+    ticker: GBPEUR=X
+    currency: EUR
+    trade: false
+
+  - id: dollar_index
+    name: US dollar index - info only
+    ticker: DX-Y.NYB
+    currency: USD
+    trade: false
+
 # Benchmarks: what the bot has to beat to be worth anything.
 benchmarks:
   - id: sp500
@@ -200,6 +219,17 @@ feeds:
     assets: [nbg, motor_oil, jumbo]
     trust: 0.5
 
+  # ---------------- added 13 Dec: currencies ----------------
+  - name: Dollar & euro headlines
+    url: https://news.google.com/rss/search?q=%22dollar+index%22+OR+%22euro+dollar%22+OR+EUR%2FUSD+OR+forex&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [dollar_index, eurusd, silver, gold]
+    trust: 1
+
+  - name: Pound headlines
+    url: https://news.google.com/rss/search?q=sterling+OR+%22pound+euro%22+OR+GBP%2FEUR&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [gbpeur]
+    trust: 1
+
 # ---------------------------------------------------------------------
 #  HEADLINE WORDS
 #  Each bullish word found in a headline = +1, each bearish word = -1
@@ -232,4 +262,14 @@ keywords:
     silver_miners:
       bullish: [solar demand, safe haven, deficit, collapse, crisis, black swan]
     gold:
-      bullish: [safe haven, collapse, crisis, black swan, central bank buying]
+      bullish: [safe haven, collapse, crisis, black swan, central bank buying, weaker dollar, dollar falls, dollar slides]
+      bearish: [stronger dollar, dollar rallies, dollar surges]
+    dollar_index:
+      bullish: [rate hike, rate hikes, stronger dollar, dollar rallies, dollar surges, safe haven]
+      bearish: [rate cut, rate cuts, weaker dollar, dollar falls, dollar slides]
+    eurusd:
+      bullish: [weaker dollar, dollar falls, dollar slides, euro rises, euro gains, ecb hike]
+      bearish: [stronger dollar, dollar rallies, dollar surges, euro falls, euro slides, ecb cut]
+    gbpeur:
+      bullish: [pound rises, pound gains, sterling rises, sterling gains, boe hike]
+      bearish: [pound falls, pound slides, sterling falls, sterling slides, boe cut]

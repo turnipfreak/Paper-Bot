@@ -1,0 +1,21 @@
+{
+ "cash": 10000.0,
+ "positions": {},
+ "started": "2026-12-13T10:09:11Z",
+ "start_benchmarks": {
+  "sp500": 705.3699951171875,
+  "athens": 2539.659912109375
+ },
+ "peak": 10000,
+ "last_run": "2026-12-13T10:09:11Z",
+ "last_prices_eur": {
+  "silver": 36.4425,
+  "silver_miners": 65.2582,
+  "oil": 51.3762,
+  "nbg": 16.45,
+  "motor_oil": 53.2,
+  "jumbo": 27.28,
+  "gold": 315.7638,
+  "brent_crude": 76.9532
+ }
+}

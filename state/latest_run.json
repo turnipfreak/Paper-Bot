@@ -1,0 +1,116 @@
+{
+ "time": "2026-12-13T10:09:11Z",
+ "status": "Trading normally.",
+ "decisions": [
+  {
+   "asset": "silver",
+   "name": "Silver (iShares Silver Trust fund)",
+   "action": "WAIT",
+   "note": "market closed - price 39.32 is below its 50-day average (46.04); 20-day change -12.9%",
+   "news_score_24h": 0.0,
+   "market_open": false,
+   "price": 39.325,
+   "currency": "USD"
+  },
+  {
+   "asset": "silver_miners",
+   "name": "Silver miners (Global X Silver Miners fund)",
+   "action": "WAIT",
+   "note": "market closed - price 70.39 is below its 50-day average (75.63); 20-day change -5.7%",
+   "news_score_24h": 0.0,
+   "market_open": false,
+   "price": 70.42,
+   "currency": "USD"
+  },
+  {
+   "asset": "oil",
+   "name": "Brent oil (United States Brent Oil fund)",
+   "action": "WAIT",
+   "note": "market closed - price 55.45 is below its 50-day average (62.67); 20-day change -9.1%",
+   "news_score_24h": -1.0,
+   "market_open": false,
+   "price": 55.44,
+   "currency": "USD"
+  },
+  {
+   "asset": "nbg",
+   "name": "National Bank of Greece",
+   "action": "WAIT",
+   "note": "market closed - price 16.45 is above its 50-day average (16.34); 20-day change -4.2%",
+   "news_score_24h": 0.0,
+   "market_open": false,
+   "price": 16.45,
+   "currency": "EUR"
+  },
+  {
+   "asset": "motor_oil",
+   "name": "Motor Oil Hellas",
+   "action": "WAIT",
+   "note": "market closed - price 53.20 is below its 50-day average (62.63); 20-day change -14.3%",
+   "news_score_24h": 0.0,
+   "market_open": false,
+   "price": 53.2,
+   "currency": "EUR"
+  },
+  {
+   "asset": "jumbo",
+   "name": "Jumbo",
+   "action": "WAIT",
+   "note": "market closed - price 27.28 is above its 50-day average (26.37); 20-day change +2.2%",
+   "news_score_24h": 0.0,
+   "market_open": false,
+   "price": 27.28,
+   "currency": "EUR"
+  }
+ ],
+ "feeds": {
+  "Kitco (gold & silver)": {
+   "ok": true,
+   "items": 50
+  },
+  "Silver market headlines": {
+   "ok": true,
+   "items": 50
+  },
+  "US Federal Reserve (official)": {
+   "ok": true,
+   "items": 20
+  },
+  "OilPrice.com": {
+   "ok": true,
+   "items": 15
+  },
+  "Oil & Hormuz headlines": {
+   "ok": true,
+   "items": 50
+  },
+  "National Bank of Greece news": {
+   "ok": true,
+   "items": 50
+  },
+  "Motor Oil Hellas news": {
+   "ok": true,
+   "items": 50
+  },
+  "Jumbo news": {
+   "ok": true,
+   "items": 47
+  },
+  "Greek economy (Athens stock exchange)": {
+   "ok": true,
+   "items": 50
+  }
+ },
+ "news_scores_24h": {
+  "silver": 0.0,
+  "silver_miners": 0.0,
+  "oil": -1.0,
+  "nbg": 0.0,
+  "motor_oil": 0.0,
+  "jumbo": 0.0,
+  "gold": 0.0,
+  "brent_crude": -1.0
+ },
+ "eurusd": 1.079097867012024,
+ "new_headlines": 95
+}

@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main           # latest results, even if this run waited in the queue
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -31,5 +33,6 @@ jobs:
           git config user.email "paper-bot@users.noreply.github.com"
           git add state docs
           git diff --cached --quiet || git commit -m "Bot run $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase --quiet || true
+          # if anything else saved in the meantime, keep both - this run's files win any clash
+          git pull --rebase -X theirs --quiet
           git push

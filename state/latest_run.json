@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T12:43:13Z",
+ "time": "2026-12-13T13:31:39Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,715.41 is below its 50-day average (64,332.64); 20-day change -22.0%",
+   "note": "price 47,734.70 is below its 50-day average (64,333.03); 20-day change -22.0%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 47715.4102,
+   "price": 47734.6992,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,471.93 is below its 50-day average (1,856.14); 20-day change -13.9%",
+   "note": "price 1,474.02 is below its 50-day average (1,856.18); 20-day change -13.7%",
    "news_score_24h": -2.0,
    "market_open": true,
-   "price": 1471.9301,
+   "price": 1474.02,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 40.30 is below its 50-day average (45.82); 20-day change -2.6%",
+   "note": "price 39.67 is below its 50-day average (45.80); 20-day change -4.2%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 40.299,
+   "price": 39.672,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.52 is below its 50-day average (76.96); 20-day change -20.1%",
+   "note": "price 57.38 is below its 50-day average (76.95); 20-day change -20.3%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 57.52,
+   "price": 57.38,
    "currency": "USD"
   }
  ],
@@ -121,8 +121,8 @@
    "items": 15
   },
   "Oil & Hormuz headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=brent+crude+OR+hormuz+OR+opec&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "National Bank of Greece news": {
    "ok": true,
@@ -134,11 +134,11 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 47
+   "items": 48
   },
   "Greek economy (Athens stock exchange)": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Athens+stock+exchange%22+OR+%22Greek+banks%22&hl=en-GB&gl=GB&ceid"
   },
   "Trends Journal (site, via Google News)": {
    "ok": true,
@@ -265,5 +265,5 @@
   "sol": -6.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 32
+ "new_headlines": 3
 }

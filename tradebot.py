@@ -247,6 +247,8 @@ def fetch_headlines(feeds):
     headers = {"User-Agent": "Mozilla/5.0 (compatible; paper-trading-bot/1.0)"}
     for feed in feeds:
         name = feed["name"]
+        if "gdeltproject.org" in feed["url"]:
+            time.sleep(6)          # GDELT asks for at most one request every 5 seconds
         try:
             r = requests.get(feed["url"], headers=headers, timeout=20)
             r.raise_for_status()

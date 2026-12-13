@@ -154,6 +154,71 @@ feeds:
     assets: [nbg, motor_oil, jumbo]
     trust: 0.5
 
+  # ---------------- added 13 Dec: your picks ----------------
+  # Opinion sources with a strong, steady point of view. Trust 0.5 until
+  # the "News vs price" scorecard shows whether they actually call moves.
+  - name: Trends Journal (Gerald Celente)
+    url: https://trendsinthenews.substack.com/feed
+    assets: [silver, silver_miners, gold, oil, nbg]
+    trust: 0.5
+
+  - name: Trends Journal (site, via Google News)
+    url: https://news.google.com/rss/search?q=site:trendsjournal.com&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold, oil, nbg]
+    trust: 0.5
+
+  - name: ITM Trading (gold & silver dealer)
+    url: https://www.itmtrading.com/blog/feed/
+    assets: [silver, silver_miners, gold]
+    trust: 0.5
+
+  # ---------------- added 13 Dec: unusual sources ----------------
+  - name: Shipping attacks & UKMTO alerts
+    url: https://news.google.com/rss/search?q=UKMTO+OR+JMIC+OR+%22tanker+attacked%22+OR+%22vessel+struck%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [oil, brent_crude, motor_oil]
+    trust: 1
+
+  - name: US oil stockpile reports (EIA)
+    url: https://news.google.com/rss/search?q=EIA+crude+inventories+OR+%22crude+stocks%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [oil, brent_crude, motor_oil]
+    trust: 1
+
+  - name: European Central Bank (official)
+    url: https://www.ecb.europa.eu/rss/press.html
+    assets: [nbg, jumbo, gold]
+    trust: 1.5
+
+  - name: eKathimerini business (Greek paper, English)
+    url: https://news.google.com/rss/search?q=site:ekathimerini.com+economy+OR+banks+OR+business&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [nbg, motor_oil, jumbo]
+    trust: 1
+
+  - name: Greek News Agenda (economy)
+    url: https://www.greeknewsagenda.gr/tag/economy-development/feed/
+    assets: [nbg, motor_oil, jumbo]
+    trust: 0.5
+
+  - name: GDELT worldwide - silver
+    url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22silver+price%22+sourcelang:english&mode=artlist&format=rss&maxrecords=50&timespan=1d
+    assets: [silver, silver_miners]
+    trust: 1
+
+  - name: GDELT worldwide - oil
+    url: https://api.gdeltproject.org/api/v2/doc/doc?query=(brent+OR+%22crude+oil%22)+sourcelang:english&mode=artlist&format=rss&maxrecords=50&timespan=1d
+    assets: [oil, brent_crude, motor_oil]
+    trust: 1
+
+  - name: GDELT worldwide - Greek economy
+    url: https://api.gdeltproject.org/api/v2/doc/doc?query=(greece+OR+greek)+(banks+OR+economy+OR+%22athens+stock%22)+sourcelang:english&mode=artlist&format=rss&maxrecords=50&timespan=1d
+    assets: [nbg, motor_oil, jumbo]
+    trust: 0.5
+
+  # Crowd mood: log only (trust 0). Tests whether hype comes before tops.
+  - name: Reddit r/Wallstreetsilver (crowd mood)
+    url: https://www.reddit.com/r/Wallstreetsilver/new/.rss
+    assets: [silver, silver_miners]
+    trust: 0
+
 # ---------------------------------------------------------------------
 #  HEADLINE WORDS
 #  Each bullish word found in a headline = +1, each bearish word = -1
@@ -164,11 +229,13 @@ feeds:
 keywords:
   bullish: [surge, surges, rally, rallies, soar, soars, jumps, climbs, record high,
             beats, upgrade, upgraded, rate cut, rate cuts, shortage, deficit,
-            strong demand, profit rises, raises dividend, buyback, outperform]
+            strong demand, profit rises, raises dividend, buyback, outperform,
+            rebound, edges up]
   bearish: [plunge, plunges, slump, slumps, falls, fell, tumbles, crash, sinks,
             downgrade, downgraded, rate hike, rate hikes, oversupply, surplus,
             misses, profit warning, probe, investigation, sell-off, selloff,
-            weak demand, recession, default]
+            weak demand, recession, default, declines, retreats, slide, slides,
+            collapse, crisis, black swan]
   asset_specific:
     oil:
       bullish: [attack, attacks, blockade, supply disruption, opec cut, hormuz]
@@ -180,6 +247,8 @@ keywords:
       bullish: [rate hike, rate hikes, upgrade, investment grade]
       bearish: [rate cut, rate cuts]
     silver:
-      bullish: [solar demand, safe haven, deficit]
+      bullish: [solar demand, safe haven, deficit, collapse, crisis, black swan]
     silver_miners:
-      bullish: [solar demand, safe haven, deficit]
+      bullish: [solar demand, safe haven, deficit, collapse, crisis, black swan]
+    gold:
+      bullish: [safe haven, collapse, crisis, black swan, central bank buying]

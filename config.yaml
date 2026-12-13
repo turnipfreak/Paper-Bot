@@ -200,33 +200,6 @@ feeds:
     assets: [nbg, motor_oil, jumbo]
     trust: 0.5
 
-  - name: GDELT worldwide - silver
-    url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22silver+price%22+sourcelang:english&mode=artlist&format=rss&maxrecords=50&timespan=1d
-    assets: [silver, silver_miners]
-    trust: 1
-    every_hours: 3      # GDELT limits requests: the three GDELT feeds take turns, one per hour
-    offset: 0
-
-  - name: GDELT worldwide - oil
-    url: https://api.gdeltproject.org/api/v2/doc/doc?query=(brent+OR+%22crude+oil%22)+sourcelang:english&mode=artlist&format=rss&maxrecords=50&timespan=1d
-    assets: [oil, brent_crude, motor_oil]
-    trust: 1
-    every_hours: 3      # GDELT limits requests: the three GDELT feeds take turns, one per hour
-    offset: 1
-
-  - name: GDELT worldwide - Greek economy
-    url: https://api.gdeltproject.org/api/v2/doc/doc?query=(greece+OR+greek)+(banks+OR+economy+OR+%22athens+stock%22)+sourcelang:english&mode=artlist&format=rss&maxrecords=50&timespan=1d
-    assets: [nbg, motor_oil, jumbo]
-    trust: 0.5
-    every_hours: 3      # GDELT limits requests: the three GDELT feeds take turns, one per hour
-    offset: 2
-
-  # Crowd mood: log only (trust 0). Tests whether hype comes before tops.
-  - name: Reddit r/Silverbugs (crowd mood)
-    url: https://www.reddit.com/r/Silverbugs/new/.rss
-    assets: [silver, silver_miners]
-    trust: 0
-
 # ---------------------------------------------------------------------
 #  HEADLINE WORDS
 #  Each bullish word found in a headline = +1, each bearish word = -1

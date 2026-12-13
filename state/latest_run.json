@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T17:17:13Z",
+ "time": "2026-12-13T18:13:53Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,626.45 is below its 50-day average (64,330.86); 20-day change -22.2%",
+   "note": "price 47,913.05 is below its 50-day average (64,336.59); 20-day change -21.7%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 47626.4492,
+   "price": 47913.0508,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,469.94 is below its 50-day average (1,856.10); 20-day change -14.0%",
+   "note": "price 1,476.31 is below its 50-day average (1,856.23); 20-day change -13.6%",
    "news_score_24h": -2.0,
    "market_open": true,
-   "price": 1469.9399,
+   "price": 1476.3101,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.81 is below its 50-day average (45.81); 20-day change -3.8%",
+   "note": "price 39.78 is below its 50-day average (45.81); 20-day change -3.9%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 39.806,
+   "price": 39.775,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.52 is below its 50-day average (76.96); 20-day change -20.1%",
+   "note": "price 57.80 is below its 50-day average (76.96); 20-day change -19.7%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 57.52,
+   "price": 57.8,
    "currency": "USD"
   }
  ],
@@ -161,8 +161,8 @@
    "items": 50
   },
   "US oil stockpile reports (EIA)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=EIA+crude+inventories+OR+%22crude+stocks%22&hl=en-GB&gl=GB&ceid=GB:e"
+   "ok": true,
+   "items": 50
   },
   "European Central Bank (official)": {
    "ok": true,
@@ -265,5 +265,5 @@
   "sol": -6.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 23
+ "new_headlines": 10
 }

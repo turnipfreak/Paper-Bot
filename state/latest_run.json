@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T11:29:26Z",
+ "time": "2026-12-13T11:46:48Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.95 is below its 50-day average (45.65); 20-day change -8.7%",
-   "news_score_24h": 0.0,
+   "news_score_24h": -1.0,
    "market_open": false,
    "price": 38.95,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 30.50 is below its 50-day average (31.67); 20-day change +1.0%",
-   "news_score_24h": 0.0,
+   "news_score_24h": -1.0,
    "market_open": false,
    "price": 30.495,
    "currency": "EUR"
@@ -26,7 +26,7 @@
    "asset": "oil",
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
-   "note": "not enough price history yet",
+   "note": "market closed - price 83.15 is below its 50-day average (90.86); 20-day change -4.1%",
    "news_score_24h": 3.0,
    "market_open": false,
    "price": 83.15,
@@ -174,8 +174,8 @@
   }
  },
  "news_scores_24h": {
-  "silver": 0.0,
-  "silver_miners": 0.0,
+  "silver": -1.0,
+  "silver_miners": -1.0,
   "oil": 3.0,
   "nbg": 1.5,
   "motor_oil": -1.0,
@@ -189,5 +189,5 @@
   "gold_weekend_xaut": 0.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 10
+ "new_headlines": 4
 }

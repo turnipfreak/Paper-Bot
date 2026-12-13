@@ -210,11 +210,6 @@ feeds:
   # ---------------- added 13 Dec: your picks ----------------
   # Opinion sources with a strong, steady point of view. Trust 0.5 until
   # the "News vs price" scorecard shows whether they actually call moves.
-  - name: Trends Journal (Gerald Celente)
-    url: https://trendsinthenews.substack.com/feed
-    assets: [silver, silver_miners, gold, oil, nbg]
-    trust: 0.5
-
   - name: Trends Journal (site, via Google News)
     url: https://news.google.com/rss/search?q=site:trendsjournal.com&hl=en-GB&gl=GB&ceid=GB:en
     assets: [silver, silver_miners, gold, oil, nbg]

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T10:46:06Z",
+ "time": "2026-12-13T10:47:13Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -101,8 +101,8 @@
    "items": 50
   },
   "Trends Journal (Gerald Celente)": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://trendsinthenews.substack.com/feed"
+   "ok": true,
+   "items": 20
   },
   "Trends Journal (site, via Google News)": {
    "ok": true,
@@ -114,7 +114,8 @@
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
    "ok": true,
-   "items": 0
+   "items": 0,
+   "note": "HTTP 200, text/xml; charset=UTF-8, 712 bytes: <?xml version=\"1.0\" encoding=\"UTF-8\"?> <feed xmlns:yt=\"http://www.youtube.com/xml/schemas/2015\" xmlns:media=\"http://sear"
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,

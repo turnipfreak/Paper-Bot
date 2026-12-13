@@ -72,9 +72,7 @@ def main():
             continue
         feed = feeds_by_name[it["source"]]
         scores, hits = {}, {}
-        for aid in feed.get("assets", []):
-            if aid not in assets:
-                continue
+        for aid in tb.relevant_assets(it["title"], feed, assets):
             sc, h = tb.score_headline(it["title"], aid, cfg["keywords"])
             scores[aid], hits[aid] = sc, h
         headlines.append({

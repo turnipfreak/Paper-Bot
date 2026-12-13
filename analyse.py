@@ -66,7 +66,9 @@ def main(quiet=False):
         t0 = parse_iso(h["seen"])
         feed = feeds.get(h["source"])
         trust = feed.get("trust", 1) if feed else h.get("trust", 1)
-        targets = [a for a in (feed.get("assets", []) if feed else h["scores"].keys()) if a in asset_ids]
+        assets_by_id = {a["id"]: a for a in cfg["assets"]}
+        targets = (tb.relevant_assets(h["title"], feed, assets_by_id) if feed
+                   else [a for a in h["scores"].keys() if a in asset_ids])
         for aid in targets:
             series = prices.get(aid + "|" + ticker_of[aid])   # current ticker only
             if not series:

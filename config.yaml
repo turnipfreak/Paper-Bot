@@ -14,6 +14,7 @@ paused: false
 fees:
   commission_pct: 0.10        # broker fee per trade (% of trade size)
   spread_pct: 0.10            # gap between buy and sell price (%)
+  min_fee_eur: 1              # smallest fee the broker charges per order (matters a lot for small accounts)
 
 risk:
   max_position_pct: 16        # most of the portfolio allowed in any one asset
@@ -36,6 +37,8 @@ strategy:
 #  WHAT THE BOT WATCHES
 #  trade: true  -> the bot can buy and sell it (with fake money)
 #  trade: false -> watched for information only
+#  topics: words that show a headline is about this asset (used by feeds
+#  with match_topic: true, so e.g. an oil story never changes silver's score).
 #  To add one: copy a block, give it a new id, and set its Yahoo Finance
 #  ticker (search the name on finance.yahoo.com - the code in brackets).
 #  To remove one: delete its block, or put # in front of each line.
@@ -47,48 +50,56 @@ assets:
     ticker: PHAG.L          # same fund as PHAG.AS (Amsterdam, EUR) - Yahoo's Amsterdam history has a glitch
     currency: USD
     trade: true
+    topics: [silver, precious metals, precious metal]
 
   - id: silver_miners
     name: Silver miners (Global X Silver Miners UCITS, Xetra)
     ticker: SLVR.DE
     currency: EUR
     trade: true
+    topics: [silver, silver miners, silver miner, precious metals, miners]
 
   - id: oil
     name: Brent oil (WisdomTree Brent Crude Oil, Milan)
     ticker: BRNT.MI
     currency: EUR
     trade: true
+    topics: [oil, crude, brent, opec, hormuz, tanker, tankers, barrel, barrels]
 
   - id: nbg
     name: National Bank of Greece
     ticker: ETE.AT
     currency: EUR
     trade: true
+    topics: [national bank of greece, nbg, greek bank, greek banks, greece, greek, ecb]
 
   - id: motor_oil
     name: Motor Oil Hellas
     ticker: MOH.AT
     currency: EUR
     trade: true
+    topics: [motor oil, refinery, refiner, refiners, refining, oil]
 
   - id: jumbo
     name: Jumbo
     ticker: BELA.AT
     currency: EUR
     trade: true
+    topics: [jumbo, greek retail, greek consumer, toy retailer]
 
   - id: gold
     name: Gold (SPDR Gold fund) - info only
     ticker: GLD
     currency: USD
     trade: false
+    topics: [gold, precious metals, bullion]
 
   - id: brent_crude
     name: Brent crude futures - info only
     ticker: BZ=F
     currency: USD
     trade: false
+    topics: [oil, crude, brent, opec, hormuz, tanker, tankers, barrel, barrels]
 
   # ---- currencies: watched for information only, never traded ----
   - id: eurusd
@@ -96,18 +107,21 @@ assets:
     ticker: EURUSD=X
     currency: USD
     trade: false
+    topics: [euro, ecb, eurozone, dollar, eur/usd]
 
   - id: gbpeur
     name: Pound / euro - info only
     ticker: GBPEUR=X
     currency: EUR
     trade: false
+    topics: [pound, sterling, bank of england, boe, gbp]
 
   - id: dollar_index
     name: US dollar index - info only
     ticker: DX-Y.NYB
     currency: USD
     trade: false
+    topics: [dollar, fed, federal reserve, treasury yields, treasuries]
 
   # ---- tokenised gold: trades 24/7, so it shows gold's mood at weekends ----
   - id: gold_weekend_paxg
@@ -115,12 +129,14 @@ assets:
     ticker: PAXG-USD
     currency: USD
     trade: false
+    topics: [gold]
 
   - id: gold_weekend_xaut
     name: Tokenised gold XAUT (24/7) - info only
     ticker: XAUT-USD
     currency: USD
     trade: false
+    topics: [gold]
 
 # Benchmarks: what the bot has to beat to be worth anything.
 benchmarks:
@@ -140,6 +156,8 @@ benchmarks:
 #  search to one outlet, which is how you add sites with no RSS feed.
 #  assets: which of the ids above this feed's headlines can affect.
 #  trust:  how much this source counts (0 = log only, 1 = normal, 2 = double).
+#  match_topic (optional): true = a headline only counts for assets whose
+#  topic words it mentions. Use it for broad outlets like Reuters.
 #  every_hours (optional): only read this feed every N hours, for sources
 #  that limit how often you can ask (offset picks which hour).
 # ---------------------------------------------------------------------
@@ -253,6 +271,39 @@ feeds:
     url: https://news.google.com/rss/search?q=sterling+OR+%22pound+euro%22+OR+GBP%2FEUR&hl=en-GB&gl=GB&ceid=GB:en
     assets: [gbpeur]
     trust: 1
+
+  # ---------------- added 13 Dec: major outlets ----------------
+  # These cover everything, so match_topic: true makes each headline count
+  # only for the assets it actually mentions (see "topics" on each asset).
+  - name: Reuters
+    url: https://news.google.com/rss/search?q=site:reuters.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+OR+greek+OR+ECB+OR+dollar+OR+euro+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, nbg, jumbo, eurusd, gbpeur, dollar_index]
+    trust: 1.5
+    match_topic: true
+
+  - name: Bloomberg
+    url: https://news.google.com/rss/search?q=site:bloomberg.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+OR+greek+OR+ECB+OR+dollar+OR+euro+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, nbg, jumbo, eurusd, gbpeur, dollar_index]
+    trust: 1.5
+    match_topic: true
+
+  - name: Financial Times
+    url: https://news.google.com/rss/search?q=site:ft.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+OR+greek+OR+ECB+OR+dollar+OR+euro+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, nbg, jumbo, eurusd, gbpeur, dollar_index]
+    trust: 1
+    match_topic: true
+
+  - name: World Bank
+    url: https://news.google.com/rss/search?q=site:worldbank.org+commodity+OR+commodities+OR+oil+OR+metals+OR+gold+OR+greece+OR+%22commodity+markets%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, nbg, jumbo, eurusd, gbpeur, dollar_index]
+    trust: 1
+    match_topic: true
+
+  - name: Ground News
+    url: https://news.google.com/rss/search?q=site:ground.news+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+OR+greek+OR+ECB+OR+dollar+OR+euro+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, nbg, jumbo, eurusd, gbpeur, dollar_index]
+    trust: 1
+    match_topic: true
 
 # ---------------------------------------------------------------------
 #  HEADLINE WORDS

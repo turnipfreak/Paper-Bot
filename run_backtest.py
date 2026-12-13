@@ -19,13 +19,21 @@ def max_drawdown(values):
     return round(worst * 100, 2)
 
 
-def main():
+def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=None, max_pos=None):
     cfg = tb.load_config()
+    if start_cash is not None:
+        cfg["starting_cash_eur"] = start_cash
+        cfg["risk"]["min_trade_eur"] = min(cfg["risk"]["min_trade_eur"], 5)
+    if max_pos is not None:
+        cfg["risk"]["max_position_pct"] = max_pos
+    if min_fee is not None:
+        cfg["fees"]["min_fee_eur"] = min_fee
     scfg = cfg["strategy"]
     td, md = int(scfg["trend_days"]), int(scfg["momentum_days"])
     tradeable = [a for a in cfg["assets"] if a.get("trade")]
     tickers = tb.all_tickers(cfg)
-    daily = tb.fetch_daily(tickers, period="2y").sort_index()
+    if daily is None:
+        daily = tb.fetch_daily(tickers, period="2y").sort_index()
     if daily.empty or tb.FX_TICKER not in daily.columns:
         raise SystemExit("!! Could not get price history from Yahoo Finance - try the replay again later.")
 
@@ -128,12 +136,43 @@ def main():
                 "'Just hold' returns are in each asset's own currency; the bot is valued in euros. "
                 "One year is a small sample: a good result may be luck.",
     }
-    save_json("backtest.json", result)
+    result["min_fee_eur"] = float(cfg["fees"].get("min_fee_eur", 0))
+    save_json(out, result)
+    if quiet:
+        return result
     print(f"Backtest {result['period']}: bot {result['return_pct']:+.2f}% "
           f"({result['trades']} trades, EUR {result['fees_paid_eur']} fees, worst dip {result['max_drawdown_pct']}%)")
     for c in comparisons:
         print(f"   {c['return_pct']:+7.2f}%  {c['name']}")
 
 
+def small_account(sizes=(200,), min_fees=(1, 3), spreads=(None, 50)):
+    """Replay the same year with a small account and real-world minimum fees."""
+    cfg = tb.load_config()
+    daily = tb.fetch_daily(tb.all_tickers(cfg), period="2y").sort_index()
+    rows = []
+    for cash in sizes:
+      for mp in spreads:
+        for mf in min_fees:
+            r = main(start_cash=cash, min_fee=mf, out="_tmp_bt.json", quiet=True, daily=daily, max_pos=mp)
+            rows.append({"start_cash": cash, "min_fee_eur": mf,
+                         "style": "focused: up to 50% in one asset (about 2 at a time)" if mp else f"spread: up to {cfg['risk']['max_position_pct']}% per asset (all 6)",
+                         "final": r["final_equity"],
+                         "return_pct": r["return_pct"], "trades": r["trades"],
+                         "fees_paid_eur": r["fees_paid_eur"], "max_drawdown_pct": r["max_drawdown_pct"],
+                         "hold_all_pct": r["comparisons"][0]["return_pct"] if r["comparisons"] else None})
+    (tb.STATE / "_tmp_bt.json").unlink(missing_ok=True)
+    save_json("backtest_small.json", {"generated": iso(now_utc()), "rows": rows,
+              "note": "Same rules and same year, replayed with a small account. The minimum fee is charged on every buy and every sell."})
+    for r in rows:
+        print(f"  EUR {r['start_cash']} {r['style'][:8]} min fee EUR {r['min_fee_eur']}: {r['return_pct']:+.1f}% "
+              f"({r['trades']} trades, EUR {r['fees_paid_eur']} fees) vs hold {r['hold_all_pct']}%")
+    return rows
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--small" in sys.argv:
+        small_account()
+    else:
+        main()

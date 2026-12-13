@@ -44,6 +44,7 @@ def build():
         "trades": load_json("trades.json", [])[-200:],
         "latest": load_json("latest_run.json", {}),
         "backtest": load_json("backtest.json", None),
+        "backtest_small": load_json("backtest_small.json", None),
         "scorecard": source_scorecard(load_json("headlines.json", [])),
         "analysis": load_json("analysis.json", None),
         "headlines": load_json("headlines.json", [])[-60:],
@@ -109,7 +110,9 @@ Greyed rows have fewer than <span id="minS"></span> checked headlines, too early
 <div class="card scroll"><h2>Trades</h2><table id="trades"></table></div>
 
 <div class="card"><h2>Past-year replay (backtest)</h2><div id="btSummary"></div><canvas id="btChart"></canvas>
-<div class="scroll"><table id="btTable"></table></div><div class="small" id="btNote"></div></div>
+<div class="scroll"><table id="btTable"></table></div><div class="small" id="btNote"></div>
+<h2 style="font-size:15px;margin:18px 0 6px">Same year with a small account (EUR 200)</h2>
+<div class="scroll"><table id="btSmall"></table></div><div class="small" id="btSmallNote"></div></div>
 
 <div class="card scroll"><h2>Recent headlines</h2><table id="headlines"></table></div>
 <div class="card scroll"><h2>Feed status (last run)</h2><table id="feeds"></table></div>
@@ -163,6 +166,12 @@ table("trades",["Time","Asset","","Value","Fee","Profit","Reason & headlines at 
   t.pnl_eur==null?"":`<span class="${t.pnl_eur>=0?'up':'down'}">${eur(t.pnl_eur)}</span>`,
   esc(t.reason) + ((t.headlines||[]).length? "<div class='small'>• "+t.headlines.map(esc).join("<br>• ")+"</div>":"")]));
 
+const BS = D.backtest_small;
+if (BS){
+  table("btSmall",["How it's spread","Min fee per order","EUR 200 became","Return","Trades","Fees paid","vs just holding"],
+    BS.rows.map(r=>[esc(r.style), eur(r.min_fee_eur), eur(r.final), pct(r.return_pct), r.trades, eur(r.fees_paid_eur), pct(r.hold_all_pct)]));
+  document.getElementById("btSmallNote").textContent = BS.note;
+}
 const A = D.analysis;
 if (A){
   document.getElementById("minS").textContent = A.min_sample;

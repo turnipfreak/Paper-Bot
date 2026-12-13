@@ -276,6 +276,22 @@ def fetch_headlines(feeds):
     return items, status
 
 
+def relevant_assets(title, feed, assets_by_id):
+    """Which of a feed's assets a headline is actually about.
+    Feeds with match_topic: true only score an asset if one of its topic words
+    appears in the headline (so an oil story doesn't move silver's score)."""
+    targets = [a for a in feed.get("assets", []) if a in assets_by_id]
+    if not feed.get("match_topic"):
+        return targets
+    t = title.lower()
+    out = []
+    for a in targets:
+        topics = assets_by_id[a].get("topics") or []
+        if topics and any(_has(t, w) for w in topics):
+            out.append(a)
+    return out
+
+
 def headline_key(source, title):
     return hashlib.sha1((source + "|" + title.lower()).encode()).hexdigest()[:16]
 
@@ -319,8 +335,13 @@ def trade_cost_pct(cfg):
     return (cfg["fees"]["commission_pct"] + cfg["fees"]["spread_pct"]) / 100.0
 
 
+def trade_fee(value_eur, cfg):
+    """Percentage fee, but never less than the broker's minimum fee per order."""
+    return max(value_eur * trade_cost_pct(cfg), float(cfg["fees"].get("min_fee_eur", 0)))
+
+
 def buy(portfolio, aid, price_eur, amount_eur, cfg, when, reason, headlines=None):
-    fee = amount_eur * trade_cost_pct(cfg)
+    fee = trade_fee(amount_eur, cfg)
     units = (amount_eur - fee) / price_eur
     portfolio["cash"] -= amount_eur
     portfolio["positions"][aid] = {"units": units, "cost_eur": amount_eur, "since": when}
@@ -332,7 +353,7 @@ def buy(portfolio, aid, price_eur, amount_eur, cfg, when, reason, headlines=None
 def sell(portfolio, aid, price_eur, cfg, when, reason, headlines=None):
     pos = portfolio["positions"].pop(aid)
     gross = pos["units"] * price_eur
-    fee = gross * trade_cost_pct(cfg)
+    fee = trade_fee(gross, cfg)
     portfolio["cash"] += gross - fee
     pnl = gross - fee - pos["cost_eur"]
     return {"time": when, "asset": aid, "side": "SELL", "units": round(pos["units"], 6),

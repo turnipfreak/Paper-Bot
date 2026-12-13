@@ -9736,5 +9736,57 @@
   },
   "price_after": {},
   "move_pct": {}
+ },
+ {
+  "key": "12b42d20b9459d8c",
+  "seen": "2026-12-13T11:49:53Z",
+  "published": "2026-12-10T16:15:00Z",
+  "source": "Dollar & euro headlines",
+  "title": "Euro To Dollar News, Forecast: EUR/USD Falls Below Scotiabank's Support Zone - Exchange Rates UK",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZlA3a2x4aFRwZkc4Yzg4alZkVmVScjhDUlFzMHdjSWRCZjEwd1p5UUdWZUxLbjJCT0FVc3puRFlBWk9mTkNXSzNiVW44b3l0RUlRZGItRWdIaGZNdm9ZQjkzcmwxRndMZjJyYUFDZFlDVWh3UDV5YjJzSUFENTBCX3BHVUJxbUpwalBuUDd2MEYyRGlxT1lVZ3Q3UkxqWnZueVhEZy1HN1VQdmdpR3lYSkRyMEJMbmhqZFcyQl92dlljNUZHTHF3Q3VoZmRDMTA?oc=5",
+  "trust": 1,
+  "scores": {
+   "dollar_index": -1,
+   "eurusd": -1,
+   "silver": -1,
+   "gold": -1
+  },
+  "words": {
+   "dollar_index": [
+    "-falls"
+   ],
+   "eurusd": [
+    "-falls"
+   ],
+   "silver": [
+    "-falls"
+   ],
+   "gold": [
+    "-falls"
+   ]
+  },
+  "price_at": {
+   "dollar_index": 105.49299621582031,
+   "eurusd": 1.079097867012024,
+   "silver": 38.95000076293945,
+   "gold": 340.739990234375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "3370a493ef00f405",
+  "seen": "2026-12-13T11:49:53Z",
+  "published": "2026-12-10T16:07:21Z",
+  "source": "Bloomberg",
+  "title": "Europe\u2019s Jet Fuel Market Is Suddenly Looking Oversupplied - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWlHOEhsNmRtVGNqLS1SRGFPeERyWGlqN0R3RGxITUdYQ2JlejF1djBuS1pzOFJCOURYOEx3R0ZISmtHekNKTG5UWkZiTlJYbjF0b0h6TkVxaUVvOW00Z2Q3WExtRHdvUmdZSkhkTTlDUENYaFcyWU13QUg4QnRsb08wVWRPbjBDMzAyeC1IcUtQbnEydG1ZRi1yZnVNVDlKZ1lFSWZ0Y0JUYkZqNUVFcF9Taw?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
  }
 ]

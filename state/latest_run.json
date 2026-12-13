@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T11:46:48Z",
+ "time": "2026-12-13T11:49:53Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 83.15 is below its 50-day average (90.86); 20-day change -4.1%",
-   "news_score_24h": 3.0,
+   "news_score_24h": 4.0,
    "market_open": false,
    "price": 83.15,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 53.20 is below its 50-day average (62.35); 20-day change -15.1%",
-   "news_score_24h": -1.0,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 53.2,
    "currency": "EUR"
@@ -99,10 +99,6 @@
   "Greek economy (Athens stock exchange)": {
    "ok": true,
    "items": 50
-  },
-  "Trends Journal (Gerald Celente)": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://trendsinthenews.substack.com/feed"
   },
   "Trends Journal (site, via Google News)": {
    "ok": true,
@@ -176,12 +172,12 @@
  "news_scores_24h": {
   "silver": -1.0,
   "silver_miners": -1.0,
-  "oil": 3.0,
+  "oil": 4.0,
   "nbg": 1.5,
-  "motor_oil": -1.0,
+  "motor_oil": 0.0,
   "jumbo": 0.0,
   "gold": 0.0,
-  "brent_crude": 3.0,
+  "brent_crude": 4.0,
   "eurusd": -0.5,
   "gbpeur": -1.5,
   "dollar_index": 0.0,
@@ -189,5 +185,5 @@
   "gold_weekend_xaut": 0.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 4
+ "new_headlines": 2
 }

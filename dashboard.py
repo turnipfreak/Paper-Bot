@@ -1,0 +1,208 @@
+"""Builds docs/index.html - the bot's dashboard page (GitHub Pages serves it)."""
+import json
+from collections import defaultdict
+
+import tradebot as tb
+from tradebot import load_json
+
+
+def source_scorecard(headlines):
+    """For each news source: when its headlines were positive or negative,
+    did the price move that way over the next 24 hours?"""
+    stats = defaultdict(lambda: {"headlines": 0, "scored": 0, "right": 0, "moves_bull": [], "moves_bear": []})
+    for h in headlines:
+        st = stats[h["source"]]
+        st["headlines"] += 1
+        for aid, sc in h["scores"].items():
+            mv = h["move_pct"].get(aid)
+            if mv is None or sc == 0:
+                continue
+            st["scored"] += 1
+            if (sc > 0 and mv > 0) or (sc < 0 and mv < 0):
+                st["right"] += 1
+            (st["moves_bull"] if sc > 0 else st["moves_bear"]).append(mv)
+    rows = []
+    for src, st in stats.items():
+        avg = lambda xs: round(sum(xs) / len(xs), 2) if xs else None
+        rows.append({"source": src, "headlines": st["headlines"], "scored": st["scored"],
+                     "hit_rate": round(st["right"] / st["scored"] * 100) if st["scored"] else None,
+                     "avg_move_after_good": avg(st["moves_bull"]),
+                     "avg_move_after_bad": avg(st["moves_bear"])})
+    rows.sort(key=lambda r: (-(r["scored"]), r["source"]))
+    return rows
+
+
+def build():
+    cfg = tb.load_config()
+    names = {a["id"]: a["name"] for a in cfg["assets"]}
+    pf = load_json("portfolio.json", {"cash": cfg["starting_cash_eur"], "positions": {}})
+    data = {
+        "names": names,
+        "start_cash": cfg["starting_cash_eur"],
+        "portfolio": pf,
+        "equity": load_json("equity.json", [])[-2000:],
+        "trades": load_json("trades.json", [])[-200:],
+        "latest": load_json("latest_run.json", {}),
+        "backtest": load_json("backtest.json", None),
+        "scorecard": source_scorecard(load_json("headlines.json", [])),
+        "analysis": load_json("analysis.json", None),
+        "headlines": load_json("headlines.json", [])[-60:],
+        "bench_names": {b["id"]: b["name"] for b in cfg.get("benchmarks", [])},
+    }
+    tb.DOCS.mkdir(exist_ok=True)
+    html = TEMPLATE.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
+    (tb.DOCS / "index.html").write_text(html, encoding="utf-8")
+    print("dashboard written to docs/index.html")
+
+
+TEMPLATE = r"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paper Trading Bot</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--muted:#6b6a65;--line:#e4e2db;--up:#1f7a4d;--down:#b3261e;--accent:#2b59c3}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 10px}
+.sub{color:var(--muted);font-size:13px}
+.banner{background:#fff4d6;border:1px solid #edd9a3;padding:8px 12px;border-radius:8px;font-size:13px;margin:12px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:16px}
+.tile .k{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}.tile .v{font-size:24px;font-weight:600;margin-top:2px}
+.up{color:var(--up)}.down{color:var(--down)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;background:#eee}
+.BUY{background:#dcefe4;color:var(--up)}.SELL{background:#f6dcda;color:var(--down)}.BRAKE{background:#fff0c7;color:#7a5a00}
+.small{font-size:12px;color:var(--muted)}.scroll{overflow-x:auto}
+canvas{max-height:300px}
+a{color:var(--accent)}
+</style></head><body><main>
+<h1>Paper Trading Bot</h1>
+<div class="sub" id="updated"></div>
+<div class="banner">Fake money only. This is a learning experiment, not financial advice. It never places real trades.</div>
+
+<div class="card" id="status" style="font-weight:600"></div>
+<div class="grid" id="tiles"></div>
+
+<div class="card"><h2>Live: bot vs. benchmarks (% since start)</h2><canvas id="liveChart"></canvas>
+<div class="small" id="liveNote"></div></div>
+
+<div class="card scroll"><h2>Latest decisions</h2><table id="decisions"></table></div>
+<div class="card scroll"><h2>Holdings</h2><table id="holdings"></table></div>
+
+<div class="card scroll"><h2>News source scorecard</h2>
+<div class="small" style="margin-bottom:8px">When a source's headline looked good or bad for an asset, did the price move that way over the next 24 hours? 50% is a coin flip. Needs a few weeks of data before it means anything.</div>
+<table id="scorecard"></table></div>
+
+<div class="card"><h2>News vs price: which feeds actually matter?</h2>
+<div class="small" style="margin-bottom:8px">Every headline the bot has collected, re-scored with your current keywords, measured against the hourly price log.
+"Right direction" over 50% beats a coin flip. "Gap" = average move after good headlines minus after bad ones &ndash; a big, positive gap is what a useful source looks like.
+Greyed rows have fewer than <span id="minS"></span> checked headlines, too early to trust.</div>
+<div id="winBtns" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"></div>
+<div class="small" id="anMeta"></div>
+<div class="scroll"><h2 style="font-size:14px;margin:10px 0 4px">By news source</h2><table id="anSrc"></table></div>
+<div class="scroll"><h2 style="font-size:14px;margin:14px 0 4px">By asset (all sources together)</h2><table id="anAsset"></table></div>
+<div class="small" style="margin-top:8px">The raw data is in the repository: <b>state/prices/</b> (hourly prices, CSV &ndash; opens in Google Sheets) and <b>state/archive/</b> (every headline, one file per month).</div></div>
+
+<div class="card scroll"><h2>Trades</h2><table id="trades"></table></div>
+
+<div class="card"><h2>Past-year replay (backtest)</h2><div id="btSummary"></div><canvas id="btChart"></canvas>
+<div class="scroll"><table id="btTable"></table></div><div class="small" id="btNote"></div></div>
+
+<div class="card scroll"><h2>Recent headlines</h2><table id="headlines"></table></div>
+<div class="card scroll"><h2>Feed status (last run)</h2><table id="feeds"></table></div>
+</main>
+<script>
+const D = __DATA__;
+const N = id => D.names[id] || id;
+const eur = v => "€" + Number(v).toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2});
+const pct = v => v==null ? "–" : `<span class="${v>=0?'up':'down'}">${v>=0?'+':''}${Number(v).toFixed(2)}%</span>`;
+const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtT = t => t ? t.replace("T"," ").replace("Z"," UTC") : "";
+const table = (id, head, rows) => document.getElementById(id).innerHTML =
+  "<tr>"+head.map(h=>`<th>${h}</th>`).join("")+"</tr>" + (rows.length? rows.map(r=>"<tr>"+r.map(c=>`<td>${c}</td>`).join("")+"</tr>").join("") : `<tr><td colspan="${head.length}" class="small">Nothing yet.</td></tr>`);
+
+const eq = D.equity, last = eq[eq.length-1];
+document.getElementById("updated").textContent = last ? "Last run: " + fmtT(last.time) + " · started " + fmtT(D.portfolio.started) : "No runs yet";
+const tiles = [];
+if (last){
+  tiles.push(["Fake portfolio", eur(last.equity)]);
+  tiles.push(["Bot return", pct(last.bot_pct)]);
+  for (const [k,v] of Object.entries(last.benchmarks_pct||{})) tiles.push([(D.bench_names[k]||k), pct(v)]);
+  tiles.push(["Cash", eur(last.cash)]);
+}
+document.getElementById("tiles").innerHTML = tiles.map(([k,v])=>`<div class="card tile" style="margin:0"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+
+const palette = ["#2b59c3","#c27c0e","#5b8c5a","#8e44ad","#b3261e","#16a085"];
+if (eq.length){
+  const ds = [{label:"Bot", data:eq.map(e=>e.bot_pct), borderColor:palette[0], borderWidth:2.5, pointRadius:0, tension:.2}];
+  Object.keys(last.benchmarks_pct||{}).forEach((k,i)=>ds.push({label:D.bench_names[k]||k, data:eq.map(e=>(e.benchmarks_pct||{})[k]??null), borderColor:palette[i+1], borderWidth:1.5, pointRadius:0, tension:.2, borderDash:[4,3]}));
+  if (window.Chart) new Chart(document.getElementById("liveChart"),{type:"line",data:{labels:eq.map(e=>e.time.slice(5,16).replace("T"," ")),datasets:ds},
+    options:{interaction:{mode:"index",intersect:false},scales:{x:{ticks:{maxTicksLimit:8}},y:{ticks:{callback:v=>v+"%"}}},plugins:{legend:{labels:{boxWidth:12}}}}});
+  document.getElementById("liveNote").textContent = eq.length < 24 ? "Just started – give it a few weeks before reading anything into this." : "";
+}
+
+const L = D.latest || {};
+{const st=document.getElementById("status"); st.textContent = "Status: " + (L.status || "waiting for first run");
+ if (L.status && !L.status.startsWith("Trading")) {st.style.background="#fff0c7"; st.style.borderColor="#edd9a3";}}
+table("decisions",["Asset","Action","Why","News (24h)","Market"],(L.decisions||[]).map(d=>[
+  esc(d.name), `<span class="pill ${d.action}">${d.action}</span>`, esc(d.note), d.news_score_24h, d.market_open?"open":"closed"]));
+
+const lp = D.portfolio.last_prices_eur||{};
+table("holdings",["Asset","Since","Cost","Value now","Gain"],Object.entries(D.portfolio.positions||{}).map(([id,p])=>{
+  const val = p.units*(lp[id]||0); const g=(val/p.cost_eur-1)*100;
+  return [esc(N(id)), fmtT(p.since).slice(0,16), eur(p.cost_eur), eur(val), pct(g)];}));
+
+table("scorecard",["Source","Headlines","Checked","Right direction","Avg move after good news","Avg move after bad news"],
+  D.scorecard.map(r=>[esc(r.source), r.headlines, r.scored, r.hit_rate==null?"–":r.hit_rate+"%", pct(r.avg_move_after_good), pct(r.avg_move_after_bad)]));
+
+table("trades",["Time","Asset","","Value","Fee","Profit","Reason & headlines at the time"],D.trades.slice().reverse().map(t=>[
+  fmtT(t.time).slice(0,16), esc(N(t.asset)), `<span class="pill ${t.side}">${t.side}</span>`, eur(t.value_eur), eur(t.fee_eur),
+  t.pnl_eur==null?"":`<span class="${t.pnl_eur>=0?'up':'down'}">${eur(t.pnl_eur)}</span>`,
+  esc(t.reason) + ((t.headlines||[]).length? "<div class='small'>• "+t.headlines.map(esc).join("<br>• ")+"</div>":"")]));
+
+const A = D.analysis;
+if (A){
+  document.getElementById("minS").textContent = A.min_sample;
+  document.getElementById("anMeta").textContent = `${A.headlines_total} headlines and ${A.price_points} price points collected` + (A.collecting_since? ` since ${fmtT(A.collecting_since).slice(0,10)}.`:".");
+  const WL = {"1h":"1 hour later","4h":"4 hours later","1d":"1 day later","3d":"3 days later"};
+  const head = ["","Checked","Right direction","Avg move after good","Avg move after bad","Gap"];
+  const rowsOf = list => list.map(r=>[ (r.too_early?"<span class='small'>":"<b>")+esc(N(r.name))+(r.too_early?"</span>":"</b>"), r.checked,
+     r.hit_rate==null?"–":`<span class="${r.hit_rate>=50?'up':'down'}">${r.hit_rate}%</span>`, pct(r.avg_after_good), pct(r.avg_after_bad), pct(r.gap)]);
+  const show = w => {
+    document.getElementById("winBtns").innerHTML = Object.keys(WL).map(k=>`<button data-w="${k}" style="min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);cursor:pointer;${k===w?'background:var(--accent);color:#fff':'background:#fff'}">${WL[k]}</button>`).join("");
+    table("anSrc", ["Source"].concat(head.slice(1)), rowsOf(A.windows[w].by_source));
+    table("anAsset", ["Asset"].concat(head.slice(1)), rowsOf(A.windows[w].by_asset));
+  };
+  document.getElementById("winBtns").addEventListener("click", e=>{ if(e.target.dataset.w) show(e.target.dataset.w); });
+  show("1d");
+}
+
+const B = D.backtest;
+if (B){
+  document.getElementById("btSummary").innerHTML = `<div class="grid">
+   <div class="card tile" style="margin:0"><div class="k">Bot over the year</div><div class="v">${pct(B.return_pct)}</div></div>
+   <div class="card tile" style="margin:0"><div class="k">Worst dip</div><div class="v down">${B.max_drawdown_pct}%</div></div>
+   <div class="card tile" style="margin:0"><div class="k">Trades</div><div class="v">${B.trades}</div></div>
+   <div class="card tile" style="margin:0"><div class="k">Fees paid</div><div class="v">${eur(B.fees_paid_eur)}</div></div></div>
+   <div class="small">${esc(B.period)}</div>`;
+  const ds = Object.entries(B.curves).map(([k,c],i)=>({label:k,data:c.map(p=>({x:p.date,y:p.equity})),borderColor:palette[i%palette.length],borderWidth:i?1.5:2.5,pointRadius:0,tension:.15,borderDash:i?[4,3]:[]}));
+  if (window.Chart) new Chart(document.getElementById("btChart"),{type:"line",data:{datasets:ds},options:{parsing:true,interaction:{mode:"nearest",intersect:false},
+    scales:{x:{type:"category",labels:[...new Set(Object.values(B.curves).flatMap(c=>c.map(p=>p.date)))].sort(),ticks:{maxTicksLimit:8}},y:{ticks:{callback:v=>"€"+v.toLocaleString()}}},plugins:{legend:{labels:{boxWidth:12}}}}});
+  table("btTable",["Compared with","Return over the year"],[["<b>Bot (paper rules)</b>",pct(B.return_pct)]].concat(B.comparisons.map(c=>[esc(c.name),pct(c.return_pct)])));
+  document.getElementById("btNote").textContent = B.note;
+}
+
+table("headlines",["Seen","Source","Headline","Score","Price after 24h"],D.headlines.slice().reverse().map(h=>[
+  fmtT(h.seen).slice(5,16), esc(h.source), `<a href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.title)}</a>`,
+  Object.entries(h.scores).map(([a,s])=>`${esc(N(a))}: ${s>0?'+':''}${s}`).join("<br>"),
+  Object.entries(h.move_pct||{}).map(([a,m])=>`${esc(N(a))}: ${pct(m)}`).join("<br>") || "<span class='small'>waiting</span>"]));
+
+table("feeds",["Feed","Status"],Object.entries(L.feeds||{}).map(([n,s])=>[esc(n), s.ok? `ok (${s.items} items)` : `<span class="down">failed: ${esc(s.error)}</span>`]));
+</script></body></html>
+"""
+
+if __name__ == "__main__":
+    build()

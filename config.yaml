@@ -1,0 +1,185 @@
+# =====================================================================
+#  PAPER TRADING BOT - SETTINGS
+#  Everything here is FAKE MONEY. Edit this file to change what the bot
+#  watches, which news it reads, and how careful it is.
+#  Lines starting with # are notes and are ignored by the bot.
+# =====================================================================
+
+starting_cash_eur: 10000      # pretend money the bot starts with
+
+# OFF SWITCH: change to true to stop all trading. The bot keeps watching
+# prices and news (so the scorecard keeps learning) but buys and sells nothing.
+paused: false
+
+fees:
+  commission_pct: 0.10        # broker fee per trade (% of trade size)
+  spread_pct: 0.10            # gap between buy and sell price (%)
+
+risk:
+  max_position_pct: 16        # most of the portfolio allowed in any one asset
+  daily_loss_limit_pct: 3     # if the portfolio drops this much in a day, no new buys that day
+  min_trade_eur: 50           # ignore tiny trades
+  # AUTO-STOP: if the fake portfolio falls this far below its best-ever
+  # value, the bot sells everything and stops buying for cooldown_days.
+  circuit_breaker_pct: 15
+  cooldown_days: 7
+
+strategy:
+  # The bot holds an asset when its price is ABOVE its long-run average
+  # AND has risen over the recent period. Otherwise it sits in cash.
+  trend_days: 50              # long-run average (trading days)
+  momentum_days: 20           # recent period (trading days)
+  news_brake_score: -3        # 24h headline score this low = don't buy
+  news_sell_score: -6         # 24h headline score this low = sell (set to null to switch off)
+
+# ---------------------------------------------------------------------
+#  WHAT THE BOT WATCHES
+#  trade: true  -> the bot can buy and sell it (with fake money)
+#  trade: false -> watched for information only
+#  To add one: copy a block, give it a new id, and set its Yahoo Finance
+#  ticker (search the name on finance.yahoo.com - the code in brackets).
+#  To remove one: delete its block, or put # in front of each line.
+# ---------------------------------------------------------------------
+assets:
+  - id: silver
+    name: Silver (iShares Silver Trust fund)
+    ticker: SLV
+    currency: USD
+    trade: true
+
+  - id: silver_miners
+    name: Silver miners (Global X Silver Miners fund)
+    ticker: SIL
+    currency: USD
+    trade: true
+
+  - id: oil
+    name: Brent oil (United States Brent Oil fund)
+    ticker: BNO
+    currency: USD
+    trade: true
+
+  - id: nbg
+    name: National Bank of Greece
+    ticker: ETE.AT
+    currency: EUR
+    trade: true
+
+  - id: motor_oil
+    name: Motor Oil Hellas
+    ticker: MOH.AT
+    currency: EUR
+    trade: true
+
+  - id: jumbo
+    name: Jumbo
+    ticker: BELA.AT
+    currency: EUR
+    trade: true
+
+  - id: gold
+    name: Gold (SPDR Gold fund) - info only
+    ticker: GLD
+    currency: USD
+    trade: false
+
+  - id: brent_crude
+    name: Brent crude futures - info only
+    ticker: BZ=F
+    currency: USD
+    trade: false
+
+# Benchmarks: what the bot has to beat to be worth anything.
+benchmarks:
+  - id: sp500
+    name: S&P 500 (SPY fund)
+    ticker: SPY
+    currency: USD
+  - id: athens
+    name: Athens General Index
+    ticker: GD.AT
+    currency: EUR
+
+# ---------------------------------------------------------------------
+#  NEWS FEEDS
+#  Any RSS feed works. Google News searches also work as feeds - change
+#  the words after q= (use + between words). site:kitco.com limits a
+#  search to one outlet, which is how you add sites with no RSS feed.
+#  assets: which of the ids above this feed's headlines can affect.
+#  trust:  how much this source counts (0 = log only, 1 = normal, 2 = double).
+# ---------------------------------------------------------------------
+feeds:
+  - name: Kitco (gold & silver)
+    url: https://news.google.com/rss/search?q=site:kitco.com+silver+OR+gold&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold]
+    trust: 1
+
+  - name: Silver market headlines
+    url: https://news.google.com/rss/search?q=silver+price&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners]
+    trust: 1
+
+  - name: US Federal Reserve (official)
+    url: https://www.federalreserve.gov/feeds/press_all.xml
+    assets: [silver, silver_miners, gold, nbg]
+    trust: 1.5
+
+  - name: OilPrice.com
+    url: https://oilprice.com/rss/main
+    assets: [oil, brent_crude, motor_oil]
+    trust: 1
+
+  - name: Oil & Hormuz headlines
+    url: https://news.google.com/rss/search?q=brent+crude+OR+hormuz+OR+opec&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [oil, brent_crude, motor_oil]
+    trust: 1
+
+  - name: National Bank of Greece news
+    url: https://news.google.com/rss/search?q=%22National+Bank+of+Greece%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [nbg]
+    trust: 1
+
+  - name: Motor Oil Hellas news
+    url: https://news.google.com/rss/search?q=%22Motor+Oil+Hellas%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [motor_oil]
+    trust: 1
+
+  - name: Jumbo news
+    url: https://news.google.com/rss/search?q=Jumbo+Greece+retailer+OR+%22Jumbo+SA%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [jumbo]
+    trust: 1
+
+  - name: Greek economy (Athens stock exchange)
+    url: https://news.google.com/rss/search?q=%22Athens+stock+exchange%22+OR+%22Greek+banks%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [nbg, motor_oil, jumbo]
+    trust: 0.5
+
+# ---------------------------------------------------------------------
+#  HEADLINE WORDS
+#  Each bullish word found in a headline = +1, each bearish word = -1
+#  (multiplied by the feed's trust). asset_specific words override the
+#  general lists for that asset - e.g. "rate hike" is bad for silver
+#  but can be good for a bank.
+# ---------------------------------------------------------------------
+keywords:
+  bullish: [surge, surges, rally, rallies, soar, soars, jumps, climbs, record high,
+            beats, upgrade, upgraded, rate cut, rate cuts, shortage, deficit,
+            strong demand, profit rises, raises dividend, buyback, outperform]
+  bearish: [plunge, plunges, slump, slumps, falls, fell, tumbles, crash, sinks,
+            downgrade, downgraded, rate hike, rate hikes, oversupply, surplus,
+            misses, profit warning, probe, investigation, sell-off, selloff,
+            weak demand, recession, default]
+  asset_specific:
+    oil:
+      bullish: [attack, attacks, blockade, supply disruption, opec cut, hormuz]
+      bearish: [peace deal, ceasefire, record production, inventories rise, oversupply]
+    brent_crude:
+      bullish: [attack, attacks, blockade, supply disruption, opec cut, hormuz]
+      bearish: [peace deal, ceasefire, record production, inventories rise, oversupply]
+    nbg:
+      bullish: [rate hike, rate hikes, upgrade, investment grade]
+      bearish: [rate cut, rate cuts]
+    silver:
+      bullish: [solar demand, safe haven, deficit]
+    silver_miners:
+      bullish: [solar demand, safe haven, deficit]

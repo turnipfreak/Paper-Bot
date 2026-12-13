@@ -1,0 +1,127 @@
+"""
+Replay the past 12 months: what would the bot's rules have done, day by day,
+with fees? Compared against simply buying and holding.
+Note: old headlines aren't available from the free feeds, so the replay uses
+the price rules only (no news brake).
+Run it yourself any time: python run_backtest.py
+"""
+import pandas as pd
+
+import tradebot as tb
+from tradebot import iso, now_utc, save_json
+
+
+def max_drawdown(values):
+    peak, worst = values[0], 0.0
+    for v in values:
+        peak = max(peak, v)
+        worst = min(worst, v / peak - 1)
+    return round(worst * 100, 2)
+
+
+def main():
+    cfg = tb.load_config()
+    scfg = cfg["strategy"]
+    td, md = int(scfg["trend_days"]), int(scfg["momentum_days"])
+    tradeable = [a for a in cfg["assets"] if a.get("trade")]
+    tickers = tb.all_tickers(cfg)
+    daily = tb.fetch_daily(tickers, period="2y").sort_index()
+    if daily.empty or tb.FX_TICKER not in daily.columns:
+        raise SystemExit("!! Could not get price history from Yahoo Finance - try the replay again later.")
+
+    fx = daily[tb.FX_TICKER].ffill().bfill()
+    start_date = daily.index[-1] - pd.Timedelta(days=365)
+    dates = daily.index[daily.index >= start_date]
+
+    # rolling indicators per asset (only past data at each date - no peeking ahead)
+    ind = {}
+    for a in tradeable:
+        if a["ticker"] not in daily.columns:
+            print("!! no history for", a["name"]); continue
+        s = daily[a["ticker"]].dropna()
+        ind[a["id"]] = {"close": s, "avg": s.rolling(td).mean(), "past": s.shift(md)}
+
+    start_cash = float(cfg["starting_cash_eur"])
+    pf = {"cash": start_cash, "positions": {}}
+    trades, curve = [], []
+    fees_paid = 0.0
+    for d in dates:
+        prices_eur = {}
+        for a in tradeable:
+            if a["id"] not in ind:
+                continue
+            s = ind[a["id"]]["close"]
+            s = s[s.index <= d]
+            if s.empty:
+                continue
+            prices_eur[a["id"]] = tb.to_eur(float(s.iloc[-1]), a["currency"], float(fx.loc[d]))
+        equity = tb.portfolio_value(pf, prices_eur)
+        for a in tradeable:
+            aid = a["id"]
+            if aid not in ind or d not in ind[aid]["close"].index:
+                continue          # that market was shut that day
+            c = float(ind[aid]["close"].loc[d]); avg = ind[aid]["avg"].loc[d]; past = ind[aid]["past"].loc[d]
+            if pd.isna(avg) or pd.isna(past):
+                continue
+            want = c > avg and c / past - 1 > 0
+            holding = aid in pf["positions"]
+            when = d.strftime("%Y-%m-%d")
+            why = f"price {c:,.2f} vs {td}-day avg {avg:,.2f}, {md}-day change {c / past - 1:+.1%}"
+            if holding and not want:
+                t = tb.sell(pf, aid, prices_eur[aid], cfg, when, "trend turned down: " + why)
+                trades.append(t); fees_paid += t["fee_eur"]
+            elif want and not holding:
+                amount = min(equity * cfg["risk"]["max_position_pct"] / 100, pf["cash"])
+                if amount >= cfg["risk"]["min_trade_eur"]:
+                    t = tb.buy(pf, aid, prices_eur[aid], amount, cfg, when, "trend up: " + why)
+                    trades.append(t); fees_paid += t["fee_eur"]
+        curve.append({"date": d.strftime("%Y-%m-%d"), "equity": round(tb.portfolio_value(pf, prices_eur), 2)})
+
+    final = curve[-1]["equity"]
+
+    # comparisons: buy and hold each asset, all of them equally, and the benchmarks
+    def hold_return(ticker):
+        s = daily[ticker].dropna() if ticker in daily.columns else pd.Series(dtype=float)
+        s = s[s.index >= start_date]
+        if len(s) < 2:
+            return None, []
+        norm = (s / s.iloc[0] * start_cash).round(2)
+        return round((s.iloc[-1] / s.iloc[0] - 1) * 100, 2), [
+            {"date": i.strftime("%Y-%m-%d"), "equity": float(v)} for i, v in norm.items()]
+
+    comparisons, curves = [], {"Bot (paper rules)": curve}
+    for a in tradeable:
+        r, _ = hold_return(a["ticker"])
+        if r is not None:
+            comparisons.append({"name": "Just hold: " + a["name"], "return_pct": r})
+    eq_returns = [c["return_pct"] for c in comparisons]
+    if eq_returns:
+        comparisons.insert(0, {"name": "Just hold all of them equally", "return_pct": round(sum(eq_returns) / len(eq_returns), 2)})
+    for b in cfg.get("benchmarks", []):
+        r, c = hold_return(b["ticker"])
+        if r is not None:
+            comparisons.append({"name": "Benchmark: " + b["name"], "return_pct": r})
+            curves[b["name"]] = c
+
+    result = {
+        "generated": iso(now_utc()),
+        "period": f"{curve[0]['date']} to {curve[-1]['date']}",
+        "start_cash": start_cash, "final_equity": final,
+        "return_pct": round((final / start_cash - 1) * 100, 2),
+        "max_drawdown_pct": max_drawdown([c["equity"] for c in curve]),
+        "trades": len(trades), "fees_paid_eur": round(fees_paid, 2),
+        "still_holding": list(pf["positions"].keys()),
+        "comparisons": comparisons, "curves": curves, "trade_list": trades,
+        "note": "Price rules only - old headlines aren't available, so no news brake in the replay. "
+                "'Just hold' returns are in each asset's own currency; the bot is valued in euros. "
+                "One year is a small sample: a good result may be luck.",
+    }
+    save_json("backtest.json", result)
+    print(f"Backtest {result['period']}: bot {result['return_pct']:+.2f}% "
+          f"({result['trades']} trades, EUR {result['fees_paid_eur']} fees, worst dip {result['max_drawdown_pct']}%)")
+    for c in comparisons:
+        print(f"   {c['return_pct']:+7.2f}%  {c['name']}")
+
+
+if __name__ == "__main__":
+    main()

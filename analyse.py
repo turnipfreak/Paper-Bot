@@ -23,18 +23,22 @@ MIN_SAMPLE = 20     # below this many checked headlines, results are flagged as 
 
 
 def price_at_or_before(series, t, max_gap_h=2):
-    times, vals = series
+    """(time, price, open) of the last logged point at or before t, if recent enough."""
+    times = series[0]
     i = bisect_right(times, t) - 1
     if i >= 0 and t - times[i] <= timedelta(hours=max_gap_h):
-        return vals[i]
+        return series[0][i], series[1][i], series[2][i]
     return None
 
 
-def price_at_or_after(series, t, max_wait_h):
-    times, vals = series
+def next_open_point(series, t, max_wait_h):
+    """(time, price) of the first point at or after t when the market was actually open."""
+    times, vals, opens = series
     i = bisect_left(times, t)
-    if i < len(times) and times[i] - t <= timedelta(hours=max_wait_h):
-        return vals[i]
+    while i < len(times) and times[i] - t <= timedelta(hours=max_wait_h):
+        if opens[i]:
+            return times[i], vals[i]
+        i += 1
     return None
 
 
@@ -54,12 +58,12 @@ def main(quiet=False):
     asset_ids = {a["id"] for a in cfg["assets"]}
     ticker_of = {a["id"]: a["ticker"] for a in cfg["assets"]}
     raw = tb.load_price_log()
-    prices = {k: ([x[0] for x in v], [x[1] for x in v]) for k, v in raw.items() if v}
+    prices = {k: ([x[0] for x in v], [x[1] for x in v], [x[2] for x in v]) for k, v in raw.items() if v}
     now = now_utc()
     heads = collect_headlines()
 
     # stats[window][source] and per-asset breakdown
-    blank = lambda: {"checked": 0, "right": 0, "good": [], "bad": [], "neutral": []}
+    blank = lambda: {"checked": 0, "right": 0, "flat": 0, "good": [], "bad": [], "neutral": []}
     by_src = {w: defaultdict(blank) for w in WINDOWS}
     by_asset = {w: defaultdict(blank) for w in WINDOWS}
     for h in heads:
@@ -73,19 +77,30 @@ def main(quiet=False):
             series = prices.get(aid + "|" + ticker_of[aid])   # current ticker only
             if not series:
                 continue
-            p0 = price_at_or_before(series, t0)
-            if not p0:
+            start = price_at_or_before(series, t0)
+            if not start:
                 continue
+            _, p0, was_open = start
+            # The clock starts when the market can react. A headline seen on a Saturday is
+            # measured from Friday's close (the price when the news arrived) to prices
+            # once trading has resumed - never to the same frozen weekend price.
+            if was_open:
+                clock0 = t0
+            else:
+                nxt = next_open_point(series, t0, max_wait_h=96)
+                if not nxt:
+                    continue                 # market hasn't reopened yet - check again later
+                clock0 = nxt[0]
             sc = tb.score_headline(h["title"], aid, cfg["keywords"])[0] * trust
             for w, hrs in WINDOWS.items():
-                t1 = t0 + timedelta(hours=hrs)
+                t1 = clock0 + timedelta(hours=hrs)
                 if t1 > now:
                     continue
                 # allow for nights and weekends when the market is shut
-                p1 = price_at_or_after(series, t1, max_wait_h=max(6, hrs) + 66)
-                if not p1:
+                end = next_open_point(series, t1, max_wait_h=max(6, hrs) + 66)
+                if not end:
                     continue
-                mv = (p1 / p0 - 1) * 100
+                mv = (end[1] / p0 - 1) * 100
                 for st in (by_src[w][h["source"]], by_asset[w][aid]):
                     if sc > 0:
                         st["good"].append(mv)
@@ -94,6 +109,9 @@ def main(quiet=False):
                     else:
                         st["neutral"].append(mv)
                     if sc != 0:
+                        if mv == 0:
+                            st["flat"] += 1      # no move at all: neither right nor wrong
+                            continue
                         st["checked"] += 1
                         if (sc > 0 and mv > 0) or (sc < 0 and mv < 0):
                             st["right"] += 1
@@ -104,7 +122,7 @@ def main(quiet=False):
         for name, st in table.items():
             g, b = avg(st["good"]), avg(st["bad"])
             rows.append({
-                "name": name, "checked": st["checked"],
+                "name": name, "checked": st["checked"], "flat": st["flat"],
                 "hit_rate": round(st["right"] / st["checked"] * 100, 1) if st["checked"] else None,
                 "avg_after_good": g, "avg_after_bad": b,
                 "avg_after_neutral": avg(st["neutral"]),

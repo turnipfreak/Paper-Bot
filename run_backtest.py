@@ -99,9 +99,12 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
     final = curve[-1]["equity"]
 
     # comparisons: buy and hold each asset, all of them equally, and the benchmarks
-    def hold_return(ticker):
+    def hold_return(ticker, currency):
+        """Buy on day one and hold, valued in euros like the bot (so dollar moves count too)."""
         s = daily[ticker].dropna() if ticker in daily.columns else pd.Series(dtype=float)
         s = s[s.index >= start_date]
+        if currency == "USD":
+            s = s / fx.reindex(s.index).ffill().bfill()
         if len(s) < 2:
             return None, []
         norm = (s / s.iloc[0] * start_cash).round(2)
@@ -110,14 +113,14 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
 
     comparisons, curves = [], {"Bot (paper rules)": curve}
     for a in tradeable:
-        r, _ = hold_return(a["ticker"])
+        r, _ = hold_return(a["ticker"], a["currency"])
         if r is not None:
             comparisons.append({"name": "Just hold: " + a["name"], "return_pct": r})
     eq_returns = [c["return_pct"] for c in comparisons]
     if eq_returns:
         comparisons.insert(0, {"name": "Just hold all of them equally", "return_pct": round(sum(eq_returns) / len(eq_returns), 2)})
     for b in cfg.get("benchmarks", []):
-        r, c = hold_return(b["ticker"])
+        r, c = hold_return(b["ticker"], b["currency"])
         if r is not None:
             comparisons.append({"name": "Benchmark: " + b["name"], "return_pct": r})
             curves[b["name"]] = c
@@ -133,7 +136,7 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
         "comparisons": comparisons, "curves": curves, "trade_list": trades,
         "data_warnings": glitches,
         "note": "Price rules only - old headlines aren't available, so no news brake in the replay. "
-                "'Just hold' returns are in each asset's own currency; the bot is valued in euros. "
+                "Everything, including 'Just hold' and the benchmarks, is valued in euros. "
                 "One year is a small sample: a good result may be luck.",
     }
     result["min_fee_eur"] = float(cfg["fees"].get("min_fee_eur", 0))

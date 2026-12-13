@@ -9,6 +9,7 @@ from tradebot import iso, load_json, now_utc, parse_iso, save_json
 
 FOLLOW_UP_HOURS = 24          # how long after a headline we check the price
 MAX_HEADLINES_KEPT = 3000
+GIVE_UP_DAYS = 7              # stop waiting for a follow-up price after this long
 
 
 def main():
@@ -84,23 +85,29 @@ def main():
         known.add(key); added += 1
 
     # follow up older headlines: what did the price do afterwards?
+    # Each asset is judged separately, and only once its market has been open again:
+    # a weekend price is frozen, so it would make every headline look "wrong" with a 0% move.
     for h in headlines:
-        if h["move_pct"] or not h["scores"]:
+        if h.get("followed") or h.get("archived") or not h["scores"]:
             continue
-        if now - parse_iso(h["seen"]) < timedelta(hours=FOLLOW_UP_HOURS):
+        age = now - parse_iso(h["seen"])
+        if age < timedelta(hours=FOLLOW_UP_HOURS):
             continue
         for aid, p0 in h["price_at"].items():
             p1 = raw_price.get(aid)
-            if p0 and p1:
+            if aid not in h["move_pct"] and p0 and p1 and market_open.get(aid):
                 h["price_after"][aid] = p1
                 h["move_pct"][aid] = round((p1 / p0 - 1) * 100, 3)
+        pending = [aid for aid, p0 in h["price_at"].items() if p0 and aid not in h["move_pct"]]
+        if not pending or age > timedelta(days=GIVE_UP_DAYS):
+            h["followed"] = True           # all done (or waited a week with no usable price)
     # permanent monthly archive: a headline is filed once its 24h follow-up is done
     # (or straight away if it scored nothing). Nothing is ever deleted from the archive.
     to_archive = {}
     for h in headlines:
         if h.get("archived"):
             continue
-        if h["move_pct"] or not h["scores"] or not h["price_at"]:
+        if h.get("followed") or not h["scores"] or not h["price_at"]:
             h["archived"] = True
             rec = {k: v for k, v in h.items() if k != "archived"}
             to_archive.setdefault(h["seen"][:7], []).append(rec)

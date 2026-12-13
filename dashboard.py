@@ -15,7 +15,7 @@ def source_scorecard(headlines):
         st["headlines"] += 1
         for aid, sc in h["scores"].items():
             mv = h["move_pct"].get(aid)
-            if mv is None or sc == 0:
+            if mv is None or sc == 0 or mv == 0:
                 continue
             st["scored"] += 1
             if (sc > 0 and mv > 0) or (sc < 0 and mv < 0):

@@ -110,7 +110,7 @@ def append_price_log(stamp, rows):
 
 
 def load_price_log():
-    """{"asset_id|ticker": [(utc_datetime, price), ...]} sorted by time, from every monthly file."""
+    """{"asset_id|ticker": [(utc_datetime, price, market_open), ...]} sorted by time, from every monthly file."""
     import csv
     series = {}
     if not PRICES.exists():
@@ -120,7 +120,8 @@ def load_price_log():
             for row in csv.DictReader(f):
                 try:
                     key = row["asset"] + "|" + row.get("ticker", "")
-                    series.setdefault(key, []).append((parse_iso(row["time"]), float(row["price"])))
+                    is_open = str(row.get("market_open", "1")).strip() == "1"
+                    series.setdefault(key, []).append((parse_iso(row["time"]), float(row["price"]), is_open))
                 except (ValueError, KeyError):
                     pass
     for v in series.values():
@@ -152,30 +153,68 @@ def _closes_from_download(df, tickers):
     return closes
 
 
-def fetch_daily(tickers, period="2y"):
-    """Daily closing prices (one column per ticker). Today's row is live during trading."""
-    if DEMO:
-        return _demo_daily(tickers, period)
-    import yfinance as yf
-    df = yf.download(tickers, period=period, interval="1d", auto_adjust=True,
-                     progress=False, threads=True)
-    closes = _closes_from_download(df, tickers)
+def _daily_index(closes):
     idx = pd.DatetimeIndex(closes.index)
     if idx.tz is not None:
         idx = idx.tz_localize(None)
     closes.index = idx.normalize()
-    closes = closes[~closes.index.duplicated(keep="last")]
-    return closes.dropna(how="all")
+    return closes[~closes.index.duplicated(keep="last")]
+
+
+def _utc_index(closes):
+    idx = pd.DatetimeIndex(closes.index)
+    closes.index = idx.tz_convert("UTC") if idx.tz is not None else idx.tz_localize("UTC")
+    return closes[~closes.index.duplicated(keep="last")]
+
+
+def _download_closes(tickers, fix_index, **kw):
+    """Download closing prices for many tickers, reliably.
+    yfinance's parallel mode makes its downloads fight over a small cache file
+    ("database is locked"), and whichever ticker loses comes back empty - which
+    is how silver and oil went missing at random. So: no parallel downloads,
+    then any ticker that still came back empty is retried on its own."""
+    import yfinance as yf
+    opts = dict(auto_adjust=True, progress=False, threads=False, **kw)
+    closes = _closes_from_download(yf.download(tickers, **opts), tickers)
+    if not closes.empty:
+        closes = fix_index(closes)
+    ok = lambda c, t: t in c.columns and not c[t].dropna().empty
+    missing = [t for t in tickers if not ok(closes, t)]
+    for attempt in range(2):
+        if not missing:
+            break
+        time.sleep(3)
+        still = []
+        for t in missing:
+            try:
+                c = _closes_from_download(yf.download(t, **opts), [t])
+            except Exception:
+                c = pd.DataFrame()
+            if ok(c, t):
+                c = fix_index(c[[t]])
+                closes = closes.drop(columns=[t], errors="ignore")
+                closes = c if closes.empty else closes.join(c, how="outer")
+            else:
+                still.append(t)
+        missing = still
+    for t in missing:
+        print(f"!! Yahoo Finance gave no prices for {t} (tried 3 times) - check the ticker in config.yaml")
+    return closes
+
+
+def fetch_daily(tickers, period="2y"):
+    """Daily closing prices (one column per ticker). Today's row is live during trading."""
+    if DEMO:
+        return _demo_daily(tickers, period)
+    closes = _download_closes(tickers, _daily_index, period=period, interval="1d")
+    return closes.sort_index().dropna(how="all")
 
 
 def fetch_latest(tickers):
     """Latest hourly price and the time of that bar, per ticker: {ticker: (price, utc_datetime)}."""
     if DEMO:
         return _demo_latest(tickers)
-    import yfinance as yf
-    df = yf.download(tickers, period="5d", interval="1h", auto_adjust=True,
-                     progress=False, threads=True)
-    closes = _closes_from_download(df, tickers)
+    closes = _download_closes(tickers, _utc_index, period="5d", interval="1h")
     out = {}
     for t in tickers:
         if t not in closes.columns:
@@ -321,7 +360,7 @@ def trend_signal(closes, scfg):
     s = closes.dropna()
     td, md = int(scfg["trend_days"]), int(scfg["momentum_days"])
     if len(s) < max(td, md) + 1:
-        return None, "not enough price history yet"
+        return None, f"not enough price history yet ({len(s)} days, needs {max(td, md) + 1})"
     price = float(s.iloc[-1])
     avg = float(s.iloc[-td:].mean())
     mom = price / float(s.iloc[-1 - md]) - 1

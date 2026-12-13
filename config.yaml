@@ -41,22 +41,24 @@ strategy:
 #  To remove one: delete its block, or put # in front of each line.
 # ---------------------------------------------------------------------
 assets:
+  # European-listed versions you can actually buy as an EU/Greek resident,
+  # all priced in euros (no currency conversion fees).
   - id: silver
-    name: Silver (iShares Silver Trust fund)
-    ticker: SLV
-    currency: USD
+    name: Silver (WisdomTree Physical Silver, Amsterdam)
+    ticker: PHAG.AS
+    currency: EUR
     trade: true
 
   - id: silver_miners
-    name: Silver miners (Global X Silver Miners fund)
-    ticker: SIL
-    currency: USD
+    name: Silver miners (Global X Silver Miners UCITS, Xetra)
+    ticker: SLVR.DE
+    currency: EUR
     trade: true
 
   - id: oil
-    name: Brent oil (United States Brent Oil fund)
-    ticker: BNO
-    currency: USD
+    name: Brent oil (WisdomTree Brent Crude Oil, Milan)
+    ticker: BRNT.MI
+    currency: EUR
     trade: true
 
   - id: nbg

@@ -52,6 +52,7 @@ def main(quiet=False):
     cfg = tb.load_config()
     feeds = {f["name"]: f for f in cfg["feeds"]}
     asset_ids = {a["id"] for a in cfg["assets"]}
+    ticker_of = {a["id"]: a["ticker"] for a in cfg["assets"]}
     raw = tb.load_price_log()
     prices = {k: ([x[0] for x in v], [x[1] for x in v]) for k, v in raw.items() if v}
     now = now_utc()
@@ -67,7 +68,7 @@ def main(quiet=False):
         trust = feed.get("trust", 1) if feed else h.get("trust", 1)
         targets = [a for a in (feed.get("assets", []) if feed else h["scores"].keys()) if a in asset_ids]
         for aid in targets:
-            series = prices.get(aid)
+            series = prices.get(aid + "|" + ticker_of[aid])   # current ticker only
             if not series:
                 continue
             p0 = price_at_or_before(series, t0)

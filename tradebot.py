@@ -110,7 +110,7 @@ def append_price_log(stamp, rows):
 
 
 def load_price_log():
-    """{asset_id: [(utc_datetime, price), ...]} sorted by time, from every monthly file."""
+    """{"asset_id|ticker": [(utc_datetime, price), ...]} sorted by time, from every monthly file."""
     import csv
     series = {}
     if not PRICES.exists():
@@ -119,7 +119,8 @@ def load_price_log():
         with open(path, encoding="utf-8") as f:
             for row in csv.DictReader(f):
                 try:
-                    series.setdefault(row["asset"], []).append((parse_iso(row["time"]), float(row["price"])))
+                    key = row["asset"] + "|" + row.get("ticker", "")
+                    series.setdefault(key, []).append((parse_iso(row["time"]), float(row["price"])))
                 except (ValueError, KeyError):
                     pass
     for v in series.values():

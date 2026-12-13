@@ -312,12 +312,6 @@ feeds:
     trust: 1
     match_topic: true
 
-  - name: XE (currency news)
-    url: https://news.google.com/rss/search?q=site:xe.com+euro+OR+dollar+OR+pound+OR+sterling+OR+ECB&hl=en-GB&gl=GB&ceid=GB:en
-    assets: [eurusd, gbpeur, dollar_index]
-    trust: 1
-    match_topic: true
-
 # ---------------------------------------------------------------------
 #  HEADLINE WORDS
 #  Each bullish word found in a headline = +1, each bearish word = -1

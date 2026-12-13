@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T10:09:11Z",
+ "time": "2026-12-13T10:29:40Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (United States Brent Oil fund)",
    "action": "WAIT",
    "note": "market closed - price 55.45 is below its 50-day average (62.67); 20-day change -9.1%",
-   "news_score_24h": -1.0,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 55.44,
    "currency": "USD"
@@ -99,18 +99,66 @@
   "Greek economy (Athens stock exchange)": {
    "ok": true,
    "items": 50
+  },
+  "Trends Journal (Gerald Celente)": {
+   "ok": true,
+   "items": 20
+  },
+  "Trends Journal (site, via Google News)": {
+   "ok": true,
+   "items": 6
+  },
+  "ITM Trading (gold & silver dealer)": {
+   "ok": true,
+   "items": 10
+  },
+  "Shipping attacks & UKMTO alerts": {
+   "ok": true,
+   "items": 50
+  },
+  "US oil stockpile reports (EIA)": {
+   "ok": true,
+   "items": 50
+  },
+  "European Central Bank (official)": {
+   "ok": true,
+   "items": 15
+  },
+  "eKathimerini business (Greek paper, English)": {
+   "ok": true,
+   "items": 50
+  },
+  "Greek News Agenda (economy)": {
+   "ok": true,
+   "items": 10
+  },
+  "GDELT worldwide - silver": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22silver+price%22+sourcelang:english&mode=artlist&form"
+  },
+  "GDELT worldwide - oil": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=(brent+OR+%22crude+oil%22)+sourcelang:english&mode=artl"
+  },
+  "GDELT worldwide - Greek economy": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=(greece+OR+greek)+(banks+OR+economy+OR+%22athens+stock%"
+  },
+  "Reddit r/Wallstreetsilver (crowd mood)": {
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/Wallstreetsilver/new/.rss"
   }
  },
  "news_scores_24h": {
   "silver": 0.0,
   "silver_miners": 0.0,
-  "oil": -1.0,
+  "oil": 0.0,
   "nbg": 0.0,
   "motor_oil": 0.0,
   "jumbo": 0.0,
   "gold": 0.0,
-  "brent_crude": -1.0
+  "brent_crude": 0.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 95
+ "new_headlines": 68
 }

@@ -267,6 +267,9 @@ def fetch_headlines(feeds):
                               "published": _entry_time(e)})
                 n += 1
             status[name] = {"ok": True, "items": n}
+            if n == 0:   # say what came back, so an empty feed can be diagnosed
+                status[name]["note"] = (f"HTTP {r.status_code}, {r.headers.get('content-type', '?')}, "
+                                        f"{len(r.content)} bytes: " + r.text[:120].replace("\n", " "))
         except Exception as ex:
             status[name] = {"ok": False, "error": str(ex)[:150]}
     return items, status

@@ -1,12 +1,12 @@
 {
- "time": "2026-12-13T10:48:05Z",
+ "time": "2026-12-13T10:52:40Z",
  "status": "Trading normally.",
  "decisions": [
   {
    "asset": "silver",
    "name": "Silver (iShares Silver Trust fund)",
    "action": "WAIT",
-   "note": "market closed - price 39.32 is below its 50-day average (46.04); 20-day change -12.9%",
+   "note": "market closed - price 39.33 is below its 50-day average (45.73); 20-day change -10.9%",
    "news_score_24h": 0.0,
    "market_open": false,
    "price": 39.325,
@@ -16,7 +16,7 @@
    "asset": "silver_miners",
    "name": "Silver miners (Global X Silver Miners fund)",
    "action": "WAIT",
-   "note": "market closed - price 70.39 is below its 50-day average (75.63); 20-day change -5.7%",
+   "note": "market closed - price 70.42 is below its 50-day average (75.31); 20-day change -4.5%",
    "news_score_24h": 0.0,
    "market_open": false,
    "price": 70.42,
@@ -26,7 +26,7 @@
    "asset": "oil",
    "name": "Brent oil (United States Brent Oil fund)",
    "action": "WAIT",
-   "note": "market closed - price 55.45 is below its 50-day average (62.67); 20-day change -9.1%",
+   "note": "market closed - price 55.44 is below its 50-day average (62.52); 20-day change -9.2%",
    "news_score_24h": 0.0,
    "market_open": false,
    "price": 55.44,
@@ -36,7 +36,7 @@
    "asset": "nbg",
    "name": "National Bank of Greece",
    "action": "WAIT",
-   "note": "market closed - price 16.45 is above its 50-day average (16.34); 20-day change -4.2%",
+   "note": "market closed - price 16.45 is above its 50-day average (16.33); 20-day change -4.7%",
    "news_score_24h": 0.0,
    "market_open": false,
    "price": 16.45,
@@ -46,7 +46,7 @@
    "asset": "motor_oil",
    "name": "Motor Oil Hellas",
    "action": "WAIT",
-   "note": "market closed - price 53.20 is below its 50-day average (62.63); 20-day change -14.3%",
+   "note": "market closed - price 53.20 is below its 50-day average (62.35); 20-day change -15.1%",
    "news_score_24h": 0.0,
    "market_open": false,
    "price": 53.2,
@@ -56,7 +56,7 @@
    "asset": "jumbo",
    "name": "Jumbo",
    "action": "WAIT",
-   "note": "market closed - price 27.28 is above its 50-day average (26.37); 20-day change +2.2%",
+   "note": "market closed - price 27.28 is above its 50-day average (26.44); 20-day change +0.4%",
    "news_score_24h": 0.0,
    "market_open": false,
    "price": 27.28,
@@ -160,8 +160,10 @@
   "brent_crude": 0.0,
   "eurusd": 1.0,
   "gbpeur": 0.0,
-  "dollar_index": 0.0
+  "dollar_index": 0.0,
+  "gold_weekend_paxg": 0.0,
+  "gold_weekend_xaut": 0.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 2
+ "new_headlines": 12
 }

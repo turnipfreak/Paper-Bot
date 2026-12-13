@@ -1,0 +1,32 @@
+name: Re-run past-year replay
+
+on:
+  workflow_dispatch:          # run by hand after changing settings in config.yaml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paper-bot
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python run_backtest.py && python dashboard.py
+      - name: Save results
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add state docs
+          git diff --cached --quiet || git commit -m "Backtest $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase --quiet || true
+          git push

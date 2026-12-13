@@ -1,36 +1,36 @@
 {
- "time": "2026-12-13T10:52:40Z",
+ "time": "2026-12-13T11:04:42Z",
  "status": "Trading normally.",
  "decisions": [
   {
    "asset": "silver",
-   "name": "Silver (iShares Silver Trust fund)",
+   "name": "Silver (WisdomTree Physical Silver, Amsterdam)",
    "action": "WAIT",
-   "note": "market closed - price 39.33 is below its 50-day average (45.73); 20-day change -10.9%",
+   "note": "market closed - price 36.44 is below its 50-day average (41.23); 20-day change -5.9%",
    "news_score_24h": 0.0,
    "market_open": false,
-   "price": 39.325,
-   "currency": "USD"
+   "price": 36.435,
+   "currency": "EUR"
   },
   {
    "asset": "silver_miners",
-   "name": "Silver miners (Global X Silver Miners fund)",
+   "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
-   "note": "market closed - price 70.42 is below its 50-day average (75.31); 20-day change -4.5%",
+   "note": "market closed - price 30.50 is below its 50-day average (31.67); 20-day change +1.0%",
    "news_score_24h": 0.0,
    "market_open": false,
-   "price": 70.42,
-   "currency": "USD"
+   "price": 30.495,
+   "currency": "EUR"
   },
   {
    "asset": "oil",
-   "name": "Brent oil (United States Brent Oil fund)",
+   "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
-   "note": "market closed - price 55.44 is below its 50-day average (62.52); 20-day change -9.2%",
+   "note": "market closed - price 83.15 is below its 50-day average (90.86); 20-day change -4.1%",
    "news_score_24h": 0.0,
    "market_open": false,
-   "price": 55.44,
-   "currency": "USD"
+   "price": 83.15,
+   "currency": "EUR"
   },
   {
    "asset": "nbg",
@@ -65,12 +65,12 @@
  ],
  "feeds": {
   "Kitco (gold & silver)": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:kitco.com+silver+OR+gold&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Silver market headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=silver+price&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -81,32 +81,32 @@
    "items": 15
   },
   "Oil & Hormuz headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=brent+crude+OR+hormuz+OR+opec&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "National Bank of Greece news": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22National+Bank+of+Greece%22&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Motor Oil Hellas news": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Motor+Oil+Hellas%22&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Jumbo news": {
-   "ok": true,
-   "items": 47
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Jumbo+Greece+retailer+OR+%22Jumbo+SA%22&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Greek economy (Athens stock exchange)": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Athens+stock+exchange%22+OR+%22Greek+banks%22&hl=en-GB&gl=GB&ce"
   },
   "Trends Journal (Gerald Celente)": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://trendsinthenews.substack.com/feed"
+   "ok": true,
+   "items": 20
   },
   "Trends Journal (site, via Google News)": {
-   "ok": true,
-   "items": 6
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:trendsjournal.com&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "ITM Trading (gold & silver dealer)": {
    "ok": true,
@@ -117,36 +117,36 @@
    "items": 15
   },
   "Francis Hunt interviews (via Google News)": {
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Francis+Hunt%22+gold+OR+silver+OR+%22market+sniper%22&hl=en-GB&"
   },
   "Shipping attacks & UKMTO alerts": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=UKMTO+OR+JMIC+OR+%22tanker+attacked%22+OR+%22vessel+struck%22&hl=e"
   },
   "US oil stockpile reports (EIA)": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EIA+crude+inventories+OR+%22crude+stocks%22&hl=en-GB&gl=GB&ceid=GB"
   },
   "European Central Bank (official)": {
    "ok": true,
    "items": 15
   },
   "eKathimerini business (Greek paper, English)": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ekathimerini.com+economy+OR+banks+OR+business&hl=en-GB&gl=GB&"
   },
   "Greek News Agenda (economy)": {
    "ok": true,
    "items": 10
   },
   "Dollar & euro headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22dollar+index%22+OR+%22euro+dollar%22+OR+EUR%2FUSD+OR+forex&hl=e"
   },
   "Pound headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=sterling+OR+%22pound+euro%22+OR+GBP%2FEUR&hl=en-GB&gl=GB&ceid=GB:e"
   }
  },
  "news_scores_24h": {
@@ -165,5 +165,5 @@
   "gold_weekend_xaut": 0.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 12
+ "new_headlines": 0
 }

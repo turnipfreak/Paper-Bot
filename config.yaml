@@ -193,6 +193,11 @@ feeds:
     assets: [silver, silver_miners, gold]
     trust: 0.5
 
+  - name: The Market Sniper (Francis Hunt, YouTube)
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UCIGYZT06DvNHSY1zrwuFkAw
+    assets: [silver, silver_miners, gold, dollar_index]
+    trust: 0.5
+
   # ---------------- added 13 Dec: unusual sources ----------------
   - name: Shipping attacks & UKMTO alerts
     url: https://news.google.com/rss/search?q=UKMTO+OR+JMIC+OR+%22tanker+attacked%22+OR+%22vessel+struck%22&hl=en-GB&gl=GB&ceid=GB:en

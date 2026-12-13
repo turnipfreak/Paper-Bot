@@ -30,6 +30,17 @@ def main():
         raise SystemExit("!! Could not get price history from Yahoo Finance - try the replay again later.")
 
     fx = daily[tb.FX_TICKER].ffill().bfill()
+
+    # data check: a real fund almost never moves 50%+ in one day - that's usually a glitch in the data
+    glitches = []
+    for a in cfg["assets"] + cfg.get("benchmarks", []):
+        if a["ticker"] in daily.columns and not a["ticker"].endswith("-USD"):
+            s_ = daily[a["ticker"]].dropna()
+            for d_, ch in s_.pct_change().abs().items():
+                if ch > 0.5:
+                    glitches.append(f"{a['name']}: {ch:.0%} one-day move on {d_.date()} - probably bad data")
+    for g in glitches:
+        print("!! DATA CHECK:", g)
     start_date = daily.index[-1] - pd.Timedelta(days=365)
     dates = daily.index[daily.index >= start_date]
 
@@ -112,6 +123,7 @@ def main():
         "trades": len(trades), "fees_paid_eur": round(fees_paid, 2),
         "still_holding": list(pf["positions"].keys()),
         "comparisons": comparisons, "curves": curves, "trade_list": trades,
+        "data_warnings": glitches,
         "note": "Price rules only - old headlines aren't available, so no news brake in the replay. "
                 "'Just hold' returns are in each asset's own currency; the bot is valued in euros. "
                 "One year is a small sample: a good result may be luck.",

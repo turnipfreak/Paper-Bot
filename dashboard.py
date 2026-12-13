@@ -192,7 +192,7 @@ if (B){
   if (window.Chart) new Chart(document.getElementById("btChart"),{type:"line",data:{datasets:ds},options:{parsing:true,interaction:{mode:"nearest",intersect:false},
     scales:{x:{type:"category",labels:[...new Set(Object.values(B.curves).flatMap(c=>c.map(p=>p.date)))].sort(),ticks:{maxTicksLimit:8}},y:{ticks:{callback:v=>"€"+v.toLocaleString()}}},plugins:{legend:{labels:{boxWidth:12}}}}});
   table("btTable",["Compared with","Return over the year"],[["<b>Bot (paper rules)</b>",pct(B.return_pct)]].concat(B.comparisons.map(c=>[esc(c.name),pct(c.return_pct)])));
-  document.getElementById("btNote").textContent = B.note;
+  document.getElementById("btNote").textContent = B.note + ((B.data_warnings||[]).length ? "  DATA WARNING: " + B.data_warnings.join("; ") : "");
 }
 
 table("headlines",["Seen","Source","Headline","Score","Price after 24h"],D.headlines.slice().reverse().map(h=>[

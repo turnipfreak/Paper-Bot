@@ -41,12 +41,11 @@ strategy:
 #  To remove one: delete its block, or put # in front of each line.
 # ---------------------------------------------------------------------
 assets:
-  # European-listed versions you can actually buy as an EU/Greek resident,
-  # all priced in euros (no currency conversion fees).
+  # European-listed versions you can actually buy as an EU/Greek resident.
   - id: silver
-    name: Silver (WisdomTree Physical Silver, Amsterdam)
-    ticker: PHAG.AS
-    currency: EUR
+    name: Silver (WisdomTree Physical Silver, London)
+    ticker: PHAG.L          # same fund as PHAG.AS (Amsterdam, EUR) - Yahoo's Amsterdam history has a glitch
+    currency: USD
     trade: true
 
   - id: silver_miners

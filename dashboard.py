@@ -200,7 +200,7 @@ table("headlines",["Seen","Source","Headline","Score","Price after 24h"],D.headl
   Object.entries(h.scores).map(([a,s])=>`${esc(N(a))}: ${s>0?'+':''}${s}`).join("<br>"),
   Object.entries(h.move_pct||{}).map(([a,m])=>`${esc(N(a))}: ${pct(m)}`).join("<br>") || "<span class='small'>waiting</span>"]));
 
-table("feeds",["Feed","Status"],Object.entries(L.feeds||{}).map(([n,s])=>[esc(n), s.ok? `ok (${s.items} items)` : `<span class="down">failed: ${esc(s.error)}</span>`]));
+table("feeds",["Feed","Status"],Object.entries(L.feeds||{}).map(([n,s])=>[esc(n), s.ok? (s.skipped? `<span class="small">waiting (${esc(s.skipped)})</span>` : `ok (${s.items} items)`) : `<span class="down">failed: ${esc(s.error)}</span>`]));
 </script></body></html>
 """
 

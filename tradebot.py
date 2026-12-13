@@ -245,8 +245,13 @@ def fetch_headlines(feeds):
     import requests
     items, status = [], {}
     headers = {"User-Agent": "Mozilla/5.0 (compatible; paper-trading-bot/1.0)"}
+    hour = now_utc().hour
     for feed in feeds:
         name = feed["name"]
+        every = int(feed.get("every_hours", 1))
+        if every > 1 and hour % every != int(feed.get("offset", 0)) % every:
+            status[name] = {"ok": True, "items": 0, "skipped": f"reads every {every} hours"}
+            continue
         if "gdeltproject.org" in feed["url"]:
             time.sleep(6)          # GDELT asks for at most one request every 5 seconds
         try:

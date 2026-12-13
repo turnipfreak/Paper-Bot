@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T11:49:53Z",
+ "time": "2026-12-13T12:40:49Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -61,6 +61,46 @@
    "market_open": false,
    "price": 27.28,
    "currency": "EUR"
+  },
+  {
+   "asset": "btc",
+   "name": "Bitcoin",
+   "action": "WAIT",
+   "note": "price 47,714.99 is below its 50-day average (64,332.63); 20-day change -22.0%",
+   "news_score_24h": -2.0,
+   "market_open": true,
+   "price": 47714.9883,
+   "currency": "USD"
+  },
+  {
+   "asset": "eth",
+   "name": "Ethereum",
+   "action": "WAIT",
+   "note": "price 1,471.93 is below its 50-day average (1,856.14); 20-day change -13.9%",
+   "news_score_24h": -1.0,
+   "market_open": true,
+   "price": 1471.9301,
+   "currency": "USD"
+  },
+  {
+   "asset": "ltc",
+   "name": "Litecoin",
+   "action": "WAIT",
+   "note": "price 40.33 is below its 50-day average (45.82); 20-day change -2.6%",
+   "news_score_24h": -1.0,
+   "market_open": true,
+   "price": 40.331,
+   "currency": "USD"
+  },
+  {
+   "asset": "sol",
+   "name": "Solana",
+   "action": "WAIT",
+   "note": "price 57.52 is below its 50-day average (76.96); 20-day change -20.1%",
+   "news_score_24h": -5.0,
+   "market_open": true,
+   "price": 57.52,
+   "currency": "USD"
   }
  ],
  "feeds": {
@@ -167,6 +207,42 @@
   "TradingView (euro & dollar news)": {
    "ok": true,
    "items": 50
+  },
+  "CoinDesk": {
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
+  },
+  "Cointelegraph": {
+   "ok": true,
+   "items": 30
+  },
+  "Decrypt": {
+   "ok": true,
+   "items": 37
+  },
+  "The Block (via Google News)": {
+   "ok": true,
+   "items": 50
+  },
+  "Litecoin news": {
+   "ok": true,
+   "items": 50
+  },
+  "RISK - crypto hacks & exploits": {
+   "ok": true,
+   "items": 50
+  },
+  "RISK - Rekt News (hack reports, via Google News)": {
+   "ok": true,
+   "items": 50
+  },
+  "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)": {
+   "ok": true,
+   "items": 50
+  },
+  "RISK - liquidations, ETF flows & stablecoin depegs": {
+   "ok": true,
+   "items": 38
   }
  },
  "news_scores_24h": {
@@ -182,8 +258,12 @@
   "gbpeur": -1.5,
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
-  "gold_weekend_xaut": 0.0
+  "gold_weekend_xaut": 0.0,
+  "btc": -2.0,
+  "eth": -1.0,
+  "ltc": -1.0,
+  "sol": -5.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 2
+ "new_headlines": 99
 }

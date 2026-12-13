@@ -108,6 +108,19 @@ assets:
     currency: USD
     trade: false
 
+  # ---- tokenised gold: trades 24/7, so it shows gold's mood at weekends ----
+  - id: gold_weekend_paxg
+    name: Tokenised gold PAXG (24/7) - info only
+    ticker: PAXG-USD
+    currency: USD
+    trade: false
+
+  - id: gold_weekend_xaut
+    name: Tokenised gold XAUT (24/7) - info only
+    ticker: XAUT-USD
+    currency: USD
+    trade: false
+
 # Benchmarks: what the bot has to beat to be worth anything.
 benchmarks:
   - id: sp500

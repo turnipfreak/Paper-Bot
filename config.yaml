@@ -138,6 +138,37 @@ assets:
     trade: false
     topics: [gold]
 
+  # ---- crypto: added 13 Dec to "follow for a bit" with FAKE money ----
+  # Crypto trades 24/7 and swings far more than the assets above, so treat
+  # results as a learning exercise. Set trade: false to just watch.
+  - id: btc
+    name: Bitcoin
+    ticker: BTC-USD
+    currency: USD
+    trade: true
+    topics: [bitcoin, btc, crypto, cryptocurrency, crypto market]
+
+  - id: eth
+    name: Ethereum
+    ticker: ETH-USD
+    currency: USD
+    trade: true
+    topics: [ethereum, ether, eth, crypto, cryptocurrency, crypto market]
+
+  - id: ltc
+    name: Litecoin
+    ticker: LTC-USD
+    currency: USD
+    trade: true
+    topics: [litecoin, ltc, crypto, cryptocurrency, crypto market]
+
+  - id: sol
+    name: Solana
+    ticker: SOL-USD
+    currency: USD
+    trade: true
+    topics: [solana, sol, crypto, cryptocurrency, crypto market]
+
 # Benchmarks: what the bot has to beat to be worth anything.
 benchmarks:
   - id: sp500
@@ -307,6 +338,63 @@ feeds:
     trust: 1
     match_topic: true
 
+  # ---------------- added 13 Dec: crypto ----------------
+  # General crypto news. match_topic: true so a Solana story only scores Solana
+  # (headlines saying just "crypto" count for all four).
+  - name: CoinDesk
+    url: https://www.coindesk.com/arc/outboundfeeds/rss/
+    assets: [btc, eth, ltc, sol]
+    trust: 1
+    match_topic: true
+
+  - name: Cointelegraph
+    url: https://cointelegraph.com/rss
+    assets: [btc, eth, ltc, sol]
+    trust: 1
+    match_topic: true
+
+  - name: Decrypt
+    url: https://decrypt.co/feed
+    assets: [btc, eth, ltc, sol]
+    trust: 0.5
+    match_topic: true
+
+  - name: The Block (via Google News)
+    url: https://news.google.com/rss/search?q=site:theblock.co+bitcoin+OR+ethereum+OR+litecoin+OR+solana&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [btc, eth, ltc, sol]
+    trust: 1
+    match_topic: true
+
+  - name: Litecoin news
+    url: https://news.google.com/rss/search?q=litecoin+OR+%22LTC+price%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [ltc]
+    trust: 1
+
+  # Risk-warning feeds: hacks, exchange trouble, regulators, forced selling.
+  # These mostly produce bad-news scores, which trip the news brake.
+  - name: RISK - crypto hacks & exploits
+    url: https://news.google.com/rss/search?q=crypto+hack+OR+exploit+OR+%22exchange+hacked%22+OR+%22rug+pull%22+OR+drained&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [btc, eth, ltc, sol]
+    trust: 1
+    match_topic: true
+
+  - name: RISK - Rekt News (hack reports, via Google News)
+    url: https://news.google.com/rss/search?q=site:rekt.news&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [eth, sol]
+    trust: 0.5
+
+  - name: RISK - crypto regulation (SEC, MiCA, ESMA, FCA)
+    url: https://news.google.com/rss/search?q=crypto+SEC+OR+MiCA+OR+ESMA+OR+FCA+OR+%22crypto+ban%22+OR+%22crypto+regulation%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [btc, eth, ltc, sol]
+    trust: 1
+    match_topic: true
+
+  - name: RISK - liquidations, ETF flows & stablecoin depegs
+    url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22bitcoin+ETF%22+outflows+OR+inflows+OR+stablecoin+depeg&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [btc, eth, ltc, sol]
+    trust: 1
+    match_topic: true
+
 # ---------------------------------------------------------------------
 #  HEADLINE WORDS
 #  Each bullish word found in a headline = +1, each bearish word = -1
@@ -350,3 +438,15 @@ keywords:
     gbpeur:
       bullish: [pound rises, pound gains, sterling rises, sterling gains, boe hike]
       bearish: [pound falls, pound slides, sterling falls, sterling slides, boe cut]
+    btc:
+      bullish: [etf approval, etf approved, etf inflows, inflows, adoption, institutional buying, all-time high, upgrade, halving]
+      bearish: [hack, hacked, exploit, drained, rug pull, exchange collapse, insolvent, delisting, delisted, sec lawsuit, lawsuit, ban, crackdown, liquidations, outflows, depeg, outage, network halted]
+    eth:
+      bullish: [etf approval, etf approved, etf inflows, inflows, adoption, institutional buying, all-time high, upgrade, halving]
+      bearish: [hack, hacked, exploit, drained, rug pull, exchange collapse, insolvent, delisting, delisted, sec lawsuit, lawsuit, ban, crackdown, liquidations, outflows, depeg, outage, network halted]
+    ltc:
+      bullish: [etf approval, etf approved, etf inflows, inflows, adoption, institutional buying, all-time high, upgrade, halving]
+      bearish: [hack, hacked, exploit, drained, rug pull, exchange collapse, insolvent, delisting, delisted, sec lawsuit, lawsuit, ban, crackdown, liquidations, outflows, depeg, outage, network halted]
+    sol:
+      bullish: [etf approval, etf approved, etf inflows, inflows, adoption, institutional buying, all-time high, upgrade, halving]
+      bearish: [hack, hacked, exploit, drained, rug pull, exchange collapse, insolvent, delisting, delisted, sec lawsuit, lawsuit, ban, crackdown, liquidations, outflows, depeg, outage, network halted]

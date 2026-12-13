@@ -1,13 +1,123 @@
 {
- "generated": "2026-12-13T11:09:02Z",
- "headlines_total": 228,
- "price_points": 137,
+ "generated": "2026-12-13T11:14:22Z",
+ "headlines_total": 347,
+ "price_points": 153,
  "collecting_since": "2026-12-13T10:09:11Z",
  "min_sample": 20,
  "windows": {
   "1h": {
-   "by_source": [],
-   "by_asset": []
+   "by_source": [
+    {
+     "name": "Oil & Hormuz headlines",
+     "checked": 36,
+     "hit_rate": 0.0,
+     "avg_after_good": 0.0,
+     "avg_after_bad": 0.0,
+     "avg_after_neutral": 0.0,
+     "gap": 0.0,
+     "n_good": 3,
+     "n_bad": 33,
+     "too_early": false
+    },
+    {
+     "name": "Kitco (gold & silver)",
+     "checked": 2,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.0,
+     "avg_after_neutral": 0.0,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 2,
+     "too_early": true
+    },
+    {
+     "name": "US Federal Reserve (official)",
+     "checked": 0,
+     "hit_rate": null,
+     "avg_after_good": null,
+     "avg_after_bad": null,
+     "avg_after_neutral": 0.0,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 0,
+     "too_early": true
+    },
+    {
+     "name": "OilPrice.com",
+     "checked": 6,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.0,
+     "avg_after_neutral": 0.0,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 6,
+     "too_early": true
+    },
+    {
+     "name": "Motor Oil Hellas news",
+     "checked": 0,
+     "hit_rate": null,
+     "avg_after_good": null,
+     "avg_after_bad": null,
+     "avg_after_neutral": 0.0,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 0,
+     "too_early": true
+    }
+   ],
+   "by_asset": [
+    {
+     "name": "brent_crude",
+     "checked": 22,
+     "hit_rate": 0.0,
+     "avg_after_good": 0.0,
+     "avg_after_bad": 0.0,
+     "avg_after_neutral": 0.0,
+     "gap": 0.0,
+     "n_good": 3,
+     "n_bad": 19,
+     "too_early": false
+    },
+    {
+     "name": "motor_oil",
+     "checked": 20,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.0,
+     "avg_after_neutral": 0.0,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 20,
+     "too_early": false
+    },
+    {
+     "name": "gold",
+     "checked": 2,
+     "hit_rate": 0.0,
+     "avg_after_good": null,
+     "avg_after_bad": 0.0,
+     "avg_after_neutral": 0.0,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 2,
+     "too_early": true
+    },
+    {
+     "name": "nbg",
+     "checked": 0,
+     "hit_rate": null,
+     "avg_after_good": null,
+     "avg_after_bad": null,
+     "avg_after_neutral": 0.0,
+     "gap": null,
+     "n_good": 0,
+     "n_bad": 0,
+     "too_early": true
+    }
+   ]
   },
   "4h": {
    "by_source": [],

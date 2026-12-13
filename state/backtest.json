@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-13T11:46:23Z",
+ "generated": "2026-12-13T12:33:06Z",
  "period": "2025-12-13 to 2026-12-13",
  "start_cash": 10000.0,
- "final_equity": 12163.91,
- "return_pct": 21.64,
- "max_drawdown_pct": -16.94,
- "trades": 123,
- "fees_paid_eur": 437.19,
+ "final_equity": 10352.95,
+ "return_pct": 3.53,
+ "max_drawdown_pct": -25.92,
+ "trades": 215,
+ "fees_paid_eur": 646.55,
  "still_holding": [
   "jumbo"
  ],
  "comparisons": [
   {
    "name": "Just hold all of them equally",
-   "return_pct": 33.16
+   "return_pct": 0.87
   },
   {
    "name": "Just hold: Silver (WisdomTree Physical Silver, London)",
@@ -38,6 +38,22 @@
   {
    "name": "Just hold: Jumbo",
    "return_pct": 8.56
+  },
+  {
+   "name": "Just hold: Bitcoin",
+   "return_pct": -42.4
+  },
+  {
+   "name": "Just hold: Ethereum",
+   "return_pct": -48.56
+  },
+  {
+   "name": "Just hold: Litecoin",
+   "return_pct": -46.25
+  },
+  {
+   "name": "Just hold: Solana",
+   "return_pct": -53.03
   },
   {
    "name": "Benchmark: S&P 500 (SPY fund)",
@@ -132,1387 +148,1387 @@
    },
    {
     "date": "2026-01-02",
-    "equity": 10225.49
+    "equity": 10222.22
    },
    {
     "date": "2026-01-03",
-    "equity": 10225.49
+    "equity": 10222.0
    },
    {
     "date": "2026-01-04",
-    "equity": 10225.49
+    "equity": 10231.93
    },
    {
     "date": "2026-01-05",
-    "equity": 10449.52
+    "equity": 10514.91
    },
    {
     "date": "2026-01-06",
-    "equity": 10578.2
+    "equity": 10678.07
    },
    {
     "date": "2026-01-07",
-    "equity": 10447.5
+    "equity": 10477.45
    },
    {
     "date": "2026-01-08",
-    "equity": 10453.32
+    "equity": 10448.44
    },
    {
     "date": "2026-01-09",
-    "equity": 10567.95
+    "equity": 10561.67
    },
    {
     "date": "2026-01-10",
-    "equity": 10567.95
+    "equity": 10556.27
    },
    {
     "date": "2026-01-11",
-    "equity": 10567.95
+    "equity": 10524.6
    },
    {
     "date": "2026-01-12",
-    "equity": 10803.81
+    "equity": 10767.24
    },
    {
     "date": "2026-01-13",
-    "equity": 10953.31
+    "equity": 11038.64
    },
    {
     "date": "2026-01-14",
-    "equity": 11058.92
+    "equity": 11187.86
    },
    {
     "date": "2026-01-15",
-    "equity": 11061.24
+    "equity": 11121.91
    },
    {
     "date": "2026-01-16",
-    "equity": 11038.22
+    "equity": 11124.09
    },
    {
     "date": "2026-01-17",
-    "equity": 11038.22
+    "equity": 11117.86
    },
    {
     "date": "2026-01-18",
-    "equity": 11038.22
+    "equity": 11037.83
    },
    {
     "date": "2026-01-19",
-    "equity": 11342.34
+    "equity": 11235.67
    },
    {
     "date": "2026-01-20",
-    "equity": 11258.38
+    "equity": 10918.61
    },
    {
     "date": "2026-01-21",
-    "equity": 11333.04
+    "equity": 10911.85
    },
    {
     "date": "2026-01-22",
-    "equity": 11518.69
+    "equity": 11094.11
    },
    {
     "date": "2026-01-23",
-    "equity": 11750.12
+    "equity": 11321.05
    },
    {
     "date": "2026-01-24",
-    "equity": 11750.12
+    "equity": 11321.05
    },
    {
     "date": "2026-01-25",
-    "equity": 11750.12
+    "equity": 11321.05
    },
    {
     "date": "2026-01-26",
-    "equity": 12110.94
+    "equity": 11683.81
    },
    {
     "date": "2026-01-27",
-    "equity": 11987.21
+    "equity": 11556.32
    },
    {
     "date": "2026-01-28",
-    "equity": 12196.6
+    "equity": 11761.74
    },
    {
     "date": "2026-01-29",
-    "equity": 12132.97
+    "equity": 11692.56
    },
    {
     "date": "2026-01-30",
-    "equity": 11467.19
+    "equity": 11025.17
    },
    {
     "date": "2026-01-31",
-    "equity": 11467.19
+    "equity": 11025.17
    },
    {
     "date": "2026-02-01",
-    "equity": 11467.19
+    "equity": 11025.17
    },
    {
     "date": "2026-02-02",
-    "equity": 10926.9
+    "equity": 10491.51
    },
    {
     "date": "2026-02-03",
-    "equity": 11452.11
+    "equity": 11011.52
    },
    {
     "date": "2026-02-04",
-    "equity": 11437.26
+    "equity": 10990.79
    },
    {
     "date": "2026-02-05",
-    "equity": 11036.69
+    "equity": 10590.78
    },
    {
     "date": "2026-02-06",
-    "equity": 11140.04
+    "equity": 10690.23
    },
    {
     "date": "2026-02-07",
-    "equity": 11140.04
+    "equity": 10690.23
    },
    {
     "date": "2026-02-08",
-    "equity": 11140.04
+    "equity": 10690.23
    },
    {
     "date": "2026-02-09",
-    "equity": 11212.18
+    "equity": 10762.08
    },
    {
     "date": "2026-02-10",
-    "equity": 11223.86
+    "equity": 10774.91
    },
    {
     "date": "2026-02-11",
-    "equity": 11250.02
+    "equity": 10799.19
    },
    {
     "date": "2026-02-12",
-    "equity": 11135.38
+    "equity": 10686.59
    },
    {
     "date": "2026-02-13",
-    "equity": 11114.18
+    "equity": 10669.96
    },
    {
     "date": "2026-02-14",
-    "equity": 11114.18
+    "equity": 10669.96
    },
    {
     "date": "2026-02-15",
-    "equity": 11114.18
+    "equity": 10669.96
    },
    {
     "date": "2026-02-16",
-    "equity": 11094.75
+    "equity": 10650.21
    },
    {
     "date": "2026-02-17",
-    "equity": 11043.73
+    "equity": 10602.93
    },
    {
     "date": "2026-02-18",
-    "equity": 11209.58
+    "equity": 10756.63
    },
    {
     "date": "2026-02-19",
-    "equity": 11193.82
+    "equity": 10740.05
    },
    {
     "date": "2026-02-20",
-    "equity": 11121.4
+    "equity": 10672.81
    },
    {
     "date": "2026-02-21",
-    "equity": 11121.4
+    "equity": 10672.81
    },
    {
     "date": "2026-02-22",
-    "equity": 11121.4
+    "equity": 10672.81
    },
    {
     "date": "2026-02-23",
-    "equity": 11143.33
+    "equity": 10693.07
    },
    {
     "date": "2026-02-24",
-    "equity": 11201.62
+    "equity": 10747.25
    },
    {
     "date": "2026-02-25",
-    "equity": 11253.03
+    "equity": 10797.19
    },
    {
     "date": "2026-02-26",
-    "equity": 11304.29
+    "equity": 10844.5
    },
    {
     "date": "2026-02-27",
-    "equity": 11362.08
+    "equity": 10899.49
    },
    {
     "date": "2026-02-28",
-    "equity": 11362.08
+    "equity": 10899.49
    },
    {
     "date": "2026-03-01",
-    "equity": 11362.08
+    "equity": 10899.49
    },
    {
     "date": "2026-03-02",
-    "equity": 11543.89
+    "equity": 11066.95
    },
    {
     "date": "2026-03-03",
-    "equity": 11347.6
+    "equity": 10877.29
    },
    {
     "date": "2026-03-04",
-    "equity": 11263.13
+    "equity": 10799.72
    },
    {
     "date": "2026-03-05",
-    "equity": 11277.34
+    "equity": 10809.41
    },
    {
     "date": "2026-03-06",
-    "equity": 11273.74
+    "equity": 10805.95
    },
    {
     "date": "2026-03-07",
-    "equity": 11273.74
+    "equity": 10805.95
    },
    {
     "date": "2026-03-08",
-    "equity": 11273.74
+    "equity": 10805.95
    },
    {
     "date": "2026-03-09",
-    "equity": 11673.68
+    "equity": 11175.53
    },
    {
     "date": "2026-03-10",
-    "equity": 11343.74
+    "equity": 10869.49
    },
    {
     "date": "2026-03-11",
-    "equity": 11315.68
+    "equity": 10838.19
    },
    {
     "date": "2026-03-12",
-    "equity": 11488.65
+    "equity": 10997.82
    },
    {
     "date": "2026-03-13",
-    "equity": 11567.99
+    "equity": 11071.33
    },
    {
     "date": "2026-03-14",
-    "equity": 11567.99
+    "equity": 11071.33
    },
    {
     "date": "2026-03-15",
-    "equity": 11567.99
+    "equity": 11060.7
    },
    {
     "date": "2026-03-16",
-    "equity": 11594.05
+    "equity": 11392.25
    },
    {
     "date": "2026-03-17",
-    "equity": 11634.02
+    "equity": 11297.9
    },
    {
     "date": "2026-03-18",
-    "equity": 11802.68
+    "equity": 11135.11
    },
    {
     "date": "2026-03-19",
-    "equity": 11839.65
+    "equity": 11087.15
    },
    {
     "date": "2026-03-20",
-    "equity": 11810.35
+    "equity": 11050.58
    },
    {
     "date": "2026-03-21",
-    "equity": 11810.35
+    "equity": 10863.28
    },
    {
     "date": "2026-03-22",
-    "equity": 11810.35
+    "equity": 10815.4
    },
    {
     "date": "2026-03-23",
-    "equity": 11555.19
+    "equity": 10650.68
    },
    {
     "date": "2026-03-24",
-    "equity": 11606.8
+    "equity": 10671.65
    },
    {
     "date": "2026-03-25",
-    "equity": 11522.31
+    "equity": 10593.24
    },
    {
     "date": "2026-03-26",
-    "equity": 11638.89
+    "equity": 10445.8
    },
    {
     "date": "2026-03-27",
-    "equity": 11682.52
+    "equity": 10388.16
    },
    {
     "date": "2026-03-28",
-    "equity": 11682.52
+    "equity": 10388.16
    },
    {
     "date": "2026-03-29",
-    "equity": 11682.52
+    "equity": 10388.16
    },
    {
     "date": "2026-03-30",
-    "equity": 11778.96
+    "equity": 10477.74
    },
    {
     "date": "2026-03-31",
-    "equity": 11767.94
+    "equity": 10465.25
    },
    {
     "date": "2026-04-01",
-    "equity": 11576.18
+    "equity": 10298.6
    },
    {
     "date": "2026-04-02",
-    "equity": 11740.01
+    "equity": 10381.13
    },
    {
     "date": "2026-04-03",
-    "equity": 11740.01
+    "equity": 10381.13
    },
    {
     "date": "2026-04-04",
-    "equity": 11740.01
+    "equity": 10381.13
    },
    {
     "date": "2026-04-05",
-    "equity": 11740.01
+    "equity": 10381.13
    },
    {
     "date": "2026-04-06",
-    "equity": 11740.01
+    "equity": 10381.13
    },
    {
     "date": "2026-04-07",
-    "equity": 11834.59
+    "equity": 10462.08
    },
    {
     "date": "2026-04-08",
-    "equity": 11477.57
+    "equity": 10033.79
    },
    {
     "date": "2026-04-09",
-    "equity": 11374.84
+    "equity": 9963.68
    },
    {
     "date": "2026-04-10",
-    "equity": 11372.39
+    "equity": 10018.42
    },
    {
     "date": "2026-04-11",
-    "equity": 11372.39
+    "equity": 10052.83
    },
    {
     "date": "2026-04-12",
-    "equity": 11372.39
+    "equity": 9879.03
    },
    {
     "date": "2026-04-13",
-    "equity": 11444.31
+    "equity": 10072.62
    },
    {
     "date": "2026-04-14",
-    "equity": 11427.79
+    "equity": 9988.23
    },
    {
     "date": "2026-04-15",
-    "equity": 11335.49
+    "equity": 9933.15
    },
    {
     "date": "2026-04-16",
-    "equity": 11277.76
+    "equity": 9910.55
    },
    {
     "date": "2026-04-17",
-    "equity": 11252.89
+    "equity": 10004.67
    },
    {
     "date": "2026-04-18",
-    "equity": 11252.89
+    "equity": 9854.39
    },
    {
     "date": "2026-04-19",
-    "equity": 11252.89
+    "equity": 9650.77
    },
    {
     "date": "2026-04-20",
-    "equity": 11073.79
+    "equity": 9672.88
    },
    {
     "date": "2026-04-21",
-    "equity": 10981.11
+    "equity": 9661.26
    },
    {
     "date": "2026-04-22",
-    "equity": 10940.71
+    "equity": 9741.87
    },
    {
     "date": "2026-04-23",
-    "equity": 10956.22
+    "equity": 9725.1
    },
    {
     "date": "2026-04-24",
-    "equity": 10957.74
+    "equity": 9691.63
    },
    {
     "date": "2026-04-25",
-    "equity": 10957.74
+    "equity": 9682.56
    },
    {
     "date": "2026-04-26",
-    "equity": 10957.74
+    "equity": 9764.77
    },
    {
     "date": "2026-04-27",
-    "equity": 10980.5
+    "equity": 9603.36
    },
    {
     "date": "2026-04-28",
-    "equity": 10964.48
+    "equity": 9523.21
    },
    {
     "date": "2026-04-29",
-    "equity": 11069.69
+    "equity": 9484.09
    },
    {
     "date": "2026-04-30",
-    "equity": 11000.45
+    "equity": 9455.44
    },
    {
     "date": "2026-05-01",
-    "equity": 11000.45
+    "equity": 9512.15
    },
    {
     "date": "2026-05-02",
-    "equity": 11000.45
+    "equity": 9537.12
    },
    {
     "date": "2026-05-03",
-    "equity": 11000.45
+    "equity": 9532.9
    },
    {
     "date": "2026-05-04",
-    "equity": 11123.03
+    "equity": 9582.03
    },
    {
     "date": "2026-05-05",
-    "equity": 11048.61
+    "equity": 9608.43
    },
    {
     "date": "2026-05-06",
-    "equity": 10835.56
+    "equity": 9608.9
    },
    {
     "date": "2026-05-07",
-    "equity": 10818.81
+    "equity": 9483.87
    },
    {
     "date": "2026-05-08",
-    "equity": 10794.7
+    "equity": 9460.22
    },
    {
     "date": "2026-05-09",
-    "equity": 10794.7
+    "equity": 9483.33
    },
    {
     "date": "2026-05-10",
-    "equity": 10794.7
+    "equity": 9632.82
    },
    {
     "date": "2026-05-11",
-    "equity": 10976.12
+    "equity": 9734.56
    },
    {
     "date": "2026-05-12",
-    "equity": 10974.34
+    "equity": 9668.69
    },
    {
     "date": "2026-05-13",
-    "equity": 11158.61
+    "equity": 9746.55
    },
    {
     "date": "2026-05-14",
-    "equity": 11004.74
+    "equity": 9705.38
    },
    {
     "date": "2026-05-15",
-    "equity": 10731.61
+    "equity": 9372.58
    },
    {
     "date": "2026-05-16",
-    "equity": 10731.61
+    "equity": 9264.77
    },
    {
     "date": "2026-05-17",
-    "equity": 10731.61
+    "equity": 9261.81
    },
    {
     "date": "2026-05-18",
-    "equity": 10765.92
+    "equity": 9287.73
    },
    {
     "date": "2026-05-19",
-    "equity": 10772.0
+    "equity": 9283.82
    },
    {
     "date": "2026-05-20",
-    "equity": 10687.33
+    "equity": 9229.01
    },
    {
     "date": "2026-05-21",
-    "equity": 10749.62
+    "equity": 9294.62
    },
    {
     "date": "2026-05-22",
-    "equity": 10683.93
+    "equity": 9188.04
    },
    {
     "date": "2026-05-23",
-    "equity": 10683.93
+    "equity": 9188.04
    },
    {
     "date": "2026-05-24",
-    "equity": 10683.93
+    "equity": 9188.04
    },
    {
     "date": "2026-05-25",
-    "equity": 10571.17
+    "equity": 9092.79
    },
    {
     "date": "2026-05-26",
-    "equity": 10605.8
+    "equity": 9122.58
    },
    {
     "date": "2026-05-27",
-    "equity": 10577.65
+    "equity": 9098.36
    },
    {
     "date": "2026-05-28",
-    "equity": 10481.04
+    "equity": 9015.26
    },
    {
     "date": "2026-05-29",
-    "equity": 10481.46
+    "equity": 9015.62
    },
    {
     "date": "2026-05-30",
-    "equity": 10481.46
+    "equity": 9015.62
    },
    {
     "date": "2026-05-31",
-    "equity": 10481.46
+    "equity": 9015.62
    },
    {
     "date": "2026-06-01",
-    "equity": 10454.8
+    "equity": 8992.69
    },
    {
     "date": "2026-06-02",
-    "equity": 10436.92
+    "equity": 8977.31
    },
    {
     "date": "2026-06-03",
-    "equity": 10349.87
+    "equity": 8902.44
    },
    {
     "date": "2026-06-04",
-    "equity": 10254.72
+    "equity": 8820.6
    },
    {
     "date": "2026-06-05",
-    "equity": 10301.18
+    "equity": 8860.55
    },
    {
     "date": "2026-06-06",
-    "equity": 10301.18
+    "equity": 8860.55
    },
    {
     "date": "2026-06-07",
-    "equity": 10301.18
+    "equity": 8860.55
    },
    {
     "date": "2026-06-08",
-    "equity": 10247.0
+    "equity": 8813.95
    },
    {
     "date": "2026-06-09",
-    "equity": 10246.14
+    "equity": 8813.21
    },
    {
     "date": "2026-06-10",
-    "equity": 10246.97
+    "equity": 8813.92
    },
    {
     "date": "2026-06-11",
-    "equity": 10313.22
+    "equity": 8870.91
    },
    {
     "date": "2026-06-12",
-    "equity": 10318.41
+    "equity": 8875.38
    },
    {
     "date": "2026-06-13",
-    "equity": 10318.41
+    "equity": 8875.38
    },
    {
     "date": "2026-06-14",
-    "equity": 10318.41
+    "equity": 8875.38
    },
    {
     "date": "2026-06-15",
-    "equity": 10297.0
+    "equity": 8856.96
    },
    {
     "date": "2026-06-16",
-    "equity": 10301.48
+    "equity": 8860.81
    },
    {
     "date": "2026-06-17",
-    "equity": 10279.71
+    "equity": 8842.09
    },
    {
     "date": "2026-06-18",
-    "equity": 10129.99
+    "equity": 8713.3
    },
    {
     "date": "2026-06-19",
-    "equity": 10161.9
+    "equity": 8740.75
    },
    {
     "date": "2026-06-20",
-    "equity": 10161.9
+    "equity": 8740.75
    },
    {
     "date": "2026-06-21",
-    "equity": 10161.9
+    "equity": 8740.75
    },
    {
     "date": "2026-06-22",
-    "equity": 10219.04
+    "equity": 8789.9
    },
    {
     "date": "2026-06-23",
-    "equity": 10195.16
+    "equity": 8769.36
    },
    {
     "date": "2026-06-24",
-    "equity": 10177.14
+    "equity": 8753.86
    },
    {
     "date": "2026-06-25",
-    "equity": 10166.83
+    "equity": 8744.99
    },
    {
     "date": "2026-06-26",
-    "equity": 10168.23
+    "equity": 8746.19
    },
    {
     "date": "2026-06-27",
-    "equity": 10168.23
+    "equity": 8746.19
    },
    {
     "date": "2026-06-28",
-    "equity": 10168.23
+    "equity": 8746.19
    },
    {
     "date": "2026-06-29",
-    "equity": 10247.44
+    "equity": 8814.33
    },
    {
     "date": "2026-06-30",
-    "equity": 10188.92
+    "equity": 8763.99
    },
    {
     "date": "2026-07-01",
-    "equity": 10292.93
+    "equity": 8850.63
    },
    {
     "date": "2026-07-02",
-    "equity": 10353.13
+    "equity": 8966.52
    },
    {
     "date": "2026-07-03",
-    "equity": 10418.12
+    "equity": 9046.61
    },
    {
     "date": "2026-07-04",
-    "equity": 10418.12
+    "equity": 9035.1
    },
    {
     "date": "2026-07-05",
-    "equity": 10418.12
+    "equity": 9030.97
    },
    {
     "date": "2026-07-06",
-    "equity": 10528.56
+    "equity": 9133.01
    },
    {
     "date": "2026-07-07",
-    "equity": 10458.35
+    "equity": 9048.98
    },
    {
     "date": "2026-07-08",
-    "equity": 10375.63
+    "equity": 8930.16
    },
    {
     "date": "2026-07-09",
-    "equity": 10489.34
+    "equity": 9030.42
    },
    {
     "date": "2026-07-10",
-    "equity": 10624.18
+    "equity": 9142.43
    },
    {
     "date": "2026-07-11",
-    "equity": 10624.18
+    "equity": 9113.6
    },
    {
     "date": "2026-07-12",
-    "equity": 10624.18
+    "equity": 9128.89
    },
    {
     "date": "2026-07-13",
-    "equity": 10602.08
+    "equity": 9054.04
    },
    {
     "date": "2026-07-14",
-    "equity": 10548.34
+    "equity": 9154.82
    },
    {
     "date": "2026-07-15",
-    "equity": 10623.88
+    "equity": 9196.79
    },
    {
     "date": "2026-07-16",
-    "equity": 10607.31
+    "equity": 9050.14
    },
    {
     "date": "2026-07-17",
-    "equity": 10585.06
+    "equity": 9024.0
    },
    {
     "date": "2026-07-18",
-    "equity": 10585.06
+    "equity": 9108.33
    },
    {
     "date": "2026-07-19",
-    "equity": 10585.06
+    "equity": 9134.12
    },
    {
     "date": "2026-07-20",
-    "equity": 10620.05
+    "equity": 9232.78
    },
    {
     "date": "2026-07-21",
-    "equity": 10717.88
+    "equity": 9329.21
    },
    {
     "date": "2026-07-22",
-    "equity": 10777.54
+    "equity": 9394.59
    },
    {
     "date": "2026-07-23",
-    "equity": 10831.3
+    "equity": 9409.41
    },
    {
     "date": "2026-07-24",
-    "equity": 10860.3
+    "equity": 9409.93
    },
    {
     "date": "2026-07-25",
-    "equity": 10860.3
+    "equity": 9426.43
    },
    {
     "date": "2026-07-26",
-    "equity": 10860.3
+    "equity": 9533.47
    },
    {
     "date": "2026-07-27",
-    "equity": 10854.22
+    "equity": 9413.77
    },
    {
     "date": "2026-07-28",
-    "equity": 10723.97
+    "equity": 9334.51
    },
    {
     "date": "2026-07-29",
-    "equity": 10890.25
+    "equity": 9441.3
    },
    {
     "date": "2026-07-30",
-    "equity": 10884.17
+    "equity": 9464.78
    },
    {
     "date": "2026-07-31",
-    "equity": 10833.88
+    "equity": 9256.99
    },
    {
     "date": "2026-08-01",
-    "equity": 10833.88
+    "equity": 9243.33
    },
    {
     "date": "2026-08-02",
-    "equity": 10833.88
+    "equity": 9271.92
    },
    {
     "date": "2026-08-03",
-    "equity": 10924.47
+    "equity": 9378.51
    },
    {
     "date": "2026-08-04",
-    "equity": 11013.54
+    "equity": 9454.73
    },
    {
     "date": "2026-08-05",
-    "equity": 10947.35
+    "equity": 9392.99
    },
    {
     "date": "2026-08-06",
-    "equity": 10985.28
+    "equity": 9408.69
    },
    {
     "date": "2026-08-07",
-    "equity": 11057.73
+    "equity": 9505.71
    },
    {
     "date": "2026-08-08",
-    "equity": 11057.73
+    "equity": 9507.72
    },
    {
     "date": "2026-08-09",
-    "equity": 11057.73
+    "equity": 9498.94
    },
    {
     "date": "2026-08-10",
-    "equity": 11189.81
+    "equity": 9507.3
    },
    {
     "date": "2026-08-11",
-    "equity": 11269.74
+    "equity": 9557.09
    },
    {
     "date": "2026-08-12",
-    "equity": 11343.17
+    "equity": 9619.28
    },
    {
     "date": "2026-08-13",
-    "equity": 11205.22
+    "equity": 9501.68
    },
    {
     "date": "2026-08-14",
-    "equity": 11394.96
+    "equity": 9664.15
    },
    {
     "date": "2026-08-15",
-    "equity": 11394.96
+    "equity": 9664.15
    },
    {
     "date": "2026-08-16",
-    "equity": 11394.96
+    "equity": 9664.15
    },
    {
     "date": "2026-08-17",
-    "equity": 11543.36
+    "equity": 9790.17
    },
    {
     "date": "2026-08-18",
-    "equity": 11432.32
+    "equity": 9695.04
    },
    {
     "date": "2026-08-19",
-    "equity": 11667.35
+    "equity": 9896.32
    },
    {
     "date": "2026-08-20",
-    "equity": 11787.95
+    "equity": 9995.75
    },
    {
     "date": "2026-08-21",
-    "equity": 11937.97
+    "equity": 10214.91
    },
    {
     "date": "2026-08-22",
-    "equity": 11937.97
+    "equity": 10193.61
    },
    {
     "date": "2026-08-23",
-    "equity": 11937.97
+    "equity": 10205.04
    },
    {
     "date": "2026-08-24",
-    "equity": 11902.25
+    "equity": 10219.78
    },
    {
     "date": "2026-08-25",
-    "equity": 11851.45
+    "equity": 10213.9
    },
    {
     "date": "2026-08-26",
-    "equity": 11813.01
+    "equity": 10187.03
    },
    {
     "date": "2026-08-27",
-    "equity": 11951.41
+    "equity": 10328.39
    },
    {
     "date": "2026-08-28",
-    "equity": 11965.6
+    "equity": 10280.73
    },
    {
     "date": "2026-08-29",
-    "equity": 11965.6
+    "equity": 10287.82
    },
    {
     "date": "2026-08-30",
-    "equity": 11965.6
+    "equity": 10277.96
    },
    {
     "date": "2026-08-31",
-    "equity": 11911.35
+    "equity": 10221.36
    },
    {
     "date": "2026-09-01",
-    "equity": 11844.85
+    "equity": 10113.01
    },
    {
     "date": "2026-09-02",
-    "equity": 11900.62
+    "equity": 10108.32
    },
    {
     "date": "2026-09-03",
-    "equity": 12247.22
+    "equity": 10472.83
    },
    {
     "date": "2026-09-04",
-    "equity": 12229.04
+    "equity": 10380.06
    },
    {
     "date": "2026-09-05",
-    "equity": 12229.04
+    "equity": 10399.12
    },
    {
     "date": "2026-09-06",
-    "equity": 12229.04
+    "equity": 10430.69
    },
    {
     "date": "2026-09-07",
-    "equity": 12221.78
+    "equity": 10377.96
    },
    {
     "date": "2026-09-08",
-    "equity": 12331.7
+    "equity": 10442.66
    },
    {
     "date": "2026-09-09",
-    "equity": 12432.19
+    "equity": 10512.32
    },
    {
     "date": "2026-09-10",
-    "equity": 12262.21
+    "equity": 10246.57
    },
    {
     "date": "2026-09-11",
-    "equity": 12350.3
+    "equity": 10383.63
    },
    {
     "date": "2026-09-12",
-    "equity": 12350.3
+    "equity": 10369.94
    },
    {
     "date": "2026-09-13",
-    "equity": 12350.3
+    "equity": 10297.84
    },
    {
     "date": "2026-09-14",
-    "equity": 12261.03
+    "equity": 10266.87
    },
    {
     "date": "2026-09-15",
-    "equity": 12323.75
+    "equity": 10191.8
    },
    {
     "date": "2026-09-16",
-    "equity": 12384.14
+    "equity": 10254.2
    },
    {
     "date": "2026-09-17",
-    "equity": 12452.99
+    "equity": 10368.08
    },
    {
     "date": "2026-09-18",
-    "equity": 12391.23
+    "equity": 10515.1
    },
    {
     "date": "2026-09-19",
-    "equity": 12391.23
+    "equity": 10543.44
    },
    {
     "date": "2026-09-20",
-    "equity": 12391.23
+    "equity": 10558.47
    },
    {
     "date": "2026-09-21",
-    "equity": 12327.64
+    "equity": 10779.36
    },
    {
     "date": "2026-09-22",
-    "equity": 12173.88
+    "equity": 10649.82
    },
    {
     "date": "2026-09-23",
-    "equity": 12262.34
+    "equity": 10627.74
    },
    {
     "date": "2026-09-24",
-    "equity": 12311.06
+    "equity": 10941.45
    },
    {
     "date": "2026-09-25",
-    "equity": 12342.19
+    "equity": 10976.09
    },
    {
     "date": "2026-09-26",
-    "equity": 12342.19
+    "equity": 10992.69
    },
    {
     "date": "2026-09-27",
-    "equity": 12342.19
+    "equity": 10957.06
    },
    {
     "date": "2026-09-28",
-    "equity": 12465.14
+    "equity": 10992.32
    },
    {
     "date": "2026-09-29",
-    "equity": 12412.05
+    "equity": 10885.2
    },
    {
     "date": "2026-09-30",
-    "equity": 12527.51
+    "equity": 11011.48
    },
    {
     "date": "2026-10-01",
-    "equity": 12413.04
+    "equity": 10981.75
    },
    {
     "date": "2026-10-02",
-    "equity": 12377.52
+    "equity": 11010.2
    },
    {
     "date": "2026-10-03",
-    "equity": 12377.52
+    "equity": 11053.36
    },
    {
     "date": "2026-10-04",
-    "equity": 12377.52
+    "equity": 11152.28
    },
    {
     "date": "2026-10-05",
-    "equity": 12424.65
+    "equity": 11139.69
    },
    {
     "date": "2026-10-06",
-    "equity": 12293.69
+    "equity": 11008.4
    },
    {
     "date": "2026-10-07",
-    "equity": 12388.5
+    "equity": 10804.62
    },
    {
     "date": "2026-10-08",
-    "equity": 12455.35
+    "equity": 10621.64
    },
    {
     "date": "2026-10-09",
-    "equity": 12433.32
+    "equity": 10626.12
    },
    {
     "date": "2026-10-10",
-    "equity": 12433.32
+    "equity": 10646.67
    },
    {
     "date": "2026-10-11",
-    "equity": 12433.32
+    "equity": 10673.78
    },
    {
     "date": "2026-10-12",
-    "equity": 12447.29
+    "equity": 10597.87
    },
    {
     "date": "2026-10-13",
-    "equity": 12497.58
+    "equity": 10640.55
    },
    {
     "date": "2026-10-14",
-    "equity": 12537.23
+    "equity": 10674.8
    },
    {
     "date": "2026-10-15",
-    "equity": 12559.73
+    "equity": 10693.66
    },
    {
     "date": "2026-10-16",
-    "equity": 12544.41
+    "equity": 10680.23
    },
    {
     "date": "2026-10-17",
-    "equity": 12544.41
+    "equity": 10680.23
    },
    {
     "date": "2026-10-18",
-    "equity": 12544.41
+    "equity": 10680.23
    },
    {
     "date": "2026-10-19",
-    "equity": 12626.05
+    "equity": 10750.87
    },
    {
     "date": "2026-10-20",
-    "equity": 12605.9
+    "equity": 10733.41
    },
    {
     "date": "2026-10-21",
-    "equity": 12565.53
+    "equity": 10699.23
    },
    {
     "date": "2026-10-22",
-    "equity": 12618.73
+    "equity": 10745.92
    },
    {
     "date": "2026-10-23",
-    "equity": 12721.12
+    "equity": 10835.59
    },
    {
     "date": "2026-10-24",
-    "equity": 12721.12
+    "equity": 10835.59
    },
    {
     "date": "2026-10-25",
-    "equity": 12721.12
+    "equity": 10835.59
    },
    {
     "date": "2026-10-26",
-    "equity": 12726.6
+    "equity": 10840.7
    },
    {
     "date": "2026-10-27",
-    "equity": 12693.37
+    "equity": 10811.16
    },
    {
     "date": "2026-10-28",
-    "equity": 12745.07
+    "equity": 10856.74
    },
    {
     "date": "2026-10-29",
-    "equity": 12568.09
+    "equity": 10704.74
    },
    {
     "date": "2026-10-30",
-    "equity": 12615.89
+    "equity": 10747.29
    },
    {
     "date": "2026-10-31",
-    "equity": 12615.89
+    "equity": 10747.29
    },
    {
     "date": "2026-11-01",
-    "equity": 12615.89
+    "equity": 10747.29
    },
    {
     "date": "2026-11-02",
-    "equity": 12489.54
+    "equity": 10635.0
    },
    {
     "date": "2026-11-03",
-    "equity": 12455.31
+    "equity": 10604.54
    },
    {
     "date": "2026-11-04",
-    "equity": 12333.35
+    "equity": 10497.17
    },
    {
     "date": "2026-11-05",
-    "equity": 12340.04
+    "equity": 10502.87
    },
    {
     "date": "2026-11-06",
-    "equity": 12264.57
+    "equity": 10438.63
    },
    {
     "date": "2026-11-07",
-    "equity": 12264.57
+    "equity": 10438.63
    },
    {
     "date": "2026-11-08",
-    "equity": 12264.57
+    "equity": 10438.63
    },
    {
     "date": "2026-11-09",
-    "equity": 12297.1
+    "equity": 10466.33
    },
    {
     "date": "2026-11-10",
-    "equity": 12328.99
+    "equity": 10493.47
    },
    {
     "date": "2026-11-11",
-    "equity": 12350.87
+    "equity": 10512.1
    },
    {
     "date": "2026-11-12",
-    "equity": 12319.52
+    "equity": 10485.4
    },
    {
     "date": "2026-11-13",
-    "equity": 12317.92
+    "equity": 10484.05
    },
    {
     "date": "2026-11-14",
-    "equity": 12317.92
+    "equity": 10484.05
    },
    {
     "date": "2026-11-15",
-    "equity": 12317.92
+    "equity": 10484.05
    },
    {
     "date": "2026-11-16",
-    "equity": 12364.74
+    "equity": 10523.9
    },
    {
     "date": "2026-11-17",
-    "equity": 12353.21
+    "equity": 10514.09
    },
    {
     "date": "2026-11-18",
-    "equity": 12304.94
+    "equity": 10473.02
    },
    {
     "date": "2026-11-19",
-    "equity": 12326.28
+    "equity": 10491.18
    },
    {
     "date": "2026-11-20",
-    "equity": 12251.93
+    "equity": 10427.9
    },
    {
     "date": "2026-11-21",
-    "equity": 12251.93
+    "equity": 10427.9
    },
    {
     "date": "2026-11-22",
-    "equity": 12251.93
+    "equity": 10427.9
    },
    {
     "date": "2026-11-23",
-    "equity": 12220.4
+    "equity": 10401.06
    },
    {
     "date": "2026-11-24",
-    "equity": 12199.91
+    "equity": 10383.61
    },
    {
     "date": "2026-11-25",
-    "equity": 12143.77
+    "equity": 10335.8
    },
    {
     "date": "2026-11-26",
-    "equity": 12139.88
+    "equity": 10332.5
    },
    {
     "date": "2026-11-27",
-    "equity": 12138.43
+    "equity": 10331.26
    },
    {
     "date": "2026-11-28",
-    "equity": 12138.43
+    "equity": 10331.26
    },
    {
     "date": "2026-11-29",
-    "equity": 12138.43
+    "equity": 10331.26
    },
    {
     "date": "2026-11-30",
-    "equity": 12146.14
+    "equity": 10337.82
    },
    {
     "date": "2026-12-01",
-    "equity": 12224.29
+    "equity": 10404.34
    },
    {
     "date": "2026-12-02",
-    "equity": 12279.89
+    "equity": 10451.66
    },
    {
     "date": "2026-12-03",
-    "equity": 12216.32
+    "equity": 10397.56
    },
    {
     "date": "2026-12-04",
-    "equity": 12271.66
+    "equity": 10444.65
    },
    {
     "date": "2026-12-05",
-    "equity": 12271.66
+    "equity": 10444.65
    },
    {
     "date": "2026-12-06",
-    "equity": 12271.66
+    "equity": 10444.65
    },
    {
     "date": "2026-12-07",
-    "equity": 12230.58
+    "equity": 10409.69
    },
    {
     "date": "2026-12-08",
-    "equity": 12153.77
+    "equity": 10344.32
    },
    {
     "date": "2026-12-09",
-    "equity": 12216.09
+    "equity": 10397.36
    },
    {
     "date": "2026-12-10",
-    "equity": 12211.74
+    "equity": 10393.66
    },
    {
     "date": "2026-12-11",
-    "equity": 12163.91
+    "equity": 10352.95
    },
    {
     "date": "2026-12-12",
-    "equity": 12163.91
+    "equity": 10352.95
    },
    {
     "date": "2026-12-13",
-    "equity": 12163.91
+    "equity": 10352.95
    }
   ],
   "S&P 500 (SPY fund)": [
@@ -1526,7 +1542,7 @@
    },
    {
     "date": "2025-12-17",
-    "equity": 9852.99
+    "equity": 9852.98
    },
    {
     "date": "2025-12-18",
@@ -1710,7 +1726,7 @@
    },
    {
     "date": "2026-02-25",
-    "equity": 10179.94
+    "equity": 10179.93
    },
    {
     "date": "2026-02-26",
@@ -3565,7 +3581,7 @@
    "time": "2025-12-17",
    "asset": "nbg",
    "side": "BUY",
-   "units": 125.611185,
+   "units": 125.611184,
    "price_eur": 12.7237,
    "value_eur": 1601.44,
    "fee_eur": 3.2,
@@ -3587,7 +3603,7 @@
    "time": "2025-12-29",
    "asset": "nbg",
    "side": "SELL",
-   "units": 125.611185,
+   "units": 125.611184,
    "price_eur": 12.7575,
    "value_eur": 1602.49,
    "fee_eur": 3.2,
@@ -3599,11 +3615,33 @@
    "time": "2026-01-02",
    "asset": "nbg",
    "side": "BUY",
-   "units": 122.82407,
+   "units": 122.824072,
    "price_eur": 13.2981,
    "value_eur": 1636.6,
    "fee_eur": 3.27,
    "reason": "trend up: price 13.30 vs 50-day avg 12.68, 20-day change +1.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-01-02",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.61427,
+   "price_eur": 2658.9774,
+   "value_eur": 1636.6,
+   "fee_eur": 3.27,
+   "reason": "trend up: price 3,124.42 vs 50-day avg 3,007.45, 20-day change +0.2%",
+   "headlines": []
+  },
+  {
+   "time": "2026-01-03",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.003188,
+   "price_eur": 77106.0323,
+   "value_eur": 246.84,
+   "fee_eur": 1.0,
+   "reason": "trend up: price 90,603.19 vs 50-day avg 89,299.88, 20-day change +2.8%",
    "headlines": []
   },
   {
@@ -3619,14 +3657,37 @@
    "headlines": []
   },
   {
-   "time": "2026-01-09",
-   "asset": "oil",
+   "time": "2026-01-08",
+   "asset": "ltc",
    "side": "BUY",
-   "units": 40.234319,
-   "price_eur": 41.955,
-   "value_eur": 1691.41,
-   "fee_eur": 3.38,
-   "reason": "trend up: price 41.96 vs 50-day avg 40.91, 20-day change +0.7%",
+   "units": 22.119599,
+   "price_eur": 69.5802,
+   "value_eur": 1542.17,
+   "fee_eur": 3.08,
+   "reason": "trend up: price 81.25 vs 50-day avg 81.07, 20-day change +4.8%",
+   "headlines": []
+  },
+  {
+   "time": "2026-01-11",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 22.119599,
+   "price_eur": 67.4991,
+   "value_eur": 1493.05,
+   "fee_eur": 2.99,
+   "pnl_eur": -52.1,
+   "reason": "trend turned down: price 78.69 vs 50-day avg 80.86, 20-day change +2.2%",
+   "headlines": []
+  },
+  {
+   "time": "2026-01-11",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 12.428269,
+   "price_eur": 119.6535,
+   "value_eur": 1490.07,
+   "fee_eur": 2.98,
+   "reason": "trend up: price 139.49 vs 50-day avg 131.80, 20-day change +10.9%",
    "headlines": []
   },
   {
@@ -3642,14 +3703,61 @@
    "headlines": []
   },
   {
+   "time": "2026-01-13",
+   "asset": "oil",
+   "side": "BUY",
+   "units": 37.188916,
+   "price_eur": 43.13,
+   "value_eur": 1607.17,
+   "fee_eur": 3.21,
+   "reason": "trend up: price 43.13 vs 50-day avg 40.92, 20-day change +6.3%",
+   "headlines": []
+  },
+  {
    "time": "2026-01-20",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.003188,
+   "price_eur": 75874.0842,
+   "value_eur": 241.92,
+   "fee_eur": 1.0,
+   "pnl_eur": -5.93,
+   "reason": "trend turned down: price 88,310.91 vs 50-day avg 90,337.74, 20-day change +0.9%",
+   "headlines": []
+  },
+  {
+   "time": "2026-01-20",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.61427,
+   "price_eur": 2522.1845,
+   "value_eur": 1549.3,
+   "fee_eur": 3.1,
+   "pnl_eur": -90.4,
+   "reason": "trend turned down: price 2,935.61 vs 50-day avg 3,086.82, 20-day change -1.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-01-20",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 12.428269,
+   "price_eur": 108.0026,
+   "value_eur": 1342.29,
+   "fee_eur": 2.68,
+   "pnl_eur": -150.47,
+   "reason": "trend turned down: price 125.71 vs 50-day avg 132.47, 20-day change +1.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-01-21",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 62.405808,
-   "price_eur": 28.8164,
-   "value_eur": 1801.92,
-   "fee_eur": 3.6,
-   "reason": "trend up: price 28.82 vs 50-day avg 28.13, 20-day change +0.2%",
+   "units": 58.001978,
+   "price_eur": 30.0501,
+   "value_eur": 1746.46,
+   "fee_eur": 3.49,
+   "reason": "trend up: price 30.05 vs 50-day avg 28.23, 20-day change +4.4%",
    "headlines": []
   },
   {
@@ -3668,7 +3776,7 @@
    "time": "2026-02-12",
    "asset": "nbg",
    "side": "SELL",
-   "units": 122.82407,
+   "units": 122.824072,
    "price_eur": 14.4614,
    "value_eur": 1776.21,
    "fee_eur": 3.55,
@@ -3692,10 +3800,10 @@
    "time": "2026-02-18",
    "asset": "nbg",
    "side": "BUY",
-   "units": 125.319382,
+   "units": 120.255549,
    "price_eur": 14.2876,
-   "value_eur": 1794.11,
-   "fee_eur": 3.59,
+   "value_eur": 1721.61,
+   "fee_eur": 3.44,
    "reason": "trend up: price 14.29 vs 50-day avg 13.83, 20-day change +0.6%",
    "headlines": []
   },
@@ -3703,11 +3811,11 @@
    "time": "2026-02-19",
    "asset": "nbg",
    "side": "SELL",
-   "units": 125.319382,
+   "units": 120.255549,
    "price_eur": 13.8967,
-   "value_eur": 1741.52,
-   "fee_eur": 3.48,
-   "pnl_eur": -56.07,
+   "value_eur": 1671.15,
+   "fee_eur": 3.34,
+   "pnl_eur": -53.8,
    "reason": "trend turned down: price 13.90 vs 50-day avg 13.85, 20-day change -2.9%",
    "headlines": []
   },
@@ -3715,10 +3823,10 @@
    "time": "2026-02-24",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 39.934082,
+   "units": 38.314268,
    "price_eur": 44.805,
-   "value_eur": 1792.83,
-   "fee_eur": 3.59,
+   "value_eur": 1720.11,
+   "fee_eur": 3.44,
    "reason": "trend up: price 44.81 vs 50-day avg 39.25, 20-day change +0.7%",
    "headlines": []
   },
@@ -3726,10 +3834,10 @@
    "time": "2026-03-02",
    "asset": "silver",
    "side": "BUY",
-   "units": 27.155256,
+   "units": 26.03332,
    "price_eur": 67.9028,
-   "value_eur": 1847.61,
-   "fee_eur": 3.7,
+   "value_eur": 1771.28,
+   "fee_eur": 3.54,
    "reason": "trend up: price 79.85 vs 50-day avg 77.02, 20-day change +12.6%",
    "headlines": []
   },
@@ -3737,11 +3845,11 @@
    "time": "2026-03-03",
    "asset": "silver",
    "side": "SELL",
-   "units": 27.155256,
+   "units": 26.03332,
    "price_eur": 64.6475,
-   "value_eur": 1755.52,
-   "fee_eur": 3.51,
-   "pnl_eur": -95.6,
+   "value_eur": 1682.99,
+   "fee_eur": 3.37,
+   "pnl_eur": -91.65,
    "reason": "trend turned down: price 75.62 vs 50-day avg 77.33, 20-day change -6.4%",
    "headlines": []
   },
@@ -3749,11 +3857,11 @@
    "time": "2026-03-04",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 62.405808,
+   "units": 58.001978,
    "price_eur": 33.1341,
-   "value_eur": 2067.76,
-   "fee_eur": 4.14,
-   "pnl_eur": 261.71,
+   "value_eur": 1921.84,
+   "fee_eur": 3.84,
+   "pnl_eur": 171.54,
    "reason": "trend turned down: price 33.13 vs 50-day avg 31.93, 20-day change -1.4%",
    "headlines": []
   },
@@ -3761,10 +3869,10 @@
    "time": "2026-03-06",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 50.912239,
+   "units": 48.799735,
    "price_eur": 35.37,
-   "value_eur": 1804.38,
-   "fee_eur": 3.61,
+   "value_eur": 1729.51,
+   "fee_eur": 3.46,
    "reason": "trend up: price 35.37 vs 50-day avg 32.16, 20-day change +2.5%",
    "headlines": []
   },
@@ -3772,11 +3880,11 @@
    "time": "2026-03-09",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 39.934082,
+   "units": 38.314268,
    "price_eur": 40.72,
-   "value_eur": 1626.12,
-   "fee_eur": 3.25,
-   "pnl_eur": -169.97,
+   "value_eur": 1560.16,
+   "fee_eur": 3.12,
+   "pnl_eur": -163.07,
    "reason": "trend turned down: price 40.72 vs 50-day avg 41.11, 20-day change +3.5%",
    "headlines": []
   },
@@ -3784,10 +3892,10 @@
    "time": "2026-03-10",
    "asset": "silver",
    "side": "BUY",
-   "units": 25.769891,
+   "units": 24.692506,
    "price_eur": 70.3352,
-   "value_eur": 1816.16,
-   "fee_eur": 3.63,
+   "value_eur": 1740.23,
+   "fee_eur": 3.48,
    "reason": "trend up: price 81.71 vs 50-day avg 78.67, 20-day change +11.7%",
    "headlines": []
   },
@@ -3795,10 +3903,10 @@
    "time": "2026-03-10",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 41.481387,
+   "units": 39.747138,
    "price_eur": 43.695,
-   "value_eur": 1816.16,
-   "fee_eur": 3.63,
+   "value_eur": 1740.23,
+   "fee_eur": 3.48,
    "reason": "trend up: price 43.69 vs 50-day avg 41.26, 20-day change +5.0%",
    "headlines": []
   },
@@ -3806,11 +3914,11 @@
    "time": "2026-03-11",
    "asset": "silver",
    "side": "SELL",
-   "units": 25.769891,
+   "units": 24.692506,
    "price_eur": 66.8745,
-   "value_eur": 1723.35,
-   "fee_eur": 3.45,
-   "pnl_eur": -96.26,
+   "value_eur": 1651.3,
+   "fee_eur": 3.3,
+   "pnl_eur": -92.23,
    "reason": "trend turned down: price 77.65 vs 50-day avg 78.84, 20-day change +2.1%",
    "headlines": []
   },
@@ -3818,23 +3926,321 @@
    "time": "2026-03-12",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 41.481387,
+   "units": 39.747138,
    "price_eur": 41.79,
-   "value_eur": 1733.51,
-   "fee_eur": 3.47,
-   "pnl_eur": -86.12,
+   "value_eur": 1661.03,
+   "fee_eur": 3.32,
+   "pnl_eur": -82.52,
    "reason": "trend turned down: price 41.79 vs 50-day avg 41.53, 20-day change -0.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-15",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.027983,
+   "price_eur": 63176.5525,
+   "value_eur": 1771.41,
+   "fee_eur": 3.54,
+   "reason": "trend up: price 72,789.91 vs 50-day avg 71,384.33, 20-day change +12.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-15",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.935432,
+   "price_eur": 1889.8971,
+   "value_eur": 1771.41,
+   "fee_eur": 3.54,
+   "reason": "trend up: price 2,177.48 vs 50-day avg 2,138.57, 20-day change +17.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-15",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 22.079567,
+   "price_eur": 80.0681,
+   "value_eur": 1771.41,
+   "fee_eur": 3.54,
+   "reason": "trend up: price 92.25 vs 50-day avg 90.81, 20-day change +18.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-16",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 27.467376,
+   "price_eur": 51.3539,
+   "value_eur": 1413.38,
+   "fee_eur": 2.83,
+   "reason": "trend up: price 58.72 vs 50-day avg 56.21, 20-day change +14.8%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-19",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.027983,
+   "price_eur": 60982.1282,
+   "value_eur": 1706.46,
+   "fee_eur": 3.41,
+   "pnl_eur": -68.36,
+   "reason": "trend turned down: price 69,912.79 vs 50-day avg 70,120.64, 20-day change +6.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-20",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.027903,
+   "price_eur": 60913.1823,
+   "value_eur": 1703.05,
+   "fee_eur": 3.41,
+   "reason": "trend up: price 70,522.59 vs 50-day avg 69,839.86, 20-day change +5.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-21",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.027903,
+   "price_eur": 59348.895,
+   "value_eur": 1656.0,
+   "fee_eur": 3.31,
+   "pnl_eur": -50.37,
+   "reason": "trend turned down: price 68,711.52 vs 50-day avg 69,531.52, 20-day change +4.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-21",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 27.467376,
+   "price_eur": 47.2183,
+   "value_eur": 1296.96,
+   "fee_eur": 2.59,
+   "pnl_eur": -119.01,
+   "reason": "trend turned down: price 54.67 vs 50-day avg 55.01, 20-day change +2.7%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-22",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 22.079567,
+   "price_eur": 74.3925,
+   "value_eur": 1642.55,
+   "fee_eur": 3.29,
+   "pnl_eur": -132.14,
+   "reason": "trend turned down: price 86.13 vs 50-day avg 86.77, 20-day change -0.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-23",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.027748,
+   "price_eur": 61344.1917,
+   "value_eur": 1705.58,
+   "fee_eur": 3.41,
+   "reason": "trend up: price 70,914.86 vs 50-day avg 69,194.81, 20-day change +3.8%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-23",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 35.34966,
+   "price_eur": 48.1523,
+   "value_eur": 1705.58,
+   "fee_eur": 3.41,
+   "reason": "trend up: price 55.66 vs 50-day avg 54.83, 20-day change +1.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-23",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 14.82976,
+   "price_eur": 79.0855,
+   "value_eur": 1175.17,
+   "fee_eur": 2.35,
+   "reason": "trend up: price 91.42 vs 50-day avg 86.58, 20-day change +5.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-24",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.027748,
+   "price_eur": 60753.955,
+   "value_eur": 1685.79,
+   "fee_eur": 3.37,
+   "pnl_eur": -23.16,
+   "reason": "trend turned down: price 70,517.86 vs 50-day avg 69,031.39, 20-day change -3.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-24",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 35.34966,
+   "price_eur": 48.576,
+   "value_eur": 1717.15,
+   "fee_eur": 3.43,
+   "pnl_eur": 8.13,
+   "reason": "trend turned down: price 56.38 vs 50-day avg 54.76, 20-day change -0.7%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-24",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 14.82976,
+   "price_eur": 78.2472,
+   "value_eur": 1160.39,
+   "fee_eur": 2.32,
+   "pnl_eur": -17.1,
+   "reason": "trend turned down: price 90.82 vs 50-day avg 86.31, 20-day change -0.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-25",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.027575,
+   "price_eur": 61396.3814,
+   "value_eur": 1696.38,
+   "fee_eur": 3.39,
+   "reason": "trend up: price 71,309.88 vs 50-day avg 68,944.91, 20-day change +0.7%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-25",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 34.72778,
+   "price_eur": 48.7501,
+   "value_eur": 1696.38,
+   "fee_eur": 3.39,
+   "reason": "trend up: price 56.62 vs 50-day avg 54.70, 20-day change +2.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-25",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 14.68003,
+   "price_eur": 78.9589,
+   "value_eur": 1161.44,
+   "fee_eur": 2.32,
+   "reason": "trend up: price 91.71 vs 50-day avg 86.19, 20-day change +3.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-26",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.027575,
+   "price_eur": 59500.6247,
+   "value_eur": 1640.71,
+   "fee_eur": 3.28,
+   "pnl_eur": -58.95,
+   "reason": "trend turned down: price 68,791.62 vs 50-day avg 68,860.35, 20-day change +1.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-26",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 34.72778,
+   "price_eur": 47.1981,
+   "value_eur": 1639.08,
+   "fee_eur": 3.28,
+   "pnl_eur": -60.57,
+   "reason": "trend turned down: price 54.57 vs 50-day avg 54.62, 20-day change +1.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-27",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.935432,
+   "price_eur": 1726.2734,
+   "value_eur": 1614.81,
+   "fee_eur": 3.23,
+   "pnl_eur": -159.83,
+   "reason": "trend turned down: price 1,991.27 vs 50-day avg 2,043.99, 20-day change +1.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-27",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 14.68003,
+   "price_eur": 71.9707,
+   "value_eur": 1056.53,
+   "fee_eur": 2.11,
+   "pnl_eur": -107.02,
+   "reason": "trend turned down: price 83.02 vs 50-day avg 86.17, 20-day change -0.2%",
+   "headlines": []
+  },
+  {
+   "time": "2026-03-31",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.91019,
+   "price_eur": 1836.5685,
+   "value_eur": 1674.98,
+   "fee_eur": 3.35,
+   "reason": "trend up: price 2,104.71 vs 50-day avg 2,039.14, 20-day change +2.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-02",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.91019,
+   "price_eur": 1774.5908,
+   "value_eur": 1615.21,
+   "fee_eur": 3.23,
+   "pnl_eur": -62.99,
+   "reason": "trend turned down: price 2,056.85 vs 50-day avg 2,043.85, 20-day change -1.7%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-07",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.026818,
+   "price_eur": 62333.7464,
+   "value_eur": 1675.01,
+   "fee_eur": 3.35,
+   "reason": "trend up: price 71,940.70 vs 50-day avg 68,686.74, 20-day change +1.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-07",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.860597,
+   "price_eur": 1942.4359,
+   "value_eur": 1675.01,
+   "fee_eur": 3.35,
+   "reason": "trend up: price 2,241.81 vs 50-day avg 2,054.48, 20-day change +1.7%",
    "headlines": []
   },
   {
    "time": "2026-04-08",
    "asset": "oil",
    "side": "SELL",
-   "units": 40.234319,
+   "units": 37.188916,
    "price_eur": 65.64,
-   "value_eur": 2640.98,
-   "fee_eur": 5.28,
-   "pnl_eur": 944.28,
+   "value_eur": 2441.08,
+   "fee_eur": 4.88,
+   "pnl_eur": 829.03,
    "reason": "trend turned down: price 65.64 vs 50-day avg 56.23, 20-day change -2.2%",
    "headlines": []
   },
@@ -3842,10 +4248,10 @@
    "time": "2026-04-08",
    "asset": "nbg",
    "side": "BUY",
-   "units": 127.427452,
+   "units": 111.401028,
    "price_eur": 14.3938,
-   "value_eur": 1837.84,
-   "fee_eur": 3.68,
+   "value_eur": 1606.7,
+   "fee_eur": 3.21,
    "reason": "trend up: price 14.39 vs 50-day avg 13.46, 20-day change +15.1%",
    "headlines": []
   },
@@ -3853,21 +4259,67 @@
    "time": "2026-04-09",
    "asset": "oil",
    "side": "BUY",
-   "units": 27.244207,
+   "units": 23.864288,
    "price_eur": 66.69,
-   "value_eur": 1820.56,
-   "fee_eur": 3.64,
+   "value_eur": 1594.7,
+   "fee_eur": 3.19,
    "reason": "trend up: price 66.69 vs 50-day avg 56.73, 20-day change +11.7%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-10",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 34.036861,
+   "price_eur": 47.0153,
+   "value_eur": 1603.46,
+   "fee_eur": 3.21,
+   "reason": "trend up: price 54.97 vs 50-day avg 54.57, 20-day change +0.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-12",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.026818,
+   "price_eur": 60518.2212,
+   "value_eur": 1622.97,
+   "fee_eur": 3.25,
+   "pnl_eur": -55.28,
+   "reason": "trend turned down: price 70,753.41 vs 50-day avg 69,142.57, 20-day change -0.2%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-12",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 34.036861,
+   "price_eur": 45.752,
+   "value_eur": 1557.25,
+   "fee_eur": 3.11,
+   "pnl_eur": -49.32,
+   "reason": "trend turned down: price 53.49 vs 50-day avg 54.54, 20-day change -3.9%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-13",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.025219,
+   "price_eur": 63797.5856,
+   "value_eur": 1612.14,
+   "fee_eur": 3.22,
+   "reason": "trend up: price 74,484.64 vs 50-day avg 69,279.08, 20-day change +5.6%",
    "headlines": []
   },
   {
    "time": "2026-04-14",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 45.168761,
+   "units": 39.478868,
    "price_eur": 40.425,
-   "value_eur": 1829.61,
-   "fee_eur": 3.66,
+   "value_eur": 1599.13,
+   "fee_eur": 3.2,
    "reason": "trend up: price 40.42 vs 50-day avg 40.08, 20-day change +1.9%",
    "headlines": []
   },
@@ -3875,11 +4327,11 @@
    "time": "2026-04-14",
    "asset": "oil",
    "side": "SELL",
-   "units": 27.244207,
+   "units": 23.864288,
    "price_eur": 65.89,
-   "value_eur": 1795.12,
-   "fee_eur": 3.59,
-   "pnl_eur": -29.03,
+   "value_eur": 1572.42,
+   "fee_eur": 3.14,
+   "pnl_eur": -25.43,
    "reason": "trend turned down: price 65.89 vs 50-day avg 58.14, 20-day change -4.9%",
    "headlines": []
   },
@@ -3887,11 +4339,11 @@
    "time": "2026-04-15",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 45.168761,
+   "units": 39.478868,
    "price_eur": 39.33,
-   "value_eur": 1776.49,
-   "fee_eur": 3.55,
-   "pnl_eur": -56.67,
+   "value_eur": 1552.7,
+   "fee_eur": 3.11,
+   "pnl_eur": -49.53,
    "reason": "trend turned down: price 39.33 vs 50-day avg 40.05, 20-day change +2.1%",
    "headlines": []
   },
@@ -3899,56 +4351,67 @@
    "time": "2026-04-15",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 50.912239,
+   "units": 48.799735,
    "price_eur": 36.141,
-   "value_eur": 1840.02,
-   "fee_eur": 3.68,
-   "pnl_eur": 31.96,
+   "value_eur": 1763.67,
+   "fee_eur": 3.53,
+   "pnl_eur": 30.64,
    "reason": "trend turned down: price 36.14 vs 50-day avg 35.44, 20-day change -0.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-15",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 33.979426,
+   "price_eur": 46.7251,
+   "value_eur": 1590.87,
+   "fee_eur": 3.18,
+   "reason": "trend up: price 55.13 vs 50-day avg 54.71, 20-day change +1.0%",
    "headlines": []
   },
   {
    "time": "2026-04-16",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 49.448291,
+   "units": 43.467569,
    "price_eur": 36.4301,
-   "value_eur": 1805.02,
-   "fee_eur": 3.61,
+   "value_eur": 1586.7,
+   "fee_eur": 3.17,
    "reason": "trend up: price 36.43 vs 50-day avg 35.51, 20-day change +0.8%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-16",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 21.012786,
+   "price_eur": 75.3603,
+   "value_eur": 1586.7,
+   "fee_eur": 3.17,
+   "reason": "trend up: price 88.99 vs 50-day avg 85.75, 20-day change +7.2%",
    "headlines": []
   },
   {
    "time": "2026-04-17",
    "asset": "silver",
    "side": "BUY",
-   "units": 28.250049,
+   "units": 3.672634,
    "price_eur": 63.6864,
-   "value_eur": 1802.75,
-   "fee_eur": 3.61,
+   "value_eur": 234.9,
+   "fee_eur": 1.0,
    "reason": "trend up: price 75.04 vs 50-day avg 71.88, 20-day change +6.5%",
-   "headlines": []
-  },
-  {
-   "time": "2026-04-17",
-   "asset": "silver_miners",
-   "side": "BUY",
-   "units": 43.568114,
-   "price_eur": 41.295,
-   "value_eur": 1802.75,
-   "fee_eur": 3.61,
-   "reason": "trend up: price 41.29 vs 50-day avg 40.09, 20-day change +10.9%",
    "headlines": []
   },
   {
    "time": "2026-04-17",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 49.448291,
+   "units": 43.467569,
    "price_eur": 35.1965,
-   "value_eur": 1740.41,
-   "fee_eur": 3.48,
-   "pnl_eur": -68.09,
+   "value_eur": 1529.91,
+   "fee_eur": 3.06,
+   "pnl_eur": -59.86,
    "reason": "trend turned down: price 35.20 vs 50-day avg 35.56, 20-day change -2.9%",
    "headlines": []
   },
@@ -3956,45 +4419,79 @@
    "time": "2026-04-17",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 78.88993,
+   "units": 66.816185,
    "price_eur": 22.8058,
-   "value_eur": 1802.75,
-   "fee_eur": 3.61,
+   "value_eur": 1526.85,
+   "fee_eur": 3.05,
    "reason": "trend up: price 22.81 vs 50-day avg 22.23, 20-day change +6.6%",
    "headlines": []
   },
   {
-   "time": "2026-04-20",
-   "asset": "silver_miners",
+   "time": "2026-04-19",
+   "asset": "ltc",
    "side": "SELL",
-   "units": 43.568114,
-   "price_eur": 39.925,
-   "value_eur": 1739.46,
-   "fee_eur": 3.48,
-   "pnl_eur": -66.77,
-   "reason": "trend turned down: price 39.92 vs 50-day avg 40.09, 20-day change +17.6%",
+   "units": 33.979426,
+   "price_eur": 45.891,
+   "value_eur": 1559.35,
+   "fee_eur": 3.12,
+   "pnl_eur": -34.64,
+   "reason": "trend turned down: price 54.07 vs 50-day avg 54.74, 20-day change +1.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-19",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 21.012786,
+   "price_eur": 70.9351,
+   "value_eur": 1490.55,
+   "fee_eur": 2.98,
+   "pnl_eur": -99.14,
+   "reason": "trend turned down: price 83.58 vs 50-day avg 85.88, 20-day change +1.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-20",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 32.961572,
+   "price_eur": 46.8746,
+   "value_eur": 1548.16,
+   "fee_eur": 3.1,
+   "reason": "trend up: price 55.04 vs 50-day avg 54.77, 20-day change +2.1%",
    "headlines": []
   },
   {
    "time": "2026-04-21",
    "asset": "silver",
    "side": "SELL",
-   "units": 28.250049,
+   "units": 3.672634,
    "price_eur": 59.46,
-   "value_eur": 1679.75,
-   "fee_eur": 3.36,
-   "pnl_eur": -126.36,
+   "value_eur": 218.37,
+   "fee_eur": 1.0,
+   "pnl_eur": -17.52,
    "reason": "trend turned down: price 70.07 vs 50-day avg 71.97, 20-day change +9.9%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-21",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 21.141124,
+   "price_eur": 73.0029,
+   "value_eur": 1546.46,
+   "fee_eur": 3.09,
+   "reason": "trend up: price 86.03 vs 50-day avg 85.90, 20-day change +6.0%",
    "headlines": []
   },
   {
    "time": "2026-04-22",
    "asset": "oil",
    "side": "BUY",
-   "units": 24.986717,
+   "units": 2.36714,
    "price_eur": 69.94,
-   "value_eur": 1751.07,
-   "fee_eur": 3.5,
+   "value_eur": 166.56,
+   "fee_eur": 1.0,
    "reason": "trend up: price 69.94 vs 50-day avg 60.80, 20-day change +1.6%",
    "headlines": []
   },
@@ -4002,11 +4499,11 @@
    "time": "2026-04-24",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 78.88993,
+   "units": 66.816185,
    "price_eur": 21.9452,
-   "value_eur": 1731.25,
-   "fee_eur": 3.46,
-   "pnl_eur": -74.96,
+   "value_eur": 1466.29,
+   "fee_eur": 2.93,
+   "pnl_eur": -63.49,
    "reason": "trend turned down: price 21.95 vs 50-day avg 22.11, 20-day change +4.4%",
    "headlines": []
   },
@@ -4014,22 +4511,34 @@
    "time": "2026-04-27",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 79.449061,
+   "units": 66.154404,
    "price_eur": 22.0761,
-   "value_eur": 1757.44,
-   "fee_eur": 3.51,
+   "value_eur": 1463.36,
+   "fee_eur": 2.93,
    "reason": "trend up: price 22.08 vs 50-day avg 22.07, 20-day change +5.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-04-27",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 21.141124,
+   "price_eur": 72.4539,
+   "value_eur": 1531.76,
+   "fee_eur": 3.06,
+   "pnl_eur": -17.76,
+   "reason": "trend turned down: price 84.82 vs 50-day avg 85.92, 20-day change -1.0%",
    "headlines": []
   },
   {
    "time": "2026-04-28",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 79.449061,
+   "units": 66.154404,
    "price_eur": 21.7394,
-   "value_eur": 1727.17,
-   "fee_eur": 3.45,
-   "pnl_eur": -33.72,
+   "value_eur": 1438.16,
+   "fee_eur": 2.88,
+   "pnl_eur": -28.08,
    "reason": "trend turned down: price 21.74 vs 50-day avg 22.04, 20-day change +4.8%",
    "headlines": []
   },
@@ -4037,11 +4546,11 @@
    "time": "2026-04-30",
    "asset": "nbg",
    "side": "SELL",
-   "units": 127.427452,
+   "units": 111.401028,
    "price_eur": 12.9602,
-   "value_eur": 1651.49,
-   "fee_eur": 3.3,
-   "pnl_eur": -189.66,
+   "value_eur": 1443.78,
+   "fee_eur": 2.89,
+   "pnl_eur": -165.8,
    "reason": "trend turned down: price 12.96 vs 50-day avg 13.21, 20-day change +5.3%",
    "headlines": []
   },
@@ -4049,33 +4558,90 @@
    "time": "2026-04-30",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 47.99299,
+   "units": 41.252593,
    "price_eur": 36.6229,
-   "value_eur": 1761.16,
-   "fee_eur": 3.52,
+   "value_eur": 1513.82,
+   "fee_eur": 3.03,
    "reason": "trend up: price 36.62 vs 50-day avg 35.60, 20-day change +2.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-03",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.860597,
+   "price_eur": 1979.3802,
+   "value_eur": 1703.45,
+   "fee_eur": 3.41,
+   "pnl_eur": 25.04,
+   "reason": "trend turned down: price 2,321.64 vs 50-day avg 2,215.97, 20-day change -2.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-04",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.765171,
+   "price_eur": 2000.9135,
+   "value_eur": 1534.11,
+   "fee_eur": 3.07,
+   "reason": "trend up: price 2,346.40 vs 50-day avg 2,219.35, 20-day change +1.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-04",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 32.961572,
+   "price_eur": 46.8578,
+   "value_eur": 1544.51,
+   "fee_eur": 3.09,
+   "pnl_eur": -6.74,
+   "reason": "trend turned down: price 54.95 vs 50-day avg 55.05, 20-day change +1.2%",
    "headlines": []
   },
   {
    "time": "2026-05-05",
    "asset": "nbg",
    "side": "BUY",
-   "units": 131.707019,
+   "units": 114.612049,
    "price_eur": 13.3995,
-   "value_eur": 1768.34,
-   "fee_eur": 3.54,
+   "value_eur": 1538.82,
+   "fee_eur": 3.08,
    "reason": "trend up: price 13.40 vs 50-day avg 13.17, 20-day change +4.9%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-05",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 31.849634,
+   "price_eur": 48.2185,
+   "value_eur": 1538.82,
+   "fee_eur": 3.08,
+   "reason": "trend up: price 56.38 vs 50-day avg 55.00, 20-day change +2.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-05",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 20.557543,
+   "price_eur": 73.8279,
+   "value_eur": 1520.76,
+   "fee_eur": 3.04,
+   "reason": "trend up: price 86.32 vs 50-day avg 85.19, 20-day change +1.6%",
    "headlines": []
   },
   {
    "time": "2026-05-06",
    "asset": "oil",
    "side": "SELL",
-   "units": 24.986717,
+   "units": 2.36714,
    "price_eur": 73.61,
-   "value_eur": 1839.27,
-   "fee_eur": 3.68,
-   "pnl_eur": 84.52,
+   "value_eur": 174.25,
+   "fee_eur": 1.0,
+   "pnl_eur": 6.69,
    "reason": "trend turned down: price 73.61 vs 50-day avg 66.52, 20-day change -0.7%",
    "headlines": []
   },
@@ -4083,11 +4649,11 @@
    "time": "2026-05-06",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 47.99299,
+   "units": 41.252593,
    "price_eur": 35.4664,
-   "value_eur": 1702.14,
-   "fee_eur": 3.4,
-   "pnl_eur": -62.43,
+   "value_eur": 1463.08,
+   "fee_eur": 2.93,
+   "pnl_eur": -53.66,
    "reason": "trend turned down: price 35.47 vs 50-day avg 35.74, 20-day change -3.9%",
    "headlines": []
   },
@@ -4095,10 +4661,10 @@
    "time": "2026-05-07",
    "asset": "silver",
    "side": "BUY",
-   "units": 27.465854,
+   "units": 24.087136,
    "price_eur": 62.9584,
-   "value_eur": 1732.67,
-   "fee_eur": 3.47,
+   "value_eur": 1519.53,
+   "fee_eur": 3.04,
    "reason": "trend up: price 73.96 vs 50-day avg 71.09, 20-day change +7.9%",
    "headlines": []
   },
@@ -4106,68 +4672,149 @@
    "time": "2026-05-07",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 42.775698,
+   "units": 2.792123,
    "price_eur": 40.425,
-   "value_eur": 1732.67,
-   "fee_eur": 3.47,
+   "value_eur": 113.87,
+   "fee_eur": 1.0,
    "reason": "trend up: price 40.42 vs 50-day avg 39.32, 20-day change +2.7%",
    "headlines": []
   },
   {
    "time": "2026-05-07",
-   "asset": "oil",
-   "side": "BUY",
-   "units": 24.331048,
-   "price_eur": 71.07,
-   "value_eur": 1732.67,
-   "fee_eur": 3.47,
-   "reason": "trend up: price 71.07 vs 50-day avg 67.00, 20-day change +8.3%",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.765171,
+   "price_eur": 1950.3053,
+   "value_eur": 1492.32,
+   "fee_eur": 2.98,
+   "pnl_eur": -44.78,
+   "reason": "trend turned down: price 2,291.11 vs 50-day avg 2,221.96, 20-day change -5.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-07",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 31.849634,
+   "price_eur": 48.0374,
+   "value_eur": 1529.97,
+   "fee_eur": 3.06,
+   "pnl_eur": -11.91,
+   "reason": "trend turned down: price 56.43 vs 50-day avg 54.98, 20-day change -0.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-07",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 20.557543,
+   "price_eur": 75.2546,
+   "value_eur": 1547.05,
+   "fee_eur": 3.09,
+   "pnl_eur": 23.19,
+   "reason": "trend turned down: price 88.40 vs 50-day avg 85.05, 20-day change -0.5%",
    "headlines": []
   },
   {
    "time": "2026-05-08",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 42.775698,
+   "units": 2.792123,
    "price_eur": 38.905,
-   "value_eur": 1664.19,
-   "fee_eur": 3.33,
-   "pnl_eur": -71.81,
+   "value_eur": 108.63,
+   "fee_eur": 1.0,
+   "pnl_eur": -6.24,
    "reason": "trend turned down: price 38.90 vs 50-day avg 39.20, 20-day change +0.1%",
    "headlines": []
   },
   {
-   "time": "2026-05-11",
-   "asset": "silver_miners",
+   "time": "2026-05-08",
+   "asset": "oil",
    "side": "BUY",
-   "units": 42.604671,
-   "price_eur": 41.165,
-   "value_eur": 1757.34,
-   "fee_eur": 3.51,
-   "reason": "trend up: price 41.17 vs 50-day avg 39.13, 20-day change +4.2%",
+   "units": 20.543675,
+   "price_eur": 73.61,
+   "value_eur": 1515.25,
+   "fee_eur": 3.03,
+   "reason": "trend up: price 73.61 vs 50-day avg 67.52, 20-day change +10.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-08",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 30.465,
+   "price_eur": 49.6379,
+   "value_eur": 1515.25,
+   "fee_eur": 3.03,
+   "reason": "trend up: price 58.23 vs 50-day avg 55.04, 20-day change +4.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-08",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 19.293927,
+   "price_eur": 78.378,
+   "value_eur": 1515.25,
+   "fee_eur": 3.03,
+   "reason": "trend up: price 91.95 vs 50-day avg 85.11, 20-day change +6.7%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-09",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.061048,
+   "price_eur": 1983.3023,
+   "value_eur": 122.08,
+   "fee_eur": 1.0,
+   "reason": "trend up: price 2,326.73 vs 50-day avg 2,228.95, 20-day change +2.7%",
    "headlines": []
   },
   {
    "time": "2026-05-11",
    "asset": "nbg",
    "side": "SELL",
-   "units": 131.707019,
+   "units": 114.612049,
    "price_eur": 14.1139,
-   "value_eur": 1858.9,
-   "fee_eur": 3.72,
-   "pnl_eur": 86.83,
+   "value_eur": 1617.62,
+   "fee_eur": 3.24,
+   "pnl_eur": 75.56,
    "reason": "trend turned down: price 14.11 vs 50-day avg 13.17, 20-day change -1.9%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-12",
+   "asset": "silver_miners",
+   "side": "BUY",
+   "units": 38.551124,
+   "price_eur": 40.065,
+   "value_eur": 1547.65,
+   "fee_eur": 3.1,
+   "reason": "trend up: price 40.06 vs 50-day avg 39.00, 20-day change +3.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-12",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.061048,
+   "price_eur": 1930.9451,
+   "value_eur": 117.88,
+   "fee_eur": 1.0,
+   "pnl_eur": -5.2,
+   "reason": "trend turned down: price 2,274.64 vs 50-day avg 2,242.97, 20-day change -4.3%",
    "headlines": []
   },
   {
    "time": "2026-05-15",
    "asset": "silver",
    "side": "SELL",
-   "units": 27.465854,
+   "units": 24.087136,
    "price_eur": 59.6635,
-   "value_eur": 1638.71,
-   "fee_eur": 3.28,
-   "pnl_eur": -97.24,
+   "value_eur": 1437.12,
+   "fee_eur": 2.87,
+   "pnl_eur": -85.28,
    "reason": "trend turned down: price 69.58 vs 50-day avg 70.55, 20-day change -2.9%",
    "headlines": []
   },
@@ -4175,23 +4822,105 @@
    "time": "2026-05-15",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 42.604671,
+   "units": 38.551124,
    "price_eur": 37.61,
-   "value_eur": 1602.36,
-   "fee_eur": 3.2,
-   "pnl_eur": -158.18,
+   "value_eur": 1449.91,
+   "fee_eur": 2.9,
+   "pnl_eur": -100.64,
    "reason": "trend turned down: price 37.61 vs 50-day avg 38.60, 20-day change -5.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-16",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.025219,
+   "price_eur": 66996.141,
+   "value_eur": 1689.58,
+   "fee_eur": 3.38,
+   "pnl_eur": 74.06,
+   "reason": "trend turned down: price 78,131.44 vs 50-day avg 75,193.79, 20-day change -0.7%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-16",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 30.465,
+   "price_eur": 48.1716,
+   "value_eur": 1467.55,
+   "fee_eur": 2.94,
+   "pnl_eur": -50.64,
+   "reason": "trend turned down: price 56.18 vs 50-day avg 55.49, 20-day change -0.2%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-16",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 19.293927,
+   "price_eur": 74.2033,
+   "value_eur": 1431.67,
+   "fee_eur": 2.86,
+   "pnl_eur": -86.44,
+   "reason": "trend turned down: price 86.54 vs 50-day avg 85.78, 20-day change -0.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-17",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.022282,
+   "price_eur": 66394.1164,
+   "value_eur": 1482.36,
+   "fee_eur": 2.96,
+   "reason": "trend up: price 77,429.35 vs 50-day avg 75,415.99, 20-day change +0.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-20",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 19.88654,
+   "price_eur": 74.1286,
+   "value_eur": 1477.12,
+   "fee_eur": 2.95,
+   "reason": "trend up: price 86.04 vs 50-day avg 86.01, 20-day change +3.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-21",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.022282,
+   "price_eur": 66698.4191,
+   "value_eur": 1486.18,
+   "fee_eur": 2.97,
+   "pnl_eur": 0.84,
+   "reason": "trend turned down: price 77,539.17 vs 50-day avg 76,210.86, 20-day change -0.8%",
+   "headlines": []
+  },
+  {
+   "time": "2026-05-22",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 19.88654,
+   "price_eur": 72.5462,
+   "value_eur": 1442.69,
+   "fee_eur": 2.89,
+   "pnl_eur": -37.31,
+   "reason": "trend turned down: price 84.31 vs 50-day avg 86.24, 20-day change +0.0%",
    "headlines": []
   },
   {
    "time": "2026-05-25",
    "asset": "oil",
    "side": "SELL",
-   "units": 24.331048,
+   "units": 20.543675,
    "price_eur": 72.56,
-   "value_eur": 1765.46,
-   "fee_eur": 3.53,
-   "pnl_eur": 29.26,
+   "value_eur": 1490.65,
+   "fee_eur": 2.98,
+   "pnl_eur": -27.58,
    "reason": "trend turned down: price 72.56 vs 50-day avg 72.61, 20-day change -0.2%",
    "headlines": []
   },
@@ -4199,10 +4928,10 @@
    "time": "2026-05-25",
    "asset": "nbg",
    "side": "BUY",
-   "units": 121.211002,
+   "units": 104.258945,
    "price_eur": 13.9353,
-   "value_eur": 1692.49,
-   "fee_eur": 3.38,
+   "value_eur": 1455.79,
+   "fee_eur": 2.91,
    "reason": "trend up: price 13.94 vs 50-day avg 13.25, 20-day change +1.9%",
    "headlines": []
   },
@@ -4210,10 +4939,10 @@
    "time": "2026-05-26",
    "asset": "oil",
    "side": "BUY",
-   "units": 22.645062,
+   "units": 19.478138,
    "price_eur": 74.81,
-   "value_eur": 1697.47,
-   "fee_eur": 3.39,
+   "value_eur": 1460.08,
+   "fee_eur": 2.92,
    "reason": "trend up: price 74.81 vs 50-day avg 72.75, 20-day change +0.9%",
    "headlines": []
   },
@@ -4221,11 +4950,11 @@
    "time": "2026-05-27",
    "asset": "oil",
    "side": "SELL",
-   "units": 22.645062,
+   "units": 19.478138,
    "price_eur": 72.0,
-   "value_eur": 1630.44,
-   "fee_eur": 3.26,
-   "pnl_eur": -70.29,
+   "value_eur": 1402.43,
+   "fee_eur": 2.8,
+   "pnl_eur": -60.46,
    "reason": "trend turned down: price 72.00 vs 50-day avg 72.81, 20-day change -5.1%",
    "headlines": []
   },
@@ -4233,10 +4962,10 @@
    "time": "2026-05-27",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 76.883607,
+   "units": 66.131391,
    "price_eur": 21.9826,
-   "value_eur": 1693.49,
-   "fee_eur": 3.39,
+   "value_eur": 1456.65,
+   "fee_eur": 2.91,
    "reason": "trend up: price 21.98 vs 50-day avg 21.34, 20-day change +1.1%",
    "headlines": []
   },
@@ -4244,10 +4973,10 @@
    "time": "2026-05-28",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 46.938037,
+   "units": 40.373727,
    "price_eur": 35.6784,
-   "value_eur": 1678.03,
-   "fee_eur": 3.36,
+   "value_eur": 1443.36,
+   "fee_eur": 2.89,
    "reason": "trend up: price 35.68 vs 50-day avg 35.61, 20-day change +1.1%",
    "headlines": []
   },
@@ -4255,11 +4984,11 @@
    "time": "2026-05-28",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 76.883607,
+   "units": 66.131391,
    "price_eur": 21.4213,
-   "value_eur": 1646.95,
-   "fee_eur": 3.29,
-   "pnl_eur": -49.83,
+   "value_eur": 1416.62,
+   "fee_eur": 2.83,
+   "pnl_eur": -42.86,
    "reason": "trend turned down: price 21.42 vs 50-day avg 21.33, 20-day change -2.1%",
    "headlines": []
   },
@@ -4267,10 +4996,10 @@
    "time": "2026-05-29",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 44.063276,
+   "units": 37.901003,
    "price_eur": 38.02,
-   "value_eur": 1678.64,
-   "fee_eur": 3.36,
+   "value_eur": 1443.88,
+   "fee_eur": 2.89,
    "reason": "trend up: price 38.02 vs 50-day avg 37.65, 20-day change +5.2%",
    "headlines": []
   },
@@ -4278,11 +5007,11 @@
    "time": "2026-05-29",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 46.938037,
+   "units": 40.373727,
    "price_eur": 35.6399,
-   "value_eur": 1672.87,
-   "fee_eur": 3.35,
-   "pnl_eur": -8.51,
+   "value_eur": 1438.91,
+   "fee_eur": 2.88,
+   "pnl_eur": -7.32,
    "reason": "trend turned down: price 35.64 vs 50-day avg 35.60, 20-day change -2.7%",
    "headlines": []
   },
@@ -4290,10 +5019,10 @@
    "time": "2026-05-29",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 76.929862,
+   "units": 66.171179,
    "price_eur": 21.7768,
-   "value_eur": 1678.64,
-   "fee_eur": 3.36,
+   "value_eur": 1443.88,
+   "fee_eur": 2.89,
    "reason": "trend up: price 21.78 vs 50-day avg 21.34, 20-day change +0.2%",
    "headlines": []
   },
@@ -4301,11 +5030,11 @@
    "time": "2026-06-01",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 44.063276,
+   "units": 37.901003,
    "price_eur": 37.49,
-   "value_eur": 1651.93,
-   "fee_eur": 3.3,
-   "pnl_eur": -30.01,
+   "value_eur": 1420.91,
+   "fee_eur": 2.84,
+   "pnl_eur": -25.82,
    "reason": "trend turned down: price 37.49 vs 50-day avg 37.66, 20-day change +4.7%",
    "headlines": []
   },
@@ -4313,10 +5042,10 @@
    "time": "2026-06-02",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 43.914014,
+   "units": 37.772615,
    "price_eur": 37.975,
-   "value_eur": 1670.98,
-   "fee_eur": 3.34,
+   "value_eur": 1437.29,
+   "fee_eur": 2.87,
    "reason": "trend up: price 37.97 vs 50-day avg 37.74, 20-day change +6.9%",
    "headlines": []
   },
@@ -4324,10 +5053,10 @@
    "time": "2026-06-02",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 43.917292,
+   "units": 37.775434,
    "price_eur": 37.9722,
-   "value_eur": 1670.98,
-   "fee_eur": 3.34,
+   "value_eur": 1437.29,
+   "fee_eur": 2.87,
    "reason": "trend up: price 37.97 vs 50-day avg 35.63, 20-day change +1.8%",
    "headlines": []
   },
@@ -4335,11 +5064,11 @@
    "time": "2026-06-03",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 43.914014,
+   "units": 37.772615,
    "price_eur": 36.36,
-   "value_eur": 1596.71,
-   "fee_eur": 3.19,
-   "pnl_eur": -77.46,
+   "value_eur": 1373.41,
+   "fee_eur": 2.75,
+   "pnl_eur": -66.62,
    "reason": "trend turned down: price 36.36 vs 50-day avg 37.80, 20-day change -5.2%",
    "headlines": []
   },
@@ -4347,10 +5076,10 @@
    "time": "2026-06-03",
    "asset": "oil",
    "side": "BUY",
-   "units": 21.990785,
+   "units": 18.915361,
    "price_eur": 75.2,
-   "value_eur": 1657.02,
-   "fee_eur": 3.31,
+   "value_eur": 1425.29,
+   "fee_eur": 2.85,
    "reason": "trend up: price 75.20 vs 50-day avg 72.93, 20-day change +2.2%",
    "headlines": []
   },
@@ -4358,11 +5087,11 @@
    "time": "2026-06-05",
    "asset": "oil",
    "side": "SELL",
-   "units": 21.990785,
+   "units": 18.915361,
    "price_eur": 72.62,
-   "value_eur": 1596.97,
-   "fee_eur": 3.19,
-   "pnl_eur": -63.24,
+   "value_eur": 1373.63,
+   "fee_eur": 2.75,
+   "pnl_eur": -54.4,
    "reason": "trend turned down: price 72.62 vs 50-day avg 73.07, 20-day change -1.3%",
    "headlines": []
   },
@@ -4370,11 +5099,11 @@
    "time": "2026-06-08",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 76.929862,
+   "units": 66.171179,
    "price_eur": 21.0472,
-   "value_eur": 1619.15,
-   "fee_eur": 3.24,
-   "pnl_eur": -62.73,
+   "value_eur": 1392.72,
+   "fee_eur": 2.79,
+   "pnl_eur": -53.95,
    "reason": "trend turned down: price 21.05 vs 50-day avg 21.35, 20-day change +2.3%",
    "headlines": []
   },
@@ -4382,10 +5111,10 @@
    "time": "2026-06-15",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 76.447165,
+   "units": 65.755983,
    "price_eur": 21.5149,
-   "value_eur": 1648.05,
-   "fee_eur": 3.3,
+   "value_eur": 1417.57,
+   "fee_eur": 2.84,
    "reason": "trend up: price 21.51 vs 50-day avg 21.37, 20-day change +6.8%",
    "headlines": []
   },
@@ -4393,11 +5122,11 @@
    "time": "2026-06-16",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 76.447165,
+   "units": 65.755983,
    "price_eur": 21.3278,
-   "value_eur": 1630.45,
-   "fee_eur": 3.26,
-   "pnl_eur": -20.86,
+   "value_eur": 1402.43,
+   "fee_eur": 2.8,
+   "pnl_eur": -17.94,
    "reason": "trend turned down: price 21.33 vs 50-day avg 21.39, 20-day change +5.5%",
    "headlines": []
   },
@@ -4405,10 +5134,10 @@
    "time": "2026-06-17",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 43.728079,
+   "units": 37.612681,
    "price_eur": 37.55,
-   "value_eur": 1645.28,
-   "fee_eur": 3.29,
+   "value_eur": 1415.19,
+   "fee_eur": 2.83,
    "reason": "trend up: price 37.55 vs 50-day avg 37.42, 20-day change +2.3%",
    "headlines": []
   },
@@ -4416,22 +5145,33 @@
    "time": "2026-06-18",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 43.728079,
+   "units": 37.612681,
    "price_eur": 34.815,
-   "value_eur": 1522.39,
-   "fee_eur": 3.04,
-   "pnl_eur": -125.93,
+   "value_eur": 1309.49,
+   "fee_eur": 2.62,
+   "pnl_eur": -108.32,
    "reason": "trend turned down: price 34.81 vs 50-day avg 37.33, 20-day change -4.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-01",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 20.850939,
+   "price_eur": 67.8013,
+   "value_eur": 1416.55,
+   "fee_eur": 2.83,
+   "reason": "trend up: price 77.38 vs 50-day avg 75.97, 20-day change +15.8%",
    "headlines": []
   },
   {
    "time": "2026-07-02",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 76.863918,
+   "units": 66.56943,
    "price_eur": 21.5149,
-   "value_eur": 1657.03,
-   "fee_eur": 3.31,
+   "value_eur": 1435.1,
+   "fee_eur": 2.87,
    "reason": "trend up: price 21.51 vs 50-day avg 21.18, 20-day change +0.7%",
    "headlines": []
   },
@@ -4439,11 +5179,11 @@
    "time": "2026-07-08",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 76.863918,
+   "units": 66.56943,
    "price_eur": 21.2717,
-   "value_eur": 1635.02,
-   "fee_eur": 3.27,
-   "pnl_eur": -25.28,
+   "value_eur": 1416.04,
+   "fee_eur": 2.83,
+   "pnl_eur": -21.89,
    "reason": "trend turned down: price 21.27 vs 50-day avg 21.14, 20-day change -0.1%",
    "headlines": []
   },
@@ -4451,22 +5191,33 @@
    "time": "2026-07-10",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 79.91861,
+   "units": 68.794481,
    "price_eur": 21.2342,
-   "value_eur": 1700.41,
-   "fee_eur": 3.4,
+   "value_eur": 1463.73,
+   "fee_eur": 2.93,
    "reason": "trend up: price 21.23 vs 50-day avg 21.11, 20-day change +0.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-10",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.930109,
+   "price_eur": 1570.5672,
+   "value_eur": 1463.73,
+   "fee_eur": 2.93,
+   "reason": "trend up: price 1,795.69 vs 50-day avg 1,772.84, 20-day change +3.2%",
    "headlines": []
   },
   {
    "time": "2026-07-13",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 79.91861,
+   "units": 68.794481,
    "price_eur": 21.0472,
-   "value_eur": 1682.06,
-   "fee_eur": 3.36,
-   "pnl_eur": -21.72,
+   "value_eur": 1447.93,
+   "fee_eur": 2.9,
+   "pnl_eur": -18.69,
    "reason": "trend turned down: price 21.05 vs 50-day avg 21.10, 20-day change -2.2%",
    "headlines": []
   },
@@ -4474,193 +5225,435 @@
    "time": "2026-07-14",
    "asset": "nbg",
    "side": "SELL",
-   "units": 121.211002,
+   "units": 104.258945,
    "price_eur": 15.0616,
-   "value_eur": 1825.63,
-   "fee_eur": 3.65,
-   "pnl_eur": 129.48,
+   "value_eur": 1570.3,
+   "fee_eur": 3.14,
+   "pnl_eur": 111.37,
    "reason": "trend turned down: price 15.06 vs 50-day avg 14.48, 20-day change -0.9%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-14",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.025646,
+   "price_eur": 57057.4529,
+   "value_eur": 1466.21,
+   "fee_eur": 2.93,
+   "reason": "trend up: price 64,956.11 vs 50-day avg 64,334.88, 20-day change +6.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-14",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 36.664756,
+   "price_eur": 39.9097,
+   "value_eur": 1466.21,
+   "fee_eur": 2.93,
+   "reason": "trend up: price 45.43 vs 50-day avg 44.91, 20-day change +10.8%",
    "headlines": []
   },
   {
    "time": "2026-07-16",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 79.441768,
+   "units": 67.800992,
    "price_eur": 21.3278,
-   "value_eur": 1697.71,
-   "fee_eur": 3.4,
+   "value_eur": 1448.94,
+   "fee_eur": 2.9,
    "reason": "trend up: price 21.33 vs 50-day avg 21.08, 20-day change +0.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-16",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.025646,
+   "price_eur": 55612.7682,
+   "value_eur": 1426.23,
+   "fee_eur": 2.85,
+   "pnl_eur": -42.83,
+   "reason": "trend turned down: price 63,789.28 vs 50-day avg 63,901.50, 20-day change +6.3%",
    "headlines": []
   },
   {
    "time": "2026-07-17",
    "asset": "oil",
    "side": "BUY",
-   "units": 24.67908,
+   "units": 21.039472,
    "price_eur": 68.51,
-   "value_eur": 1694.15,
-   "fee_eur": 3.39,
+   "value_eur": 1444.3,
+   "fee_eur": 2.89,
    "reason": "trend up: price 68.51 vs 50-day avg 68.39, 20-day change +6.4%",
    "headlines": []
   },
   {
    "time": "2026-07-22",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 20.850939,
+   "price_eur": 68.316,
+   "value_eur": 1424.45,
+   "fee_eur": 2.85,
+   "pnl_eur": 5.05,
+   "reason": "trend turned down: price 77.91 vs 50-day avg 73.27, 20-day change -3.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-23",
    "asset": "nbg",
    "side": "BUY",
-   "units": 113.114445,
-   "price_eur": 15.2192,
-   "value_eur": 1724.96,
-   "fee_eur": 3.45,
-   "reason": "trend up: price 15.22 vs 50-day avg 14.60, 20-day change +0.2%",
+   "units": 95.38135,
+   "price_eur": 14.968,
+   "value_eur": 1430.53,
+   "fee_eur": 2.86,
+   "reason": "trend up: price 14.97 vs 50-day avg 14.63, 20-day change +1.0%",
    "headlines": []
   },
   {
    "time": "2026-07-28",
    "asset": "oil",
    "side": "SELL",
-   "units": 24.67908,
+   "units": 21.039472,
    "price_eur": 65.9,
-   "value_eur": 1626.35,
-   "fee_eur": 3.25,
-   "pnl_eur": -71.05,
+   "value_eur": 1386.5,
+   "fee_eur": 2.77,
+   "pnl_eur": -60.57,
    "reason": "trend turned down: price 65.90 vs 50-day avg 67.28, 20-day change +11.0%",
    "headlines": []
   },
   {
-   "time": "2026-07-29",
-   "asset": "oil",
+   "time": "2026-07-28",
+   "asset": "btc",
    "side": "BUY",
-   "units": 24.875035,
-   "price_eur": 69.93,
-   "value_eur": 1743.0,
-   "fee_eur": 3.49,
-   "reason": "trend up: price 69.93 vs 50-day avg 67.14, 20-day change +21.1%",
+   "units": 0.024582,
+   "price_eur": 56178.0585,
+   "value_eur": 1383.73,
+   "fee_eur": 2.77,
+   "reason": "trend up: price 63,871.36 vs 50-day avg 63,289.73, 20-day change +2.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-31",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.024582,
+   "price_eur": 54509.1387,
+   "value_eur": 1339.94,
+   "fee_eur": 2.68,
+   "pnl_eur": -46.47,
+   "reason": "trend turned down: price 62,813.75 vs 50-day avg 63,385.59, 20-day change -1.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-07-31",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 36.664756,
+   "price_eur": 38.3952,
+   "value_eur": 1407.75,
+   "fee_eur": 2.82,
+   "pnl_eur": -61.28,
+   "reason": "trend turned down: price 44.24 vs 50-day avg 44.62, 20-day change -1.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-08-02",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.026884,
+   "price_eur": 55089.0427,
+   "value_eur": 1483.98,
+   "fee_eur": 2.97,
+   "reason": "trend up: price 63,482.00 vs 50-day avg 63,351.21, 20-day change +2.0%",
    "headlines": []
   },
   {
    "time": "2026-08-03",
-   "asset": "oil",
+   "asset": "btc",
    "side": "SELL",
-   "units": 24.875035,
-   "price_eur": 66.24,
-   "value_eur": 1647.72,
-   "fee_eur": 3.3,
-   "pnl_eur": -98.57,
-   "reason": "trend turned down: price 66.24 vs 50-day avg 66.63, 20-day change +13.5%",
+   "units": 0.026884,
+   "price_eur": 54973.0019,
+   "value_eur": 1477.89,
+   "fee_eur": 2.96,
+   "pnl_eur": -9.04,
+   "reason": "trend turned down: price 63,460.90 vs 50-day avg 63,306.22, 20-day change -2.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-08-03",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.930109,
+   "price_eur": 1609.7146,
+   "value_eur": 1497.21,
+   "fee_eur": 2.99,
+   "pnl_eur": 30.49,
+   "reason": "trend turned down: price 1,858.26 vs 50-day avg 1,783.37, 20-day change -1.7%",
    "headlines": []
   },
   {
    "time": "2026-08-05",
    "asset": "silver_miners",
    "side": "BUY",
-   "units": 50.276955,
+   "units": 43.16338,
    "price_eur": 34.78,
-   "value_eur": 1752.14,
-   "fee_eur": 3.5,
+   "value_eur": 1504.23,
+   "fee_eur": 3.01,
    "reason": "trend up: price 34.78 vs 50-day avg 33.08, 20-day change +14.5%",
    "headlines": []
   },
   {
-   "time": "2026-08-07",
-   "asset": "silver",
+   "time": "2026-08-05",
+   "asset": "btc",
    "side": "BUY",
-   "units": 35.244428,
-   "price_eur": 50.127,
-   "value_eur": 1770.24,
-   "fee_eur": 3.54,
-   "reason": "trend up: price 57.77 vs 50-day avg 56.73, 20-day change +6.2%",
+   "units": 0.026801,
+   "price_eur": 56013.7887,
+   "value_eur": 1504.23,
+   "fee_eur": 3.01,
+   "reason": "trend up: price 64,597.50 vs 50-day avg 63,241.49, 20-day change +1.3%",
    "headlines": []
   },
   {
-   "time": "2026-08-07",
+   "time": "2026-08-05",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.73583,
+   "price_eur": 1653.187,
+   "value_eur": 1218.9,
+   "fee_eur": 2.44,
+   "reason": "trend up: price 1,906.53 vs 50-day avg 1,787.17, 20-day change +2.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-08-09",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.026801,
+   "price_eur": 56265.9098,
+   "value_eur": 1507.98,
+   "fee_eur": 3.02,
+   "pnl_eur": 0.73,
+   "reason": "trend turned down: price 64,844.89 vs 50-day avg 63,317.41, 20-day change -0.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-08-10",
+   "asset": "silver",
+   "side": "BUY",
+   "units": 29.544174,
+   "price_eur": 50.8376,
+   "value_eur": 1504.96,
+   "fee_eur": 3.01,
+   "reason": "trend up: price 58.75 vs 50-day avg 56.54, 20-day change +11.2%",
+   "headlines": []
+  },
+  {
+   "time": "2026-08-10",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.73583,
+   "price_eur": 1619.2549,
+   "value_eur": 1191.5,
+   "fee_eur": 2.38,
+   "pnl_eur": -29.79,
+   "reason": "trend turned down: price 1,871.28 vs 50-day avg 1,805.14, 20-day change -3.0%",
+   "headlines": []
+  },
+  {
+   "time": "2026-08-11",
    "asset": "oil",
    "side": "BUY",
-   "units": 20.57506,
-   "price_eur": 66.09,
-   "value_eur": 1362.53,
-   "fee_eur": 2.73,
-   "reason": "trend up: price 66.09 vs 50-day avg 66.01, 20-day change +8.2%",
+   "units": 16.980045,
+   "price_eur": 69.89,
+   "value_eur": 1189.11,
+   "fee_eur": 2.38,
+   "reason": "trend up: price 69.89 vs 50-day avg 65.83, 20-day change +4.7%",
    "headlines": []
   },
   {
    "time": "2026-08-20",
    "asset": "oil",
    "side": "SELL",
-   "units": 20.57506,
+   "units": 16.980045,
    "price_eur": 73.57,
-   "value_eur": 1513.71,
-   "fee_eur": 3.03,
-   "pnl_eur": 148.15,
+   "value_eur": 1249.22,
+   "fee_eur": 2.5,
+   "pnl_eur": 57.61,
    "reason": "trend turned down: price 73.57 vs 50-day avg 65.60, 20-day change -0.8%",
    "headlines": []
   },
   {
-   "time": "2026-08-21",
-   "asset": "oil",
+   "time": "2026-08-20",
+   "asset": "btc",
    "side": "BUY",
-   "units": 20.354508,
-   "price_eur": 74.07,
-   "value_eur": 1510.68,
-   "fee_eur": 3.02,
-   "reason": "trend up: price 74.07 vs 50-day avg 65.71, 20-day change +3.0%",
+   "units": 0.019888,
+   "price_eur": 62561.3202,
+   "value_eur": 1246.72,
+   "fee_eur": 2.49,
+   "reason": "trend up: price 73,032.76 vs 50-day avg 64,233.56, 20-day change +16.3%",
    "headlines": []
   },
   {
    "time": "2026-09-01",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 79.441768,
+   "units": 67.800992,
    "price_eur": 24.618,
-   "value_eur": 1955.7,
-   "fee_eur": 3.91,
-   "pnl_eur": 254.07,
+   "value_eur": 1669.12,
+   "fee_eur": 3.34,
+   "pnl_eur": 216.84,
    "reason": "trend turned down: price 24.62 vs 50-day avg 23.23, 20-day change -0.5%",
    "headlines": []
   },
   {
-   "time": "2026-09-02",
-   "asset": "jumbo",
+   "time": "2026-09-01",
+   "asset": "eth",
    "side": "BUY",
-   "units": 77.155456,
-   "price_eur": 24.6373,
-   "value_eur": 1904.71,
-   "fee_eur": 3.81,
-   "reason": "trend up: price 24.64 vs 50-day avg 23.31, 20-day change +0.2%",
-   "headlines": []
-  },
-  {
-   "time": "2026-09-09",
-   "asset": "jumbo",
-   "side": "SELL",
-   "units": 77.155456,
-   "price_eur": 25.1385,
-   "value_eur": 1939.57,
-   "fee_eur": 3.88,
-   "pnl_eur": 30.98,
-   "reason": "trend turned down: price 25.14 vs 50-day avg 23.77, 20-day change -1.2%",
+   "units": 0.776432,
+   "price_eur": 2081.1817,
+   "value_eur": 1619.13,
+   "fee_eur": 3.24,
+   "reason": "trend up: price 2,417.84 vs 50-day avg 2,043.46, 20-day change +28.7%",
    "headlines": []
   },
   {
    "time": "2026-09-10",
    "asset": "silver",
    "side": "SELL",
-   "units": 35.244428,
+   "units": 29.544174,
    "price_eur": 50.3272,
-   "value_eur": 1773.75,
-   "fee_eur": 3.55,
-   "pnl_eur": -0.03,
+   "value_eur": 1486.88,
+   "fee_eur": 2.97,
+   "pnl_eur": -21.06,
    "reason": "trend turned down: price 58.55 vs 50-day avg 56.86, 20-day change -2.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-10",
+   "asset": "oil",
+   "side": "BUY",
+   "units": 17.943062,
+   "price_eur": 85.13,
+   "value_eur": 1530.55,
+   "fee_eur": 3.06,
+   "reason": "trend up: price 85.13 vs 50-day avg 69.85, 20-day change +21.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-10",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.019888,
+   "price_eur": 65814.9004,
+   "value_eur": 1308.94,
+   "fee_eur": 2.62,
+   "pnl_eur": 59.6,
+   "reason": "trend turned down: price 76,568.12 vs 50-day avg 70,402.93, 20-day change -2.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-10",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.776432,
+   "price_eur": 2094.8326,
+   "value_eur": 1626.49,
+   "fee_eur": 3.25,
+   "pnl_eur": 4.11,
+   "reason": "trend turned down: price 2,437.10 vs 50-day avg 2,147.90, 20-day change -3.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-10",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 19.316269,
+   "price_eur": 84.8299,
+   "value_eur": 1641.88,
+   "fee_eur": 3.28,
+   "reason": "trend up: price 98.69 vs 50-day avg 86.34, 20-day change +5.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-11",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.019333,
+   "price_eur": 66472.1042,
+   "value_eur": 1287.68,
+   "fee_eur": 2.58,
+   "reason": "trend up: price 77,173.80 vs 50-day avg 70,645.51, 20-day change +0.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-12",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.019333,
+   "price_eur": 66555.3706,
+   "value_eur": 1286.72,
+   "fee_eur": 2.57,
+   "pnl_eur": -3.54,
+   "reason": "trend turned down: price 77,270.47 vs 50-day avg 70,908.95, 20-day change -0.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-12",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.589047,
+   "price_eur": 2175.6718,
+   "value_eur": 1284.14,
+   "fee_eur": 2.57,
+   "reason": "trend up: price 2,525.94 vs 50-day avg 2,173.96, 20-day change +2.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-13",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.589047,
+   "price_eur": 2133.5322,
+   "value_eur": 1256.75,
+   "fee_eur": 2.51,
+   "pnl_eur": -29.9,
+   "reason": "trend turned down: price 2,477.02 vs 50-day avg 2,186.04, 20-day change -0.2%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-13",
+   "asset": "ltc",
+   "side": "BUY",
+   "units": 27.045165,
+   "price_eur": 46.2829,
+   "value_eur": 1254.24,
+   "fee_eur": 2.51,
+   "reason": "trend up: price 53.73 vs 50-day avg 48.35, 20-day change +4.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-15",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 19.316269,
+   "price_eur": 83.8966,
+   "value_eur": 1620.57,
+   "fee_eur": 3.24,
+   "pnl_eur": -24.55,
+   "reason": "trend turned down: price 96.89 vs 50-day avg 88.90, 20-day change -5.2%",
    "headlines": []
   },
   {
    "time": "2026-09-16",
    "asset": "silver",
    "side": "BUY",
-   "units": 38.909205,
+   "units": 31.738895,
    "price_eur": 50.8554,
-   "value_eur": 1982.71,
-   "fee_eur": 3.97,
+   "value_eur": 1617.33,
+   "fee_eur": 3.23,
    "reason": "trend up: price 58.67 vs 50-day avg 57.02, 20-day change +1.3%",
    "headlines": []
   },
@@ -4668,47 +5661,80 @@
    "time": "2026-09-16",
    "asset": "silver_miners",
    "side": "SELL",
-   "units": 50.276955,
+   "units": 43.16338,
    "price_eur": 37.995,
-   "value_eur": 1910.27,
-   "fee_eur": 3.82,
-   "pnl_eur": 154.32,
+   "value_eur": 1639.99,
+   "fee_eur": 3.28,
+   "pnl_eur": 132.48,
    "reason": "trend turned down: price 37.99 vs 50-day avg 36.03, 20-day change -2.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-17",
+   "asset": "eth",
+   "side": "BUY",
+   "units": 0.765611,
+   "price_eur": 2133.5101,
+   "value_eur": 1636.71,
+   "fee_eur": 3.27,
+   "reason": "trend up: price 2,447.11 vs 50-day avg 2,228.12, 20-day change +0.2%",
    "headlines": []
   },
   {
    "time": "2026-09-18",
    "asset": "silver",
    "side": "SELL",
-   "units": 38.909205,
+   "units": 31.738895,
    "price_eur": 52.6009,
-   "value_eur": 2046.66,
-   "fee_eur": 4.09,
-   "pnl_eur": 59.86,
+   "value_eur": 1669.49,
+   "fee_eur": 3.34,
+   "pnl_eur": 48.83,
    "reason": "trend turned down: price 60.37 vs 50-day avg 57.29, 20-day change -3.5%",
+   "headlines": []
+  },
+  {
+   "time": "2026-09-18",
+   "asset": "btc",
+   "side": "BUY",
+   "units": 0.023587,
+   "price_eur": 70495.9154,
+   "value_eur": 1666.15,
+   "fee_eur": 3.33,
+   "reason": "trend up: price 80,901.46 vs 50-day avg 72,472.70, 20-day change +3.4%",
    "headlines": []
   },
   {
    "time": "2026-10-01",
    "asset": "nbg",
    "side": "SELL",
-   "units": 113.114445,
+   "units": 95.38135,
    "price_eur": 16.8396,
-   "value_eur": 1904.8,
-   "fee_eur": 3.81,
-   "pnl_eur": 176.03,
+   "value_eur": 1606.18,
+   "fee_eur": 3.21,
+   "pnl_eur": 172.44,
    "reason": "trend turned down: price 16.84 vs 50-day avg 16.60, 20-day change -1.6%",
+   "headlines": []
+  },
+  {
+   "time": "2026-10-01",
+   "asset": "sol",
+   "side": "BUY",
+   "units": 15.305075,
+   "price_eur": 104.5252,
+   "value_eur": 1602.97,
+   "fee_eur": 3.21,
+   "reason": "trend up: price 118.40 vs 50-day avg 102.04, 20-day change +15.6%",
    "headlines": []
   },
   {
    "time": "2026-10-07",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 43.917292,
+   "units": 37.775434,
    "price_eur": 67.05,
-   "value_eur": 2944.65,
-   "fee_eur": 5.89,
-   "pnl_eur": 1267.79,
+   "value_eur": 2532.84,
+   "fee_eur": 5.07,
+   "pnl_eur": 1090.49,
    "reason": "trend turned down: price 67.05 vs 50-day avg 61.43, 20-day change -0.2%",
    "headlines": []
   },
@@ -4716,21 +5742,69 @@
    "time": "2026-10-08",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 29.214497,
+   "units": 24.928395,
    "price_eur": 68.1,
-   "value_eur": 1993.49,
-   "fee_eur": 3.99,
+   "value_eur": 1701.03,
+   "fee_eur": 3.4,
    "reason": "trend up: price 68.10 vs 50-day avg 61.77, 20-day change +5.1%",
+   "headlines": []
+  },
+  {
+   "time": "2026-10-08",
+   "asset": "eth",
+   "side": "SELL",
+   "units": 0.765611,
+   "price_eur": 2206.8001,
+   "value_eur": 1689.55,
+   "fee_eur": 3.38,
+   "pnl_eur": 49.46,
+   "reason": "trend turned down: price 2,471.91 vs 50-day avg 2,551.00, 20-day change -5.3%",
+   "headlines": []
+  },
+  {
+   "time": "2026-10-08",
+   "asset": "sol",
+   "side": "SELL",
+   "units": 15.305075,
+   "price_eur": 97.7046,
+   "value_eur": 1495.38,
+   "fee_eur": 2.99,
+   "pnl_eur": -110.59,
+   "reason": "trend turned down: price 109.44 vs 50-day avg 107.78, 20-day change -2.8%",
+   "headlines": []
+  },
+  {
+   "time": "2026-10-11",
+   "asset": "btc",
+   "side": "SELL",
+   "units": 0.023587,
+   "price_eur": 74627.0251,
+   "value_eur": 1760.26,
+   "fee_eur": 3.52,
+   "pnl_eur": 90.59,
+   "reason": "trend turned down: price 83,679.47 vs 50-day avg 80,942.00, 20-day change -3.4%",
+   "headlines": []
+  },
+  {
+   "time": "2026-10-12",
+   "asset": "ltc",
+   "side": "SELL",
+   "units": 27.045165,
+   "price_eur": 54.4278,
+   "value_eur": 1472.01,
+   "fee_eur": 2.94,
+   "pnl_eur": 214.83,
+   "reason": "trend turned down: price 60.98 vs 50-day avg 58.93, 20-day change -3.0%",
    "headlines": []
   },
   {
    "time": "2026-10-14",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 78.815997,
+   "units": 67.10773,
    "price_eur": 25.4084,
-   "value_eur": 2006.6,
-   "fee_eur": 4.01,
+   "value_eur": 1708.52,
+   "fee_eur": 3.42,
    "reason": "trend up: price 25.41 vs 50-day avg 24.76, 20-day change +4.6%",
    "headlines": []
   },
@@ -4738,11 +5812,11 @@
    "time": "2026-10-15",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 29.214497,
+   "units": 24.928395,
    "price_eur": 69.9,
-   "value_eur": 2042.09,
-   "fee_eur": 4.08,
-   "pnl_eur": 44.52,
+   "value_eur": 1742.49,
+   "fee_eur": 3.48,
+   "pnl_eur": 37.98,
    "reason": "trend turned down: price 69.90 vs 50-day avg 63.40, 20-day change -0.1%",
    "headlines": []
   },
@@ -4750,10 +5824,10 @@
    "time": "2026-10-16",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 29.06066,
+   "units": 24.742065,
    "price_eur": 68.95,
-   "value_eur": 2007.75,
-   "fee_eur": 4.02,
+   "value_eur": 1709.38,
+   "fee_eur": 3.42,
    "reason": "trend up: price 68.95 vs 50-day avg 63.72, 20-day change +1.8%",
    "headlines": []
   },
@@ -4761,11 +5835,11 @@
    "time": "2026-10-26",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 29.06066,
+   "units": 24.742065,
    "price_eur": 68.15,
-   "value_eur": 1980.48,
-   "fee_eur": 3.96,
-   "pnl_eur": -31.22,
+   "value_eur": 1686.17,
+   "fee_eur": 3.37,
+   "pnl_eur": -26.58,
    "reason": "trend turned down: price 68.15 vs 50-day avg 65.47, 20-day change -0.1%",
    "headlines": []
   },
@@ -4773,10 +5847,10 @@
    "time": "2026-10-27",
    "asset": "motor_oil",
    "side": "BUY",
-   "units": 29.257233,
+   "units": 24.918886,
    "price_eur": 69.3,
-   "value_eur": 2031.59,
-   "fee_eur": 4.06,
+   "value_eur": 1730.34,
+   "fee_eur": 3.46,
    "reason": "trend up: price 69.30 vs 50-day avg 65.72, 20-day change +1.2%",
    "headlines": []
   },
@@ -4784,11 +5858,11 @@
    "time": "2026-10-29",
    "asset": "motor_oil",
    "side": "SELL",
-   "units": 29.257233,
+   "units": 24.918886,
    "price_eur": 65.4,
-   "value_eur": 1913.42,
-   "fee_eur": 3.83,
-   "pnl_eur": -121.99,
+   "value_eur": 1629.7,
+   "fee_eur": 3.26,
+   "pnl_eur": -103.9,
    "reason": "trend turned down: price 65.40 vs 50-day avg 65.86, 20-day change -6.1%",
    "headlines": []
   },
@@ -4796,11 +5870,11 @@
    "time": "2026-11-04",
    "asset": "oil",
    "side": "SELL",
-   "units": 20.354508,
+   "units": 17.943062,
    "price_eur": 88.78,
-   "value_eur": 1807.07,
-   "fee_eur": 3.61,
-   "pnl_eur": 292.78,
+   "value_eur": 1592.99,
+   "fee_eur": 3.19,
+   "pnl_eur": 59.25,
    "reason": "trend turned down: price 88.78 vs 50-day avg 88.57, 20-day change -1.2%",
    "headlines": []
   },
@@ -4808,10 +5882,10 @@
    "time": "2026-11-05",
    "asset": "nbg",
    "side": "BUY",
-   "units": 119.106117,
+   "units": 101.373734,
    "price_eur": 16.549,
-   "value_eur": 1975.04,
-   "fee_eur": 3.95,
+   "value_eur": 1681.0,
+   "fee_eur": 3.36,
    "reason": "trend up: price 16.55 vs 50-day avg 16.55, 20-day change +0.5%",
    "headlines": []
   },
@@ -4819,11 +5893,11 @@
    "time": "2026-11-06",
    "asset": "nbg",
    "side": "SELL",
-   "units": 119.106117,
+   "units": 101.373734,
    "price_eur": 16.0368,
-   "value_eur": 1910.08,
-   "fee_eur": 3.82,
-   "pnl_eur": -68.78,
+   "value_eur": 1625.71,
+   "fee_eur": 3.25,
+   "pnl_eur": -58.54,
    "reason": "trend turned down: price 16.04 vs 50-day avg 16.54, 20-day change +0.5%",
    "headlines": []
   },
@@ -4831,10 +5905,10 @@
    "time": "2026-11-09",
    "asset": "nbg",
    "side": "BUY",
-   "units": 116.609381,
+   "units": 99.248789,
    "price_eur": 16.8445,
-   "value_eur": 1968.17,
-   "fee_eur": 3.94,
+   "value_eur": 1675.15,
+   "fee_eur": 3.35,
    "reason": "trend up: price 16.84 vs 50-day avg 16.54, 20-day change +6.9%",
    "headlines": []
   },
@@ -4842,11 +5916,11 @@
    "time": "2026-11-20",
    "asset": "nbg",
    "side": "SELL",
-   "units": 116.609381,
+   "units": 99.248789,
    "price_eur": 16.105,
-   "value_eur": 1877.99,
-   "fee_eur": 3.76,
-   "pnl_eur": -93.93,
+   "value_eur": 1598.4,
+   "fee_eur": 3.2,
+   "pnl_eur": -79.94,
    "reason": "trend turned down: price 16.10 vs 50-day avg 16.53, 20-day change +2.8%",
    "headlines": []
   },
@@ -4854,11 +5928,11 @@
    "time": "2026-11-25",
    "asset": "jumbo",
    "side": "SELL",
-   "units": 78.815997,
+   "units": 67.10773,
    "price_eur": 26.18,
-   "value_eur": 2063.4,
-   "fee_eur": 4.13,
-   "pnl_eur": 52.68,
+   "value_eur": 1756.88,
+   "fee_eur": 3.51,
+   "pnl_eur": 44.85,
    "reason": "trend turned down: price 26.18 vs 50-day avg 25.55, 20-day change -0.9%",
    "headlines": []
   },
@@ -4866,10 +5940,10 @@
    "time": "2026-11-26",
    "asset": "jumbo",
    "side": "BUY",
-   "units": 72.46325,
+   "units": 61.67493,
    "price_eur": 26.76,
-   "value_eur": 1943.0,
-   "fee_eur": 3.89,
+   "value_eur": 1653.73,
+   "fee_eur": 3.31,
    "reason": "trend up: price 26.76 vs 50-day avg 25.60, 20-day change +2.1%",
    "headlines": []
   },
@@ -4877,10 +5951,10 @@
    "time": "2026-11-30",
    "asset": "nbg",
    "side": "BUY",
-   "units": 117.689773,
+   "units": 100.168134,
    "price_eur": 16.485,
-   "value_eur": 1944.0,
-   "fee_eur": 3.89,
+   "value_eur": 1654.58,
+   "fee_eur": 3.31,
    "reason": "trend up: price 16.49 vs 50-day avg 16.39, 20-day change +6.0%",
    "headlines": []
   },
@@ -4888,10 +5962,10 @@
    "time": "2026-12-02",
    "asset": "oil",
    "side": "BUY",
-   "units": 21.472145,
+   "units": 18.275375,
    "price_eur": 91.35,
-   "value_eur": 1965.41,
-   "fee_eur": 3.93,
+   "value_eur": 1672.8,
+   "fee_eur": 3.35,
    "reason": "trend up: price 91.35 vs 50-day avg 90.99, 20-day change +2.9%",
    "headlines": []
   },
@@ -4899,11 +5973,11 @@
    "time": "2026-12-03",
    "asset": "oil",
    "side": "SELL",
-   "units": 21.472145,
+   "units": 18.275375,
    "price_eur": 90.62,
-   "value_eur": 1945.81,
-   "fee_eur": 3.89,
-   "pnl_eur": -23.5,
+   "value_eur": 1656.11,
+   "fee_eur": 3.31,
+   "pnl_eur": -20.0,
    "reason": "trend turned down: price 90.62 vs 50-day avg 91.03, 20-day change +2.3%",
    "headlines": []
   },
@@ -4911,11 +5985,11 @@
    "time": "2026-12-07",
    "asset": "nbg",
    "side": "SELL",
-   "units": 117.689773,
+   "units": 100.168134,
    "price_eur": 16.635,
-   "value_eur": 1957.77,
-   "fee_eur": 3.92,
-   "pnl_eur": 9.85,
+   "value_eur": 1666.3,
+   "fee_eur": 3.33,
+   "pnl_eur": 8.38,
    "reason": "trend turned down: price 16.64 vs 50-day avg 16.38, 20-day change -1.2%",
    "headlines": []
   }

@@ -1,49 +1,49 @@
 {
- "generated": "2026-12-13T11:46:25Z",
+ "generated": "2026-12-13T12:33:11Z",
  "rows": [
   {
    "start_cash": 200,
    "min_fee_eur": 1,
    "style": "spread: up to 16% per asset (all 6)",
-   "final": 116.08,
-   "return_pct": -41.96,
-   "trades": 123,
-   "fees_paid_eur": 123.0,
-   "max_drawdown_pct": -49.58,
-   "hold_all_pct": 33.16
+   "final": 24.48,
+   "return_pct": -87.76,
+   "trades": 182,
+   "fees_paid_eur": 182.0,
+   "max_drawdown_pct": -88.7,
+   "hold_all_pct": 0.87
   },
   {
    "start_cash": 200,
    "min_fee_eur": 3,
    "style": "spread: up to 16% per asset (all 6)",
-   "final": 22.35,
-   "return_pct": -88.83,
+   "final": 16.98,
+   "return_pct": -91.51,
    "trades": 66,
    "fees_paid_eur": 198.0,
-   "max_drawdown_pct": -88.84,
-   "hold_all_pct": 33.16
+   "max_drawdown_pct": -91.51,
+   "hold_all_pct": 0.87
   },
   {
    "start_cash": 200,
    "min_fee_eur": 1,
    "style": "focused: up to 50% in one asset (about 2 at a time)",
-   "final": 227.04,
-   "return_pct": 13.52,
-   "trades": 71,
-   "fees_paid_eur": 71.0,
-   "max_drawdown_pct": -41.85,
-   "hold_all_pct": 33.16
+   "final": 208.87,
+   "return_pct": 4.44,
+   "trades": 89,
+   "fees_paid_eur": 89.0,
+   "max_drawdown_pct": -39.2,
+   "hold_all_pct": 0.87
   },
   {
    "start_cash": 200,
    "min_fee_eur": 3,
    "style": "focused: up to 50% in one asset (about 2 at a time)",
-   "final": 55.56,
-   "return_pct": -72.22,
-   "trades": 73,
-   "fees_paid_eur": 219.0,
-   "max_drawdown_pct": -82.27,
-   "hold_all_pct": 33.16
+   "final": 35.99,
+   "return_pct": -82.0,
+   "trades": 81,
+   "fees_paid_eur": 243.0,
+   "max_drawdown_pct": -88.52,
+   "hold_all_pct": 0.87
   }
  ],
  "note": "Same rules and same year, replayed with a small account. The minimum fee is charged on every buy and every sell."

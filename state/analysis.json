@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T19:24:20Z",
- "headlines_total": 617,
- "price_points": 373,
+ "generated": "2026-12-13T21:07:39Z",
+ "headlines_total": 639,
+ "price_points": 393,
  "collecting_since": "2026-12-13T10:09:11Z",
  "min_sample": 20,
  "windows": {
@@ -9,15 +9,15 @@
    "by_source": [
     {
      "name": "RISK - crypto hacks & exploits",
-     "checked": 29,
+     "checked": 30,
      "flat": 0,
-     "hit_rate": 24.1,
+     "hit_rate": 23.3,
      "avg_after_good": null,
-     "avg_after_bad": 0.165,
+     "avg_after_bad": 0.163,
      "avg_after_neutral": null,
      "gap": null,
      "n_good": 0,
-     "n_bad": 29,
+     "n_bad": 30,
      "too_early": false
     },
     {
@@ -66,7 +66,7 @@
      "hit_rate": 0.0,
      "avg_after_good": -1.465,
      "avg_after_bad": null,
-     "avg_after_neutral": -1.159,
+     "avg_after_neutral": -1.057,
      "gap": null,
      "n_good": 4,
      "n_bad": 0,
@@ -120,7 +120,7 @@
      "hit_rate": 64.3,
      "avg_after_good": -1.465,
      "avg_after_bad": -1.191,
-     "avg_after_neutral": -1.224,
+     "avg_after_neutral": -1.174,
      "gap": -0.274,
      "n_good": 4,
      "n_bad": 10,
@@ -141,15 +141,15 @@
     },
     {
      "name": "btc",
-     "checked": 16,
+     "checked": 17,
      "flat": 0,
-     "hit_rate": 6.2,
+     "hit_rate": 5.9,
      "avg_after_good": null,
-     "avg_after_bad": 0.562,
+     "avg_after_bad": 0.536,
      "avg_after_neutral": 0.58,
      "gap": null,
      "n_good": 0,
-     "n_bad": 16,
+     "n_bad": 17,
      "too_early": true
     },
     {

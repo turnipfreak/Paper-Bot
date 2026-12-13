@@ -341,8 +341,8 @@ feeds:
   # ---------------- added 13 Dec: crypto ----------------
   # General crypto news. match_topic: true so a Solana story only scores Solana
   # (headlines saying just "crypto" count for all four).
-  - name: CoinDesk
-    url: https://www.coindesk.com/arc/outboundfeeds/rss/
+  - name: CoinDesk (via Google News - the direct feed blocks GitHub)
+    url: https://news.google.com/rss/search?q=site:coindesk.com+bitcoin+OR+ethereum+OR+litecoin+OR+solana+OR+crypto&hl=en-GB&gl=GB&ceid=GB:en
     assets: [btc, eth, ltc, sol]
     trust: 1
     match_topic: true

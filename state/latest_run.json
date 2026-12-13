@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T10:29:40Z",
+ "time": "2026-12-13T10:31:57Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -97,8 +97,8 @@
    "items": 47
   },
   "Greek economy (Athens stock exchange)": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Athens+stock+exchange%22+OR+%22Greek+banks%22&hl=en-GB&gl=GB&ceid"
   },
   "Trends Journal (Gerald Celente)": {
    "ok": true,
@@ -133,20 +133,22 @@
    "items": 10
   },
   "GDELT worldwide - silver": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22silver+price%22+sourcelang:english&mode=artlist&form"
+   "ok": true,
+   "items": 0,
+   "skipped": "reads every 3 hours"
   },
   "GDELT worldwide - oil": {
    "ok": false,
    "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=(brent+OR+%22crude+oil%22)+sourcelang:english&mode=artl"
   },
   "GDELT worldwide - Greek economy": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=(greece+OR+greek)+(banks+OR+economy+OR+%22athens+stock%"
+   "ok": true,
+   "items": 0,
+   "skipped": "reads every 3 hours"
   },
-  "Reddit r/Wallstreetsilver (crowd mood)": {
+  "Reddit r/Silverbugs (crowd mood)": {
    "ok": false,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/Wallstreetsilver/new/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/Silverbugs/new/.rss"
   }
  },
  "news_scores_24h": {
@@ -160,5 +162,5 @@
   "brent_crude": 0.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 68
+ "new_headlines": 3
 }

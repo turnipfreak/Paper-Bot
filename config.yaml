@@ -107,14 +107,14 @@ assets:
     ticker: EURUSD=X
     currency: USD
     trade: false
-    topics: [euro, ecb, eurozone, dollar, eur/usd]
+    topics: [euro, ecb, eurozone, dollar, eur/usd, eurusd]
 
   - id: gbpeur
     name: Pound / euro - info only
     ticker: GBPEUR=X
     currency: EUR
     trade: false
-    topics: [pound, sterling, bank of england, boe, gbp]
+    topics: [pound, sterling, bank of england, boe, gbp, gbp/eur, gbpeur, eur/gbp]
 
   - id: dollar_index
     name: US dollar index - info only
@@ -302,6 +302,19 @@ feeds:
   - name: Ground News
     url: https://news.google.com/rss/search?q=site:ground.news+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+OR+greek+OR+ECB+OR+dollar+OR+euro+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
     assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, nbg, jumbo, eurusd, gbpeur, dollar_index]
+    trust: 1
+    match_topic: true
+
+  # ---------------- added 13 Dec: currency specialists ----------------
+  - name: TradingView (euro & dollar news)
+    url: https://news.google.com/rss/search?q=site:tradingview.com+EUR%2FUSD+OR+EURUSD+OR+%22euro%22+OR+%22dollar+index%22+OR+GBP%2FEUR+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [eurusd, gbpeur, dollar_index]
+    trust: 1
+    match_topic: true
+
+  - name: XE (currency news)
+    url: https://news.google.com/rss/search?q=site:xe.com+euro+OR+dollar+OR+pound+OR+sterling+OR+ECB&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [eurusd, gbpeur, dollar_index]
     trust: 1
     match_topic: true
 

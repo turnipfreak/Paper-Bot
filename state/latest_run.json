@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T11:21:40Z",
+ "time": "2026-12-13T11:29:26Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -26,7 +26,7 @@
    "asset": "oil",
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
-   "note": "market closed - price 83.15 is below its 50-day average (90.86); 20-day change -4.1%",
+   "note": "not enough price history yet",
    "news_score_24h": 3.0,
    "market_open": false,
    "price": 83.15,
@@ -171,10 +171,6 @@
   "TradingView (euro & dollar news)": {
    "ok": true,
    "items": 50
-  },
-  "XE (currency news)": {
-   "ok": true,
-   "items": 50
   }
  },
  "news_scores_24h": {
@@ -193,5 +189,5 @@
   "gold_weekend_xaut": 0.0
  },
  "eurusd": 1.079097867012024,
- "new_headlines": 9
+ "new_headlines": 10
 }

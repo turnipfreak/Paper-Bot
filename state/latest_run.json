@@ -1,5 +1,5 @@
 {
- "time": "2026-12-14T20:30:53Z",
+ "time": "2026-12-14T22:15:57Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.29 is below its 50-day average (45.64); 20-day change -10.2%",
-   "news_score_24h": 0.0,
+   "news_score_24h": -1.0,
    "market_open": false,
    "price": 38.295,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 29.75 is below its 50-day average (31.65); 20-day change -1.5%",
-   "news_score_24h": -4.0,
+   "news_score_24h": -5.0,
    "market_open": false,
    "price": 29.745,
    "currency": "EUR"
@@ -37,7 +37,7 @@
    "name": "National Bank of Greece",
    "action": "WAIT",
    "note": "market closed - price 15.84 is below its 50-day average (16.32); 20-day change -8.3%",
-   "news_score_24h": -0.5,
+   "news_score_24h": -1.0,
    "market_open": false,
    "price": 15.84,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.95 is below its 50-day average (62.32); 20-day change -17.1%",
-   "news_score_24h": -10.5,
+   "news_score_24h": -12.0,
    "market_open": false,
    "price": 51.95,
    "currency": "EUR"
@@ -57,7 +57,7 @@
    "name": "Jumbo",
    "action": "HOLD",
    "note": "market closed - price 27.08 is above its 50-day average (26.44); 20-day change -0.3%",
-   "news_score_24h": -0.5,
+   "news_score_24h": -1.0,
    "market_open": false,
    "price": 27.08,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,566.06 is below its 50-day average (63,660.89); 20-day change -22.1%",
-   "news_score_24h": -8.0,
+   "note": "price 46,249.36 is below its 50-day average (63,654.55); 20-day change -22.6%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 46566.0586,
+   "price": 46249.3594,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,436.54 is below its 50-day average (1,838.28); 20-day change -14.4%",
-   "news_score_24h": -8.0,
+   "note": "price 1,420.51 is below its 50-day average (1,837.96); 20-day change -15.3%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 1436.54,
+   "price": 1420.51,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 40.18 is below its 50-day average (45.48); 20-day change -1.6%",
-   "news_score_24h": -7.0,
+   "note": "price 40.05 is below its 50-day average (45.48); 20-day change -1.9%",
+   "news_score_24h": -9.0,
    "market_open": true,
-   "price": 40.181,
+   "price": 40.049,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 56.51 is below its 50-day average (76.06); 20-day change -18.8%",
-   "news_score_24h": -9.0,
+   "note": "price 56.29 is below its 50-day average (76.06); 20-day change -19.2%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 56.51,
+   "price": 56.29,
    "currency": "USD"
   }
  ],
@@ -141,8 +141,8 @@
    "items": 50
   },
   "Trends Journal (site, via Google News)": {
-   "ok": true,
-   "items": 6
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:trendsjournal.com&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "ITM Trading (gold & silver dealer)": {
    "ok": true,
@@ -169,16 +169,16 @@
    "items": 15
   },
   "eKathimerini business (Greek paper, English)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:ekathimerini.com+economy+OR+banks+OR+business&hl=en-GB&gl=GB&ce"
+   "ok": true,
+   "items": 50
   },
   "Greek News Agenda (economy)": {
    "ok": true,
    "items": 10
   },
   "Dollar & euro headlines": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22dollar+index%22+OR+%22euro+dollar%22+OR+EUR%2FUSD+OR+forex&hl=en-"
+   "ok": true,
+   "items": 50
   },
   "Pound headlines": {
    "ok": true,
@@ -237,21 +237,21 @@
    "items": 50
   },
   "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=crypto+SEC+OR+MiCA+OR+ESMA+OR+FCA+OR+%22crypto+ban%22+OR+%22crypto+r"
+   "ok": true,
+   "items": 50
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22bitcoin+ETF%22+outflows+OR+inflows+OR+stab"
+   "ok": true,
+   "items": 37
   }
  },
  "news_scores_24h": {
-  "silver": 0.0,
-  "silver_miners": -4.0,
+  "silver": -1.0,
+  "silver_miners": -5.0,
   "oil": 28.5,
-  "nbg": -0.5,
-  "motor_oil": -10.5,
-  "jumbo": -0.5,
+  "nbg": -1.0,
+  "motor_oil": -12.0,
+  "jumbo": -1.0,
   "gold": 1.0,
   "brent_crude": 28.5,
   "eurusd": -1.0,
@@ -259,11 +259,11 @@
   "dollar_index": 1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -8.0,
-  "eth": -8.0,
-  "ltc": -7.0,
-  "sol": -9.0
+  "btc": -10.0,
+  "eth": -10.0,
+  "ltc": -9.0,
+  "sol": -11.0
  },
- "eurusd": 1.074806571006775,
- "new_headlines": 24
+ "eurusd": 1.0745755434036255,
+ "new_headlines": 67
 }

@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "time": "2026-12-14T12:51:43Z",
+  "asset": "jumbo",
+  "side": "BUY",
+  "units": 58.74908,
+  "price_eur": 27.18,
+  "value_eur": 1600.0,
+  "fee_eur": 3.2,
+  "reason": "trend up: price 27.18 is above its 50-day average (26.44); 20-day change +0.1%",
+  "headlines": [
+   "Spiteful right-wing glee - eKathimerini.com",
+   "Storms return this week - eKathimerini.com",
+   "What will we do without inflation? - eKathimerini.com"
+  ]
+ }
+]

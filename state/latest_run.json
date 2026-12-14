@@ -1,5 +1,5 @@
 {
- "time": "2026-12-14T22:15:57Z",
+ "time": "2026-12-14T23:36:37Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 83.71 is below its 50-day average (90.87); 20-day change -3.4%",
-   "news_score_24h": 28.5,
+   "news_score_24h": 27.5,
    "market_open": false,
    "price": 83.71,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.95 is below its 50-day average (62.32); 20-day change -17.1%",
-   "news_score_24h": -12.0,
+   "news_score_24h": -13.0,
    "market_open": false,
    "price": 51.95,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,249.36 is below its 50-day average (63,654.55); 20-day change -22.6%",
-   "news_score_24h": -10.0,
+   "note": "price 45,647.89 is below its 50-day average (63,642.52); 20-day change -23.6%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 46249.3594,
+   "price": 45647.8906,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,420.51 is below its 50-day average (1,837.96); 20-day change -15.3%",
-   "news_score_24h": -10.0,
+   "note": "price 1,383.21 is below its 50-day average (1,837.22); 20-day change -17.6%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 1420.51,
+   "price": 1383.21,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 40.05 is below its 50-day average (45.48); 20-day change -1.9%",
-   "news_score_24h": -9.0,
+   "note": "price 39.98 is below its 50-day average (45.48); 20-day change -2.1%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 40.049,
+   "price": 39.984,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 56.29 is below its 50-day average (76.06); 20-day change -19.2%",
-   "news_score_24h": -11.0,
+   "note": "price 55.54 is below its 50-day average (76.04); 20-day change -20.2%",
+   "news_score_24h": -12.0,
    "market_open": true,
-   "price": 56.29,
+   "price": 55.54,
    "currency": "USD"
   }
  ],
@@ -141,8 +141,8 @@
    "items": 50
   },
   "Trends Journal (site, via Google News)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:trendsjournal.com&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
    "ok": true,
@@ -221,8 +221,8 @@
    "items": 38
   },
   "The Block (via Google News)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:theblock.co+bitcoin+OR+ethereum+OR+litecoin+OR+solana&hl=en-GB&"
+   "ok": true,
+   "items": 50
   },
   "Litecoin news": {
    "ok": true,
@@ -241,29 +241,29 @@
    "items": 50
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
-   "ok": true,
-   "items": 37
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22bitcoin+ETF%22+outflows+OR+inflows+OR+stab"
   }
  },
  "news_scores_24h": {
   "silver": -1.0,
   "silver_miners": -5.0,
-  "oil": 28.5,
+  "oil": 27.5,
   "nbg": -1.0,
-  "motor_oil": -12.0,
+  "motor_oil": -13.0,
   "jumbo": -1.0,
   "gold": 1.0,
-  "brent_crude": 28.5,
+  "brent_crude": 27.5,
   "eurusd": -1.0,
-  "gbpeur": -7.0,
+  "gbpeur": -9.0,
   "dollar_index": 1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -10.0,
-  "eth": -10.0,
-  "ltc": -9.0,
-  "sol": -11.0
+  "btc": -11.0,
+  "eth": -11.0,
+  "ltc": -10.0,
+  "sol": -12.0
  },
- "eurusd": 1.0745755434036255,
- "new_headlines": 67
+ "eurusd": 1.0744600296020508,
+ "new_headlines": 21
 }

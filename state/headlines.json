@@ -15328,5 +15328,77 @@
   },
   "price_after": {},
   "move_pct": {}
+ },
+ {
+  "key": "5c6664c24a4c076c",
+  "seen": "2026-12-14T00:07:41Z",
+  "published": "2026-12-14T00:00:00Z",
+  "source": "OilPrice.com",
+  "title": "Europe\u2019s Energy Crisis Forces a Return to Fossil Fuels",
+  "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
+  "trust": 1,
+  "scores": {
+   "oil": -1,
+   "brent_crude": -1,
+   "motor_oil": -1
+  },
+  "words": {
+   "oil": [
+    "-crisis"
+   ],
+   "brent_crude": [
+    "-crisis"
+   ],
+   "motor_oil": [
+    "-crisis"
+   ]
+  },
+  "price_at": {
+   "oil": 83.1500015258789,
+   "brent_crude": 83.16999816894531,
+   "motor_oil": 53.20000076293945
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "0fefa0a76a01b2ef",
+  "seen": "2026-12-14T00:07:41Z",
+  "published": "2026-12-14T00:02:43Z",
+  "source": "Cointelegraph",
+  "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+  "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 47632.421875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "c84278c224c04eb9",
+  "seen": "2026-12-14T00:07:41Z",
+  "published": "2026-12-13T23:16:27Z",
+  "source": "Cointelegraph",
+  "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+  "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 47632.421875
+  },
+  "price_after": {},
+  "move_pct": {}
  }
 ]

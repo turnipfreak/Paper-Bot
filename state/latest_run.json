@@ -1,5 +1,5 @@
 {
- "time": "2026-12-15T01:48:30Z",
+ "time": "2026-12-15T03:48:09Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.29 is below its 50-day average (45.64); 20-day change -10.2%",
-   "news_score_24h": 0.0,
+   "news_score_24h": 3.0,
    "market_open": false,
    "price": 38.295,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 29.75 is below its 50-day average (31.65); 20-day change -1.5%",
-   "news_score_24h": -6.5,
+   "news_score_24h": -5.5,
    "market_open": false,
    "price": 29.745,
    "currency": "EUR"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 83.71 is below its 50-day average (90.87); 20-day change -3.4%",
-   "news_score_24h": 27.0,
+   "news_score_24h": 19.5,
    "market_open": false,
    "price": 83.71,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.95 is below its 50-day average (62.32); 20-day change -17.1%",
-   "news_score_24h": -13.0,
+   "news_score_24h": -17.5,
    "market_open": false,
    "price": 51.95,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 45,589.83 is below its 50-day average (63,641.36); 20-day change -23.7%",
+   "note": "price 45,112.96 is below its 50-day average (63,631.83); 20-day change -24.5%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 45589.8281,
+   "price": 45112.9609,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,391.05 is below its 50-day average (1,837.37); 20-day change -17.1%",
+   "note": "price 1,378.09 is below its 50-day average (1,837.12); 20-day change -17.9%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 1391.05,
+   "price": 1378.09,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.73 is below its 50-day average (45.47); 20-day change -2.7%",
+   "note": "price 39.33 is below its 50-day average (45.46); 20-day change -3.7%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 39.729,
+   "price": 39.33,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 55.64 is below its 50-day average (76.04); 20-day change -20.1%",
+   "note": "price 55.16 is below its 50-day average (76.03); 20-day change -20.8%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 55.64,
+   "price": 55.16,
    "currency": "USD"
   }
  ],
@@ -218,7 +218,7 @@
   },
   "Decrypt": {
    "ok": true,
-   "items": 38
+   "items": 37
   },
   "The Block (via Google News)": {
    "ok": true,
@@ -246,17 +246,17 @@
   }
  },
  "news_scores_24h": {
-  "silver": 0.0,
-  "silver_miners": -6.5,
-  "oil": 27.0,
+  "silver": 3.0,
+  "silver_miners": -5.5,
+  "oil": 19.5,
   "nbg": -1.0,
-  "motor_oil": -13.0,
+  "motor_oil": -17.5,
   "jumbo": -1.0,
-  "gold": 2.0,
-  "brent_crude": 27.0,
-  "eurusd": 0.0,
+  "gold": 4.0,
+  "brent_crude": 19.5,
+  "eurusd": 2.0,
   "gbpeur": -9.0,
-  "dollar_index": 2.0,
+  "dollar_index": 4.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -11.0,
@@ -264,6 +264,6 @@
   "ltc": -10.0,
   "sol": -11.0
  },
- "eurusd": 1.0744600296020508,
- "new_headlines": 34
+ "eurusd": 1.0739984512329102,
+ "new_headlines": 32
 }

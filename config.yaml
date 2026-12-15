@@ -34,6 +34,33 @@ strategy:
   news_sell_score: -6         # 24h headline score this low = sell (set to null to switch off)
 
 # ---------------------------------------------------------------------
+#  GRID TEST (fake money, its own separate pot - not part of the EUR 10,000 above)
+#  The "buy the dip, sell the bounce" ladder you run by hand on Revolut X:
+#  buy rungs below the starting price; each rung that buys then sells one
+#  step higher. Uses the EUR prices (LTC-EUR etc.) like Revolut X does.
+#  It ignores the news and the trend rules - it's a different strategy.
+#  Results show on the dashboard under "Grid test".
+#  Any setting can also be put under a single coin to change just that coin.
+# ---------------------------------------------------------------------
+grid:
+  enabled: true               # false = switch the grid test off
+  maker_fee_pct: 0            # Revolut X charges 0% for limit orders that wait in the order book
+  spacing_pct: 2.5            # gap between rungs, in % (bigger = fewer trades but more profit each)
+  levels: 4                   # how many buy rungs below the starting price (each gets an equal slice of cash)
+  stop_loss_pct: 8            # price this far BELOW the lowest rung = sell everything and rest (null = never)
+  cooldown_days: 3            # how long to rest after that, then start a fresh ladder
+  recentre_after_pct: 5       # holding nothing and price this far ABOVE the start = move the ladder up
+  coins:
+    - id: ltc
+      name: Litecoin
+      ticker: LTC-EUR
+      cash_eur: 100           # fake euros for this coin
+    - id: eth
+      name: Ethereum
+      ticker: ETH-EUR
+      cash_eur: 100
+
+# ---------------------------------------------------------------------
 #  WHAT THE BOT WATCHES
 #  trade: true  -> the bot can buy and sell it (with fake money)
 #  trade: false -> watched for information only

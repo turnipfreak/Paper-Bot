@@ -159,7 +159,7 @@ def small_account(sizes=(200,), min_fees=(1, 3), spreads=(None, 50)):
         for mf in min_fees:
             r = main(start_cash=cash, min_fee=mf, out="_tmp_bt.json", quiet=True, daily=daily, max_pos=mp)
             rows.append({"start_cash": cash, "min_fee_eur": mf,
-                         "style": "focused: up to 50% in one asset (about 2 at a time)" if mp else f"spread: up to {cfg['risk']['max_position_pct']}% per asset (all 6)",
+                         "style": "focused: up to 50% in one asset (about 2 at a time)" if mp else f"spread: up to {cfg['risk']['max_position_pct']}% per asset (all {sum(1 for a in cfg['assets'] if a.get('trade'))} tradeable)",
                          "final": r["final_equity"],
                          "return_pct": r["return_pct"], "trades": r["trades"],
                          "fees_paid_eur": r["fees_paid_eur"], "max_drawdown_pct": r["max_drawdown_pct"],

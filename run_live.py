@@ -247,6 +247,13 @@ def main():
         import run_backtest
         run_backtest.main()
 
+    # grid test (fake money, separate pot) - a problem here never stops the main bot
+    try:
+        import grid
+        grid.run(cfg)
+    except (Exception, SystemExit) as ex:
+        print("!! grid test failed this hour (main bot unaffected):", str(ex)[:300])
+
     import analyse
     analyse.main(quiet=True)
 

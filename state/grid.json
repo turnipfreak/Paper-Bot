@@ -1,0 +1,117 @@
+{
+ "coins": {
+  "ltc": {
+   "id": "ltc",
+   "name": "Litecoin",
+   "ticker": "LTC-EUR",
+   "start_cash": 100.0,
+   "cash": 100.0,
+   "start_price": 36.5890007019043,
+   "started": "2026-12-15T18:14:22Z",
+   "last_bar": "2026-12-15T17:00:00Z",
+   "stopped_until": null,
+   "round_trips": 0,
+   "profit_eur": 0.0,
+   "stops": 0,
+   "fees_eur": 0.0,
+   "centre": 36.5890007019043,
+   "slice_eur": 25.0,
+   "rungs": [
+    {
+     "buy": 35.67427568435669,
+     "sell": 36.5661325764656,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 34.78241879224777,
+     "sell": 35.651979262053956,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 33.91285832244157,
+     "sell": 34.760679780502606,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 33.06503686438053,
+     "sell": 33.89166278599004,
+     "units": 0.0,
+     "cost": 0.0
+    }
+   ],
+   "last_price": 37.21799850463867
+  },
+  "eth": {
+   "id": "eth",
+   "name": "Ethereum",
+   "ticker": "ETH-EUR",
+   "start_cash": 100.0,
+   "cash": 100.0,
+   "start_price": 1289.9300537109375,
+   "started": "2026-12-15T18:14:22Z",
+   "last_bar": "2026-12-15T17:00:00Z",
+   "stopped_until": null,
+   "round_trips": 0,
+   "profit_eur": 0.0,
+   "stops": 0,
+   "fees_eur": 0.0,
+   "centre": 1289.9300537109375,
+   "slice_eur": 25.0,
+   "rungs": [
+    {
+     "buy": 1257.681802368164,
+     "sell": 1289.123847427368,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 1226.23975730896,
+     "sell": 1256.895751241684,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 1195.5837633762358,
+     "sell": 1225.4733574606416,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 1165.69416929183,
+     "sell": 1194.8365235241256,
+     "units": 0.0,
+     "cost": 0.0
+    }
+   ],
+   "last_price": 1309.3699951171875
+  }
+ },
+ "trades": [
+  {
+   "time": "2026-12-15T18:14:22Z",
+   "coin": "ltc",
+   "side": "START",
+   "price": 36.589001,
+   "note": "fake \u20ac100 ladder started from 36.59"
+  },
+  {
+   "time": "2026-12-15T18:14:22Z",
+   "coin": "eth",
+   "side": "START",
+   "price": 1289.930054,
+   "note": "fake \u20ac100 ladder started from 1,289.93"
+  }
+ ],
+ "equity": [
+  {
+   "time": "2026-12-15T18:14:22Z",
+   "value": 200.0,
+   "hold_value": 203.23,
+   "start": 200.0
+  }
+ ],
+ "last_run": "2026-12-15T18:14:22Z"
+}

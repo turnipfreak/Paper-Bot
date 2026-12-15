@@ -1,5 +1,5 @@
 {
- "time": "2026-12-15T05:52:53Z",
+ "time": "2026-12-15T08:02:49Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.29 is below its 50-day average (45.64); 20-day change -10.2%",
-   "news_score_24h": 5.0,
+   "news_score_24h": 3.0,
    "market_open": false,
    "price": 38.295,
    "currency": "USD"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 83.71 is below its 50-day average (90.87); 20-day change -3.4%",
-   "news_score_24h": 19.0,
+   "news_score_24h": 24.5,
    "market_open": false,
    "price": 83.71,
    "currency": "EUR"
@@ -37,7 +37,7 @@
    "name": "National Bank of Greece",
    "action": "WAIT",
    "note": "market closed - price 15.84 is below its 50-day average (16.32); 20-day change -8.3%",
-   "news_score_24h": -1.0,
+   "news_score_24h": -1.5,
    "market_open": false,
    "price": 15.84,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.95 is below its 50-day average (62.32); 20-day change -17.1%",
-   "news_score_24h": -16.5,
+   "news_score_24h": -15.0,
    "market_open": false,
    "price": 51.95,
    "currency": "EUR"
@@ -57,7 +57,7 @@
    "name": "Jumbo",
    "action": "HOLD",
    "note": "market closed - price 27.08 is above its 50-day average (26.44); 20-day change -0.3%",
-   "news_score_24h": -1.0,
+   "news_score_24h": -1.5,
    "market_open": false,
    "price": 27.08,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 44,417.10 is below its 50-day average (63,617.91); 20-day change -25.7%",
-   "news_score_24h": -11.0,
+   "note": "price 44,085.01 is below its 50-day average (62,925.07); 20-day change -27.0%",
+   "news_score_24h": -14.0,
    "market_open": true,
-   "price": 44417.1016,
+   "price": 44085.0117,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,373.92 is below its 50-day average (1,837.03); 20-day change -18.1%",
-   "news_score_24h": -11.0,
+   "note": "price 1,363.73 is below its 50-day average (1,818.09); 20-day change -19.3%",
+   "news_score_24h": -12.0,
    "market_open": true,
-   "price": 1373.92,
+   "price": 1363.73,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.19 is below its 50-day average (45.46); 20-day change -4.0%",
-   "news_score_24h": -10.0,
+   "note": "price 38.82 is below its 50-day average (45.11); 20-day change -9.1%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 39.192,
+   "price": 38.823,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 55.10 is below its 50-day average (76.03); 20-day change -20.9%",
-   "news_score_24h": -11.0,
+   "note": "price 55.03 is below its 50-day average (75.13); 20-day change -21.8%",
+   "news_score_24h": -12.0,
    "market_open": true,
-   "price": 55.1,
+   "price": 55.03,
    "currency": "USD"
   }
  ],
@@ -149,12 +149,20 @@
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
+   "ok": true,
+   "items": 15
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
    "items": 10
+  },
+  "Predictive History (Prof. Jiang, YouTube)": {
+   "ok": true,
+   "items": 15
+  },
+  "Predictive History (Substack)": {
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -181,8 +189,8 @@
    "items": 50
   },
   "Pound headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=sterling+OR+%22pound+euro%22+OR+GBP%2FEUR&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Reuters": {
    "ok": true,
@@ -242,28 +250,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 37
+   "items": 38
   }
  },
  "news_scores_24h": {
-  "silver": 5.0,
+  "silver": 3.0,
   "silver_miners": -5.5,
-  "oil": 19.0,
-  "nbg": -1.0,
-  "motor_oil": -16.5,
-  "jumbo": -1.0,
-  "gold": 4.5,
-  "brent_crude": 19.0,
-  "eurusd": 2.5,
-  "gbpeur": -8.0,
-  "dollar_index": 7.5,
+  "oil": 24.5,
+  "nbg": -1.5,
+  "motor_oil": -15.0,
+  "jumbo": -1.5,
+  "gold": 2.5,
+  "brent_crude": 24.5,
+  "eurusd": 0.5,
+  "gbpeur": -9.0,
+  "dollar_index": 8.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -11.0,
-  "eth": -11.0,
-  "ltc": -10.0,
-  "sol": -11.0
+  "btc": -14.0,
+  "eth": -12.0,
+  "ltc": -11.0,
+  "sol": -12.0
  },
- "eurusd": 1.073767900466919,
- "new_headlines": 32
+ "eurusd": 1.0739984512329102,
+ "new_headlines": 45
 }

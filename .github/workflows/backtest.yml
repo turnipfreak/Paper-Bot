@@ -23,7 +23,9 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python run_backtest.py && python run_backtest.py --small && python dashboard.py
+      - run: python run_backtest.py && python run_backtest.py --small
+      - run: python grid.py --backtest || echo "grid replay failed - main replay results are still saved"
+      - run: python dashboard.py
       - name: Save results
         run: |
           git config user.name "paper-bot"

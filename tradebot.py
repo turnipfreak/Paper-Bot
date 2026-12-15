@@ -286,6 +286,7 @@ def fetch_headlines(feeds):
     items, status = [], {}
     headers = {"User-Agent": "Mozilla/5.0 (compatible; paper-trading-bot/1.0)"}
     hour = now_utc().hour
+    retries_left = 3               # Google News "slow down" retries allowed per run
     for feed in feeds:
         name = feed["name"]
         every = int(feed.get("every_hours", 1))
@@ -294,8 +295,16 @@ def fetch_headlines(feeds):
             continue
         if "gdeltproject.org" in feed["url"]:
             time.sleep(6)          # GDELT asks for at most one request every 5 seconds
+        google = "news.google.com" in feed["url"]
+        if google:
+            time.sleep(2)          # most feeds are Google News searches; asked back-to-back, Google
+                                   # starts refusing ("429 Too Many Requests") and the last feeds get nothing
         try:
             r = requests.get(feed["url"], headers=headers, timeout=20)
+            if r.status_code == 429 and google and retries_left > 0:
+                retries_left -= 1  # told to slow down: wait, then try once more
+                time.sleep(15)     # (only a few times per run, so the run can't drag on)
+                r = requests.get(feed["url"], headers=headers, timeout=20)
             r.raise_for_status()
             parsed = feedparser.parse(r.content)
             n = 0

@@ -32,6 +32,44 @@ def source_scorecard(headlines):
     return rows
 
 
+def grid_data(cfg):
+    """What the dashboard needs from the grid test (only coins still in config.yaml)."""
+    g = cfg.get("grid") or {}
+    if not g.get("enabled"):
+        return None
+    active = [c["id"] for c in g.get("coins") or []]
+    st = load_json("grid.json", None)
+    coins = []
+    if st:
+        for cid in active:
+            c = st["coins"].get(cid)
+            if not c:
+                continue
+            price = c.get("last_price", c["start_price"])
+            units = sum(r["units"] for r in c["rungs"])
+            coins.append({"id": cid, "name": c["name"], "price": price, "cash": c["cash"],
+                          "units": units, "value": c["cash"] + units * price,
+                          "start_cash": c["start_cash"], "start_price": c["start_price"],
+                          "round_trips": c["round_trips"], "profit_eur": c["profit_eur"], "stops": c["stops"],
+                          "stopped_until": c.get("stopped_until"), "started": c["started"],
+                          "rungs": c["rungs"]})
+    return {"coins": coins,
+            "equity": (st or {}).get("equity", [])[-2000:],
+            "trades": [t for t in (st or {}).get("trades", []) if t["coin"] in active][-60:],
+            "last_run": (st or {}).get("last_run"),
+            "backtest": load_json("grid_backtest.json", None),
+            "spacing_pct": g.get("spacing_pct")}
+
+
+def safe_grid_data(cfg):
+    """A broken grid setting or grid file must never stop the dashboard (or the main bot)."""
+    try:
+        return grid_data(cfg)
+    except Exception as ex:
+        print("!! dashboard: could not show the grid test:", str(ex)[:200])
+        return None
+
+
 def build():
     cfg = tb.load_config()
     names = {a["id"]: a["name"] for a in cfg["assets"]}
@@ -49,6 +87,7 @@ def build():
         "analysis": load_json("analysis.json", None),
         "headlines": load_json("headlines.json", [])[-60:],
         "bench_names": {b["id"]: b["name"] for b in cfg.get("benchmarks", [])},
+        "grid": safe_grid_data(cfg),
     }
     tb.DOCS.mkdir(exist_ok=True)
     html = TEMPLATE.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
@@ -92,6 +131,15 @@ a{color:var(--accent)}
 
 <div class="card scroll"><h2>Latest decisions</h2><table id="decisions"></table></div>
 <div class="card scroll"><h2>Holdings</h2><table id="holdings"></table></div>
+
+<div class="card" id="gridCard" style="display:none"><h2>Grid test: buy the dip, sell the bounce (separate fake pot)</h2>
+<div class="small" style="margin-bottom:8px">The same ladder you can run by hand on Revolut X with limit orders. Buy rungs sit below the price; each rung that buys sells one step higher. Fake money, no fees (Revolut X limit orders are free). Ignores news and trends.</div>
+<div class="grid" id="gridTiles"></div>
+<canvas id="gridChart"></canvas>
+<div class="scroll" id="gridLadders"></div>
+<h2 style="font-size:15px;margin:16px 0 6px">Grid trades</h2><div class="scroll"><table id="gridTrades"></table></div>
+<h2 style="font-size:15px;margin:16px 0 6px">Would it have worked? Replay of the past months</h2>
+<div class="scroll"><table id="gridBt"></table></div><div class="small" id="gridBtNote"></div></div>
 
 <div class="card scroll"><h2>News source scorecard</h2>
 <div class="small" style="margin-bottom:8px">When a source's headline looked good or bad for an asset, did the price move that way over the next 24 hours? 50% is a coin flip. Needs a few weeks of data before it means anything.</div>
@@ -165,6 +213,41 @@ table("trades",["Time","Asset","","Value","Fee","Profit","Reason & headlines at 
   fmtT(t.time).slice(0,16), esc(N(t.asset)), `<span class="pill ${t.side}">${t.side}</span>`, eur(t.value_eur), eur(t.fee_eur),
   t.pnl_eur==null?"":`<span class="${t.pnl_eur>=0?'up':'down'}">${eur(t.pnl_eur)}</span>`,
   esc(t.reason) + ((t.headlines||[]).length? "<div class='small'>• "+t.headlines.map(esc).join("<br>• ")+"</div>":"")]));
+
+const G = D.grid;
+if (G){
+  document.getElementById("gridCard").style.display = "";
+  const tot = G.coins.reduce((a,c)=>a+c.value,0), st = G.coins.reduce((a,c)=>a+c.start_cash,0);
+  const hold = G.coins.reduce((a,c)=>a+c.start_cash/c.start_price*c.price,0);
+  const trips = G.coins.reduce((a,c)=>a+c.round_trips,0), banked = G.coins.reduce((a,c)=>a+c.profit_eur,0);
+  const gt = st ? [["Grid pot now", eur(tot)], ["Grid return", pct((tot/st-1)*100)], ["Just holding instead", pct((hold/st-1)*100)],
+                   ["Round trips", trips], ["Profit banked", `<span class="${banked>=0?'up':'down'}">${eur(banked)}</span>`]]
+                : [["Grid test", "starts on the next run"]];
+  document.getElementById("gridTiles").innerHTML = gt.map(([k,v])=>`<div class="card tile" style="margin:0"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+  if (G.equity.length > 1 && window.Chart) new Chart(document.getElementById("gridChart"),{type:"line",data:{labels:G.equity.map(e=>e.time.slice(5,16).replace("T"," ")),
+    datasets:[{label:"Grid",data:G.equity.map(e=>e.value),borderColor:palette[0],borderWidth:2.5,pointRadius:0,tension:.2},
+              {label:"Just holding",data:G.equity.map(e=>e.hold_value),borderColor:palette[1],borderWidth:1.5,pointRadius:0,tension:.2,borderDash:[4,3]}]},
+    options:{interaction:{mode:"index",intersect:false},scales:{x:{ticks:{maxTicksLimit:8}},y:{ticks:{callback:v=>"€"+v}}},plugins:{legend:{labels:{boxWidth:12}}}}});
+  else document.getElementById("gridChart").style.display = "none";
+  const px = v => "€" + Number(v).toLocaleString("en-GB",{maximumFractionDigits: v<10?4:2});
+  document.getElementById("gridLadders").innerHTML = G.coins.map(c=>{
+    const rows = c.rungs.slice().reverse().map((r,j)=>{const i=c.rungs.length-j;
+      return `<tr><td>Rung ${i}</td><td>${px(r.buy)}</td><td>${px(r.sell)}</td><td>${r.units>0?`<span class="pill BUY">holding</span> ${r.units.toFixed(6)} (paid ${eur(r.cost)})`:`<span class="small">waiting to buy</span>`}</td></tr>`;}).join("");
+    const rest = c.stopped_until ? `<div class="small down">Resting after a safety stop until ${fmtT(c.stopped_until).slice(0,16)}.</div>` : "";
+    return `<h2 style="font-size:14px;margin:14px 0 4px">${esc(c.name)} &ndash; price now ${px(c.price)} · cash ${eur(c.cash)} · ${c.round_trips} round trips · banked ${eur(c.profit_eur)}</h2>${rest}
+      <table><tr><th></th><th>Buys at</th><th>Then sells at</th><th>Status</th></tr>${rows}</table>`;}).join("");
+  table("gridTrades",["Time","Coin","","Price","Value","Profit","What happened"],G.trades.slice().reverse().map(t=>[
+    fmtT(t.time).slice(0,16), esc(N(t.coin)), `<span class="pill ${t.side==='BUY'?'BUY':(t.side==='SELL'?'SELL':'')}">${esc(t.side)}</span>`,
+    px(t.price), t.value_eur==null?"":eur(t.value_eur), t.pnl_eur==null?"":`<span class="${t.pnl_eur>=0?'up':'down'}">${eur(t.pnl_eur)}</span>`, esc(t.note)]));
+  const GB = G.backtest;
+  if (GB){
+    const rows = [];
+    GB.coins.forEach(c=>c.rows.forEach(r=>rows.push([(r.your_setting?"<b>":"")+esc(c.name)+(r.your_setting?"</b>":""), r.spacing_pct+"%"+(r.your_setting?" <span class='small'>(your setting)</span>":""),
+      eur(r.final_eur)+` <span class="small">from ${eur(c.cash_eur)}</span>`, pct(r.return_pct), pct(r.hold_return_pct), r.round_trips, r.stops, `<span class="down">${r.worst_dip_pct}%</span>`])));
+    table("gridBt",["Coin","Gap between rungs","Ended with","Grid return","Just holding","Round trips","Safety stops","Worst dip"],rows);
+    document.getElementById("gridBtNote").textContent = (GB.coins[0]?GB.coins[0].period+". ":"") + GB.note;
+  }
+}
 
 const BS = D.backtest_small;
 if (BS){

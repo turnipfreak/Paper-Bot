@@ -261,6 +261,22 @@ feeds:
     assets: [silver, silver_miners, gold, dollar_index]
     trust: 0.5
 
+  # ---------------- added 15 Dec: watch only ----------------
+  # Professor Jiang Xueqin. Big-picture geopolitics, not price calls.
+  # trust: 0 = headlines are logged and graded on the "News vs price"
+  # scorecard, but never move a trade. Raise to 0.5 if the scorecard earns it.
+  - name: Predictive History (Prof. Jiang, YouTube)
+    url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg
+    assets: [oil, gold, silver]
+    trust: 0
+    match_topic: true
+
+  - name: Predictive History (Substack)
+    url: https://predictivehistory.substack.com/feed
+    assets: [oil, gold, silver]
+    trust: 0
+    match_topic: true
+
   # ---------------- added 13 Dec: unusual sources ----------------
   - name: Shipping attacks & UKMTO alerts
     url: https://news.google.com/rss/search?q=UKMTO+OR+JMIC+OR+%22tanker+attacked%22+OR+%22vessel+struck%22&hl=en-GB&gl=GB&ceid=GB:en

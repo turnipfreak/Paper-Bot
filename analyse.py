@@ -7,7 +7,8 @@ For each news source and each time window (1 hour, 4 hours, 1 day, 3 days):
   - the average price move after good headlines, and after bad ones
   - the gap between the two: the bigger and more consistent, the more useful the source
 
-Headlines are RE-SCORED with your current keywords and trust settings every time,
+Headlines are RE-SCORED with your current keywords every time (trust: 0 feeds are
+still graded here, they just never affect trades),
 so when you change config.yaml the whole history is re-measured.
 Results go to state/analysis.json and the dashboard. Run by hand: python analyse.py
 """
@@ -91,7 +92,9 @@ def main(quiet=False):
                 if not nxt:
                     continue                 # market hasn't reopened yet - check again later
                 clock0 = nxt[0]
-            sc = tb.score_headline(h["title"], aid, cfg["keywords"])[0] * trust
+            # Direction is graded on the raw score, so watch-only feeds (trust: 0)
+            # still get a scorecard. Trust only scales trades, never the direction.
+            sc = tb.score_headline(h["title"], aid, cfg["keywords"])[0]
             for w, hrs in WINDOWS.items():
                 t1 = clock0 + timedelta(hours=hrs)
                 if t1 > now:

@@ -24817,11 +24817,15 @@
    "silver_miners": 29.690000534057617
   },
   "price_after": {
-   "silver_miners": 29.799999237060547
+   "silver_miners": 29.799999237060547,
+   "silver": 39.0099983215332
   },
   "move_pct": {
-   "silver_miners": 0.37
-  }
+   "silver_miners": 0.37,
+   "silver": 0.931
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "10b588b16f501edf",
@@ -24844,11 +24848,15 @@
    "silver_miners": 29.690000534057617
   },
   "price_after": {
-   "silver_miners": 29.799999237060547
+   "silver_miners": 29.799999237060547,
+   "silver": 39.0099983215332
   },
   "move_pct": {
-   "silver_miners": 0.37
-  }
+   "silver_miners": 0.37,
+   "silver": 0.931
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "747acd4baf54cf66",
@@ -24871,11 +24879,15 @@
    "silver_miners": 29.690000534057617
   },
   "price_after": {
-   "silver_miners": 29.799999237060547
+   "silver_miners": 29.799999237060547,
+   "silver": 39.0099983215332
   },
   "move_pct": {
-   "silver_miners": 0.37
-  }
+   "silver_miners": 0.37,
+   "silver": 0.931
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "8c202a45589afc1b",
@@ -24902,11 +24914,15 @@
    "silver_miners": 29.690000534057617
   },
   "price_after": {
-   "silver_miners": 29.799999237060547
+   "silver_miners": 29.799999237060547,
+   "silver": 39.0099983215332
   },
   "move_pct": {
-   "silver_miners": 0.37
-  }
+   "silver_miners": 0.37,
+   "silver": 0.931
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "9a76b685d9c79a3f",
@@ -24929,11 +24945,15 @@
    "silver_miners": 29.690000534057617
   },
   "price_after": {
-   "silver_miners": 29.799999237060547
+   "silver_miners": 29.799999237060547,
+   "silver": 39.0099983215332
   },
   "move_pct": {
-   "silver_miners": 0.37
-  }
+   "silver_miners": 0.37,
+   "silver": 0.931
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "e26e5e3d6e005885",
@@ -24956,11 +24976,15 @@
    "silver_miners": 29.690000534057617
   },
   "price_after": {
-   "silver_miners": 29.799999237060547
+   "silver_miners": 29.799999237060547,
+   "silver": 39.0099983215332
   },
   "move_pct": {
-   "silver_miners": 0.37
-  }
+   "silver_miners": 0.37,
+   "silver": 0.931
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "b1f002183bb55568",
@@ -24983,11 +25007,15 @@
    "silver_miners": 29.690000534057617
   },
   "price_after": {
-   "silver_miners": 29.799999237060547
+   "silver_miners": 29.799999237060547,
+   "silver": 39.0099983215332
   },
   "move_pct": {
-   "silver_miners": 0.37
-  }
+   "silver_miners": 0.37,
+   "silver": 0.931
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "201cd81d49c32baa",
@@ -25513,11 +25541,13 @@
   },
   "price_after": {
    "dollar_index": 106.0199966430664,
-   "eurusd": 1.0735372304916382
+   "eurusd": 1.0735372304916382,
+   "silver": 39.0099983215332
   },
   "move_pct": {
    "dollar_index": 0.288,
-   "eurusd": -0.258
+   "eurusd": -0.258,
+   "silver": 0.931
   }
  },
  {
@@ -25548,11 +25578,13 @@
   },
   "price_after": {
    "dollar_index": 106.0199966430664,
-   "eurusd": 1.0735372304916382
+   "eurusd": 1.0735372304916382,
+   "silver": 39.0099983215332
   },
   "move_pct": {
    "dollar_index": 0.288,
-   "eurusd": -0.258
+   "eurusd": -0.258,
+   "silver": 0.931
   }
  },
  {
@@ -25583,11 +25615,13 @@
   },
   "price_after": {
    "dollar_index": 106.0199966430664,
-   "eurusd": 1.0735372304916382
+   "eurusd": 1.0735372304916382,
+   "silver": 39.0099983215332
   },
   "move_pct": {
    "dollar_index": 0.288,
-   "eurusd": -0.258
+   "eurusd": -0.258,
+   "silver": 0.931
   }
  },
  {
@@ -25618,11 +25652,13 @@
   },
   "price_after": {
    "dollar_index": 106.0199966430664,
-   "eurusd": 1.0735372304916382
+   "eurusd": 1.0735372304916382,
+   "silver": 39.0099983215332
   },
   "move_pct": {
    "dollar_index": 0.288,
-   "eurusd": -0.258
+   "eurusd": -0.258,
+   "silver": 0.931
   }
  },
  {
@@ -25653,11 +25689,13 @@
   },
   "price_after": {
    "dollar_index": 106.0199966430664,
-   "eurusd": 1.0735372304916382
+   "eurusd": 1.0735372304916382,
+   "silver": 39.0099983215332
   },
   "move_pct": {
    "dollar_index": 0.288,
-   "eurusd": -0.258
+   "eurusd": -0.258,
+   "silver": 0.931
   }
  },
  {
@@ -25688,11 +25726,13 @@
   },
   "price_after": {
    "dollar_index": 106.0199966430664,
-   "eurusd": 1.0735372304916382
+   "eurusd": 1.0735372304916382,
+   "silver": 39.0099983215332
   },
   "move_pct": {
    "dollar_index": 0.288,
-   "eurusd": -0.258
+   "eurusd": -0.258,
+   "silver": 0.931
   }
  },
  {
@@ -26303,8 +26343,16 @@
    "silver": 39.119998931884766,
    "silver_miners": 29.905000686645508
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "move_pct": {
+   "silver": -0.281,
+   "silver_miners": -0.017
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "ee112f0c572d4dda",
@@ -26326,8 +26374,16 @@
    "silver": 39.119998931884766,
    "silver_miners": 29.905000686645508
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "move_pct": {
+   "silver": -0.281,
+   "silver_miners": -0.017
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "2b8d640238513970",
@@ -26349,8 +26405,16 @@
    "silver": 39.119998931884766,
    "silver_miners": 29.905000686645508
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "move_pct": {
+   "silver": -0.281,
+   "silver_miners": -0.017
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "3dc147ccaa69552c",
@@ -26372,8 +26436,16 @@
    "silver": 39.119998931884766,
    "silver_miners": 29.905000686645508
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "move_pct": {
+   "silver": -0.281,
+   "silver_miners": -0.017
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "934c951499de63e3",
@@ -26395,8 +26467,16 @@
    "silver": 39.119998931884766,
    "silver_miners": 29.905000686645508
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "move_pct": {
+   "silver": -0.281,
+   "silver_miners": -0.017
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "afaaef2f826074f8",
@@ -26418,8 +26498,16 @@
    "silver": 39.119998931884766,
    "silver_miners": 29.905000686645508
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "move_pct": {
+   "silver": -0.281,
+   "silver_miners": -0.017
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "190544b97fc84272",
@@ -26444,8 +26532,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "ed229a1c16dd2177",
@@ -26470,8 +26564,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "d0b02a742fbea847",
@@ -26496,8 +26596,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "4ea52e1e15015034",
@@ -26528,8 +26634,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "4784ee7c59d99eb1",
@@ -26562,8 +26674,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "a53bd6088566a5fc",
@@ -26597,8 +26715,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "51030807767a3383",
@@ -26627,8 +26751,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "d0634a7b8dcffa09",
@@ -26657,8 +26787,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "bfb208129b1141ac",
@@ -26683,8 +26819,18 @@
    "motor_oil": 51.900001525878906,
    "jumbo": 27.18000030517578
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "nbg": 15.385000228881836,
+   "motor_oil": 49.86000061035156,
+   "jumbo": 27.280000686645508
+  },
+  "move_pct": {
+   "nbg": -1.536,
+   "motor_oil": -3.931,
+   "jumbo": 0.368
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "01efe99cb2a515cf",
@@ -26712,8 +26858,16 @@
    "silver": 39.119998931884766,
    "gold": 340.739990234375
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "dollar_index": 106.02200317382812,
+   "eurusd": 1.0738831758499146,
+   "silver": 39.0099983215332
+  },
+  "move_pct": {
+   "dollar_index": 0.241,
+   "eurusd": -0.247,
+   "silver": -0.281
+  }
  },
  {
   "key": "e047f373fb536082",
@@ -26741,8 +26895,16 @@
    "silver": 39.119998931884766,
    "gold": 340.739990234375
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "dollar_index": 106.02200317382812,
+   "eurusd": 1.0738831758499146,
+   "silver": 39.0099983215332
+  },
+  "move_pct": {
+   "dollar_index": 0.241,
+   "eurusd": -0.247,
+   "silver": -0.281
+  }
  },
  {
   "key": "2cb65cda0f6fa2e1",
@@ -26770,8 +26932,16 @@
    "silver": 39.119998931884766,
    "gold": 340.739990234375
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "dollar_index": 106.02200317382812,
+   "eurusd": 1.0738831758499146,
+   "silver": 39.0099983215332
+  },
+  "move_pct": {
+   "dollar_index": 0.241,
+   "eurusd": -0.247,
+   "silver": -0.281
+  }
  },
  {
   "key": "826073c326d89ba3",
@@ -26790,8 +26960,14 @@
   "price_at": {
    "gbpeur": 1.1962000131607056
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "gbpeur": 1.193600058555603
+  },
+  "move_pct": {
+   "gbpeur": -0.217
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "84e9396f143e3936",
@@ -26810,8 +26986,14 @@
   "price_at": {
    "gbpeur": 1.1962000131607056
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "gbpeur": 1.193600058555603
+  },
+  "move_pct": {
+   "gbpeur": -0.217
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "27c8d37a6ff813fa",
@@ -26830,8 +27012,14 @@
   "price_at": {
    "gbpeur": 1.1962000131607056
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "gbpeur": 1.193600058555603
+  },
+  "move_pct": {
+   "gbpeur": -0.217
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "fe688a3c09bf5222",
@@ -26850,8 +27038,14 @@
   "price_at": {
    "gbpeur": 1.1962000131607056
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "gbpeur": 1.193600058555603
+  },
+  "move_pct": {
+   "gbpeur": -0.217
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "a51a7842472e0aef",
@@ -26870,8 +27064,14 @@
   "price_at": {
    "gbpeur": 1.1962000131607056
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "gbpeur": 1.193600058555603
+  },
+  "move_pct": {
+   "gbpeur": -0.217
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "c7e4d9c9fcc4345c",
@@ -26890,8 +27090,14 @@
   "price_at": {
    "gbpeur": 1.1962000131607056
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "gbpeur": 1.193600058555603
+  },
+  "move_pct": {
+   "gbpeur": -0.217
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "ed921b1ccb26761d",
@@ -26910,8 +27116,14 @@
   "price_at": {
    "gbpeur": 1.1962000131607056
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "gbpeur": 1.193600058555603
+  },
+  "move_pct": {
+   "gbpeur": -0.217
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "a0c0193e09dbb6c3",
@@ -26936,8 +27148,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "0ae9394ea9c53089",
@@ -26959,8 +27177,16 @@
    "eurusd": 1.0765421390533447,
    "dollar_index": 105.76699829101562
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eurusd": 1.0738831758499146,
+   "dollar_index": 106.02200317382812
+  },
+  "move_pct": {
+   "eurusd": -0.247,
+   "dollar_index": 0.241
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "facf9062b47b46f5",
@@ -26997,8 +27223,16 @@
    "eurusd": 1.0765421390533447,
    "dollar_index": 105.76699829101562
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eurusd": 1.0738831758499146,
+   "dollar_index": 106.02200317382812
+  },
+  "move_pct": {
+   "eurusd": -0.247,
+   "dollar_index": 0.241
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "5fb055623433c3fd",
@@ -27027,8 +27261,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "b1e6347e0bda0cb6",
@@ -27053,8 +27293,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "aa2890a679365da8",
@@ -27079,8 +27325,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "3da3d6fa0b69677b",
@@ -27105,8 +27357,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "03a06dd3eb861e32",
@@ -27167,8 +27425,14 @@
    "brent_crude": 85.56999969482422,
    "motor_oil": 51.900001525878906
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "move_pct": {
+   "brent_crude": -3.319,
+   "motor_oil": -3.931
+  }
  },
  {
   "key": "5029b87ec722c965",
@@ -27234,8 +27498,14 @@
   "price_at": {
    "btc": 46882.8203125
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 45850.6484375
+  },
+  "move_pct": {
+   "btc": -2.202
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "2ad669484e9075ab",
@@ -27263,8 +27533,20 @@
    "ltc": 39.39400100708008,
    "sol": 57.31999969482422
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
+  },
+  "move_pct": {
+   "btc": -2.202,
+   "eth": -3.763,
+   "ltc": 0.419,
+   "sol": -1.814
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "18a6bb67acdca371",
@@ -27292,8 +27574,20 @@
    "ltc": 39.39400100708008,
    "sol": 57.31999969482422
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
+  },
+  "move_pct": {
+   "btc": -2.202,
+   "eth": -3.763,
+   "ltc": 0.419,
+   "sol": -1.814
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "f9c3999ac9ea50bb",
@@ -27312,8 +27606,14 @@
   "price_at": {
    "btc": 46882.8203125
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 45850.6484375
+  },
+  "move_pct": {
+   "btc": -2.202
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "5350e1e27dcfe17a",
@@ -27341,8 +27641,20 @@
    "ltc": 39.39400100708008,
    "sol": 57.31999969482422
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
+  },
+  "move_pct": {
+   "btc": -2.202,
+   "eth": -3.763,
+   "ltc": 0.419,
+   "sol": -1.814
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "f3c8d484dd3f0939",
@@ -27391,8 +27703,14 @@
   "price_at": {
    "ltc": 39.39400100708008
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "ltc": 39.558998107910156
+  },
+  "move_pct": {
+   "ltc": 0.419
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "88b47b9a6c8edb21",
@@ -27413,8 +27731,14 @@
   "price_at": {
    "btc": 46882.8203125
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 45850.6484375
+  },
+  "move_pct": {
+   "btc": -2.202
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "c4919c4f29bd4b3d",
@@ -27435,8 +27759,14 @@
   "price_at": {
    "sol": 57.31999969482422
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "sol": 56.279998779296875
+  },
+  "move_pct": {
+   "sol": -1.814
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "fdbb8ceec2121ad8",
@@ -27472,8 +27802,20 @@
    "ltc": 39.39400100708008,
    "sol": 57.31999969482422
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
+  },
+  "move_pct": {
+   "btc": -2.202,
+   "eth": -3.763,
+   "ltc": 0.419,
+   "sol": -1.814
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "ea0e45d6d3bdeb41",
@@ -41058,6 +41400,1279 @@
    "eth": 1385.219970703125,
    "ltc": 38.505001068115234,
    "sol": 55.7599983215332
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "bdb134ebec29e257",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T09:30:05Z",
+  "source": "Silver market headlines",
+  "title": "Silver price today: rises on December 15 - FXStreet",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVB4bHc3Rjd5VU9kQzJ0a2FPSy02ajBFYkhVSkNpQzZfUGRwQndETXcyUktkNWZod1ZiMFZmZDlod2JTbmc2VzVXVTIxT0ZvWVA3WEJ4MWl3X2k0UjFDa3JzM2pTaWJmUmpadmtUZ0p4ZzNwVXpMM3dSR25yNThBYmZWMmprZnlEQkNxa0xoMjdPckRmeElZbXZQel9neEE4ZEw4?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "6cb35117a9e5f57b",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:41:12Z",
+  "source": "Silver market headlines",
+  "title": "Silver Price Forecast: 1.9% Rebound Faces $44 Selling Risk - FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMDdGbGVVV3JEZlhBemlLcG9KeGttcGR5NnJqeTNNcmZnTUpOZ2FjdGVpa1gxN3JxZGxPZ1hmVGlWUGtmTFEyNzdEUWhGV0dseEo1TmRYMF85R2pmVVdLdEFoNS1yNDkxQzYwVFFsc0FXX3BMdjF6VlJudWl6TXhNNEhaelpuMGcydUtWZzE0eURrYzF2MVNybkVWa1RDUThLUDRWTmxRVTEtUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 1,
+   "silver_miners": 1
+  },
+  "words": {
+   "silver": [
+    "+rebound"
+   ],
+   "silver_miners": [
+    "+rebound"
+   ]
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "c6ea6e213a48e27f",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:23:07Z",
+  "source": "Silver market headlines",
+  "title": "Silver prices today, Tuesday, December 15, 2026: Silver prices open down 31.4% from last year - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMW9jcHJ5SnMyY0owM3h5Y21URGdpVXhOUDlpV1NmV0ZvWWU1NklXWTNXY0xVVEpPclJNOXRNSG5KLXZjRlJtby1tYnNQVlJDd1FJUGhHMXBrR21VbGg0VUo3OENVeElHU2lQX08zdFNPdnZvSkloemYzS0ZVanRuZ1hfU3B3cHpyNy03WjhWal8xa3l5UFZ0QWVEdmZkQmZFX2tzTFBiX1BRZWlLcjIwbndsR2YtQVdCUjVWdTJ1bEFyYnhWUXRjR2hNekJ5T0kwVkZ1aXUxYnZ2ZFp0bXctT05yX2pDM3pkUzJkRlVpcUlFLWRMOFE?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "7a7af3db332e651f",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:00:00Z",
+  "source": "Silver market headlines",
+  "title": "Current price of silver as of Tuesday, December 15, 2026 - Fortune",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PaXRtcEM4blY3WWV1OWtIbzFfWWhpam1uYUZCLWRrMVJTOGNhZ2JrVXhaSERpQlNCeFdyZzZaQ0lhOWdxalpUYXZZSjd0VUdJcXRlR01uM2JlbkhrSVpRT0l2ampyd05SMW1ELUZIUkU?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "5371a456ab469254",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:47:42Z",
+  "source": "Silver market headlines",
+  "title": "If You Own Silver, Watch What Is Leaving New York\u2019s Vaults - FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb1VGUE1NMWtoWU5qeTBwa2VjZzM0bXd2MGlDOXhlS0kwOUljWEdWN2dSc3NFVFVNelN4ZUVXTG1oNms5UW5CZFZrRnFxRUV3dDhrTnBXSTVQR0JZOHh4Z21FRmliUUxCWGRCWmZZN3hjSFdlclF0bVhHTUVNbWNZc0F0aWFpX1ptWFRCbmZxZnlFT1RNZzVBbjk0YlI0aVl3S0VxYnRTWDMxaEU?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "b508adbc0e81de2b",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:31:43Z",
+  "source": "Silver market headlines",
+  "title": "If you own Silver, watch what is leaving New York's vaults - FXStreet",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2VTTkkxbDlfQ3NFSTB6Z1BZNk1RSzNBeGtadE1saG1IUVNuNDFGS2tMV3locFNfNzhqM1MyeTRhMU5VQV9QYndkQWJVSzAzYXJhLXBhVHVpbFJqcTMtanc2RmdlZV83bHRnWDl5VUQzTkZHanNucGJ2cHhnQnZLVElGZWF0TE1jbkZXS3MyOUNfYmJ6S2xNbWZRRjdSYXhPWmZ5bElB?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "f5cf6707ae0816c4",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:31:58Z",
+  "source": "Silver market headlines",
+  "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices - Investing.com Nigeria",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeFFuM1BKQWJCSDg5UlhqRzBrNUFpYWtjQ2ZKWTVieVlHbnNKbXp3eGZWMTcyWGRkX05GVHltUzM2SlNlX2tkbkRRVEJXMWlsbU5lMXJlY0Z2bWRXMEREclpUQVAxdjVjS05XZlE3dDdEeTFoUnBUSEl4bUlCbUxiYmdIYUhsQ096R1J3SVZSVFlLTzl2aW12cUxJdXFwQm5UYVJrbVJGcTVWcERFWDJKZ2RyTjFwY2Q2eDFOZmpLaFI4a1pKMXNmaGJMcFNmSHRZ?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "fa15dbaf19cc56c6",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T07:28:13Z",
+  "source": "Silver market headlines",
+  "title": "Silver Rebounds Past $42.00, But Downtrend Dominates - TradingPedia",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVByRmlLTG1MZG94TUxSTW1nYm5mZUR5Z0xnV1VmWllEMGNPakdVRGs2N1pkRmFjQXR2Zlc0ZzhqaUtKQXZ0ZE5jcmtjVTQ5RzlncWVDOU5XTHJnN3FpY2tyanhaZW0tLXdrWnFTMlVtU0g3SEN1Z3huUzNiUVJqSmlfUDFPQjc2c0hSbWpmMEQzQmlJc2c?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 39.0099983215332,
+   "silver_miners": 29.899999618530273
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "1bbb6a29d82424cc",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:30:00Z",
+  "source": "OilPrice.com",
+  "title": "Russia Bans LPG Exports as Fuel Crisis Deepens",
+  "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html",
+  "trust": 1,
+  "scores": {
+   "oil": -1,
+   "brent_crude": -1,
+   "motor_oil": -1
+  },
+  "words": {
+   "oil": [
+    "-crisis"
+   ],
+   "brent_crude": [
+    "-crisis"
+   ],
+   "motor_oil": [
+    "-crisis"
+   ]
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a4ad36c801c37622",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:30:00Z",
+  "source": "OilPrice.com",
+  "title": "China Builds Oil Stocks Again as Refining Rates Slide",
+  "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+  "trust": 1,
+  "scores": {
+   "oil": -1,
+   "brent_crude": -1,
+   "motor_oil": -1
+  },
+  "words": {
+   "oil": [
+    "-slide"
+   ],
+   "brent_crude": [
+    "-slide"
+   ],
+   "motor_oil": [
+    "-slide"
+   ]
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "7ee0dc164d7d8f22",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:40:44Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWdFX0JoNW8wbk1FcC05NW42UmlHM1BzYUZNSHJBX1RGQ3ZQS3RaNF8zOEJxRDJlZXVtZmF2dGthU1lhdF9rcEJhSzV1TVJEd1ZOUnMwVjU2WkdZOTgtWXVwbG03MHJfSk5QRm5HVVdlM1ZuTjAyMVBFVEpKaTZQMVFmeFFnUnRxRGViZHpJemdNVjYzN0h0SXctOVNJZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 1,
+   "brent_crude": 1,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+hormuz"
+   ],
+   "brent_crude": [
+    "+hormuz"
+   ],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "b3eeef2bfec816af",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:30:00Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Oil Prices Edge Lower as Global Supply Surplus Concerns Outweigh Saudi Production Cuts - EnergyNow.com",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0Y2ME5HQVkxaWRqWExQdVh2bFBTeU9yZXFuUllZNW8zNGhDdHNDYzZsU2xxeF9oZWJpeGJqc1NXblJwaERPS1NLdEQzRlpuT0JWVkNLbFp3ekpUbDBDVGRrbFJXMlpIZDhNSW0zMFptaEtwYWFuQUlpSjBpdk1PSVZYd0pxVXM2aFZ2YmFkc2xmUTB6Qy1lZTdIUUJtbjl4WEFNVm1aRFU5dW5lZzl2RV9ReFU0UVlJ?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": -1,
+   "brent_crude": -1,
+   "motor_oil": -1
+  },
+  "words": {
+   "oil": [
+    "-surplus"
+   ],
+   "brent_crude": [
+    "-surplus"
+   ],
+   "motor_oil": [
+    "-surplus"
+   ]
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "85f1a9b06ffbf902",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:06:55Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Oil price today: Brent hits lowest since early August as surplus fears bite - Invezz",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcHVQYmVZTEV0a3lHSi1MVFY3X1FjeE1KLUZzdElraFhIdFc3c290YmtNMk82TURmWXowX1NlTEtiQU1Nc3JrbHh5cFNleFM1N2VZYUFHTmh3b1lmdEU1VUQ4dVJrcWp1Zm1xS0d0LWo4OGtyTzFsS0F6SENFaTNvY0d1WVNIZ3ladE9YN0FsZWJiR01idERlaWpUeWhHWk9ZY3RiRUQ4b2pEaFRRUVNEd1Y0a25jamM?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": -1,
+   "brent_crude": -1,
+   "motor_oil": -1
+  },
+  "words": {
+   "oil": [
+    "-surplus"
+   ],
+   "brent_crude": [
+    "-surplus"
+   ],
+   "motor_oil": [
+    "-surplus"
+   ]
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a0ea8bd968daba0b",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T05:45:00Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Oil Prices Slide as Traders Bet on a Supply Glut Despite Middle East Attacks - Crude Oil Prices Today | OilPrice.com",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeDkyUHVBTlpoVGdHYjFmckc2SGtxVlBQMWJzN3NBOG9lQ2labUVCN2xkU2RvNjlVaG5tdmc0dERpR2ZmVU9kWHlpYkl3eFduN3NPb2NETERibVFESENibUlIRElKMDRpZ1ZWbzdqT21vSExCVzVfckJuZ3ZzNE03WmM2M2dnNld2TWlWNnQ2YmY5eXFaVXMzZ1A5YzVVNU1nbkVHSDdHaGpiRzNSc21OalU4U3lXUG1EamVnYW5UXzNxd0tBNUVkSE5YZ2TSAdIBQVVfeXFMTk15Y05IQ2FRaUxGTUxJM2paN0UwZkdBS2NlMXpFQ3BuYkdySW5GSjF1Vkk3bE1hX0x3UDdTQzNFLUVvcmdJXzVwdEhNb0hDdG1KS1VYTHpGYmRIeGZ1aF9HWUNXVzQ3OGg4QV9TVEMwUEZkbUlaWHlOMEx6Xzhsa1Z1bXY5NkRsZEJMMXpyZUVyeC1zS0V5dVgySHpUaDdxZmMweFRydzg1YWZtNzBndXdWUDhKaXJzUlgwdTJRWFp0ZU9mSVBDTG9nQTZsRHZDbUNn?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": -1
+  },
+  "words": {
+   "oil": [
+    "-slide",
+    "+attacks"
+   ],
+   "brent_crude": [
+    "-slide",
+    "+attacks"
+   ],
+   "motor_oil": [
+    "-slide"
+   ]
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "c9ff31fd51c1ef43",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:23:58Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Oil slips on surplus concerns, even as Saudi Arabia cuts output - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWFk2aGE5Z3ZOQ2s2My00aXV1OG80SzVLZDQzT2U5cFNkMF83c2pSZ2VMdlEzUmlJaU5IZUM3ZjBZbWxwLTNHQ0xZQzVTQ2d2RTFXLXJhcEEwOERZSTNEOXJnRHpTYUtrWHF6M3V6SHZjYVJic1hCMi1URnNFWnQzdDhyeTE2RVFZZUtvamdtM1BjRWtZVW4zWWY2Uk5ySVcwZW9UZ1dUekJMUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": -1,
+   "brent_crude": -1,
+   "motor_oil": -1
+  },
+  "words": {
+   "oil": [
+    "-surplus"
+   ],
+   "brent_crude": [
+    "-surplus"
+   ],
+   "motor_oil": [
+    "-surplus"
+   ]
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "f31e8bd639dbde3c",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:32:00Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Where Did WTI and Brent Crude Land on December 14, at USD 77.52 and USD 84.78? - kalkine.ca",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmVBVjYyVm0tWTFUT1ZUckJvQTlKWVB3NzJiMGRseTZPUVlKb3JxRGhfMWc1UHVkb2N0VVFqdGZoN3RYSjRENmoxMzhUZW9sck9rUHFJOHNuay1Ja0lkYTVVcXRIZ21fcEh3di1QR01DbTlsaUh3YjhUdVEwN1hnWTlsd2gxd0RqTHFBRXNuaG9rcnBNeGV2LUlOTVRhNFBhSnh4MGFjZVI?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": [],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "78aa51e9d0b900be",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:32:00Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Did Houthi Strikes on Saudi Sites Lift Crude as Brent Ended at USD 84.78? - kalkine.ca",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHp5bWZCVUI1TUd1b0JnSWJFbFhUaHIySkNpb2Q4UkRsRHNDQVRIc2dBLThLQXZKdXV4alBGTUhHdm56dTRsOU5sWl9aeDNkME5OcjZUc1N4cnJBMTZINGt4bkQ3QlFGS0VFOWdnMjJqQjFQYkM2eGlRMEFtdGU4azRMb0NTVjhwZUNnZ3BoSHJHR2hCQThqSjFKaTQybHBuck1fUA?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": [],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a0b87839611f131d",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:03:21Z",
+  "source": "National Bank of Greece news",
+  "title": "University of Athens Honours Alpha Bank, Eurobank, the National Bank of Greece, Piraeus Bank and the Hellenic Bank Association as Great Benefactors Following a Historic \u20ac130 Million Donation - Hub \u0395\u039a\u03a0\u0391",
+  "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdEpXbmZJZmVqMklvYS1kcndnZFZaYjRjWkJrYUhrc250LURFVm8wWlRibGt6b0ZHel83RC1WU2NKNXA0WDNsSTZ5WC1NN1BHbmFMLUhPSUcwRnBaSFBCWnhlejY0amplMnQwMVlYU3V6VzBkMUdOanlUZlZDTTNDcWF5S0FJdjQwbGd4N2NOSmJqc215T1JrYnduTWxfbkM0bU9rZFBtc2tKYXY1S3dGQ0ZyRjVOSFd3UFI1aUlmNFR3emxGcWlnM01Fc0hGdHF2VXc0YjE1cHlXVEg3ZmRDM2xwanIxVlpUZGxOZWVrVC10MzVEM1h6a0FrMGtOT1hKTlFVbHhhUGY3VncyVHNSQU04V29oUEFDTU1EdjBGSUl5SEN0ZFZPbGJOWEY3dnpnWm14aw?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0
+  },
+  "words": {
+   "nbg": []
+  },
+  "price_at": {
+   "nbg": 15.385000228881836
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "cc7e4f13be2ac9ae",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:37:13Z",
+  "source": "National Bank of Greece news",
+  "title": "Which Cyprus banks pay savers most and charge borrowers least? - Philenews",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWU3ei14X3FTMER1VFlfVmw5a0d0OHk2RGtTYks4VVhXRmNvcmloUFh4YUVfbTBBMWwwdWZMQ1RmS2o0UGpLMldzTHNsajJiRXVlSi1va1E1aEVnaEF1bEZqRnAxY05OV0NxdDZjZk9ETkNXbGRIWTZEbmFhc2RndWNQTXpwRkdoeGJNUDdqSjRhdVl3cldJ?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0
+  },
+  "words": {
+   "nbg": []
+  },
+  "price_at": {
+   "nbg": 15.385000228881836
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "f9c79de1d876d2b4",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:42:47Z",
+  "source": "Shipping attacks & UKMTO alerts",
+  "title": "Bulk carrier hit by unidentified projectile near Strait of Hormuz: UKMTO - Anadolu Ajans\u0131",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3k5WkhXR1hXYUxJYXZrTzkyRXoyRnFwdldTYTV1Um9qT3EyM2dsSVlnZk1VNTlnZnU2VWg2UjZmazFTSG5ZMHZvQXQ5YkpjMjAwbzNRNDMyTlItc3ZMYkZZWFJMMk9KdXAwdWlaRXdRQmoyempmTmk4YXBNM29mNmo1MzFtZEliQnZ6eklyMHZCSjVnTGxXTFBJN3hqM1praTZCT09jVEt3ang0YmRHZERoSHFncjQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 1,
+   "brent_crude": 1,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+hormuz"
+   ],
+   "brent_crude": [
+    "+hormuz"
+   ],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a97f9f5538df77e8",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T02:10:00Z",
+  "source": "Shipping attacks & UKMTO alerts",
+  "title": "Product Tanker Burns After Suspected Drone-Boat Attack in Strait of Hormuz - The Maritime Executive",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQVJQTFZvU0haY0dwOUxGbWRHcG5OeEVwc0NYVHo1LXdwQ2RZeElNVm1QSGY3djc1SkZ4aGUyRmduOG5XTlA2dldfLVdhdWwyaHZrY1RUdzN4cl9scEY1YTJsWHMxVGJseEkwb1ZyOHJOeXhDdEZDY21SX0FXTkRrWUw0LVFiOExkV3QwejlhQmVWci1vU3B0S2JwV05NczAzcnpKS3lrQ0E5SzdxZjI3VDFuQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 2,
+   "brent_crude": 2,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+attack",
+    "+hormuz"
+   ],
+   "brent_crude": [
+    "+attack",
+    "+hormuz"
+   ],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "243c65cc731ff0ba",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T06:03:00Z",
+  "source": "eKathimerini business (Greek paper, English)",
+  "title": "Municipalities stage nationwide shutdown - eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMW1SaG83VWJ5VVpLekZXaHhGN0NwRC1kaFQ5cVdSQTg1OE8xZU9LTjZpWmZza1Y3QThWV1EwOG0waVVzY1lkdm5aY3ZUSzM5WERYMGdPbmZ5SVI2WEUwRGVaLVZpbmFydE96WEZsMG8tTDhxXzQwMGV1YTQ1b2wwX3MyQWRKSDk5ZmI1bWR1RnI?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "motor_oil": 0,
+   "jumbo": 0
+  },
+  "words": {
+   "nbg": [],
+   "motor_oil": [],
+   "jumbo": []
+  },
+  "price_at": {
+   "nbg": 15.385000228881836,
+   "motor_oil": 49.86000061035156,
+   "jumbo": 27.280000686645508
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "7569742d97980704",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T06:15:48Z",
+  "source": "eKathimerini business (Greek paper, English)",
+  "title": "Mitsotakis weighs an early election - eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSEYtYTBhNnlEeXZNempoeWloTkdINFJ0NVJFcmxQcEtpSUd1djVuQXpObGJXZnFqR3pCNG5UY2p5VHo0SWdxdmpldTFUZFN3bklwQWtEZDh1YUtobWNiOTB1MnA0Skh3dWViU1ZUX2JHVVBPRjlVM0IwSWNqTnRqdURaQll6OHEtZlE?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "motor_oil": 0,
+   "jumbo": 0
+  },
+  "words": {
+   "nbg": [],
+   "motor_oil": [],
+   "jumbo": []
+  },
+  "price_at": {
+   "nbg": 15.385000228881836,
+   "motor_oil": 49.86000061035156,
+   "jumbo": 27.280000686645508
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "9b5b9d72b1ced0fa",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:28:58Z",
+  "source": "Dollar & euro headlines",
+  "title": "Dollar Index Nears 106 and Drags Brent Down, While Crypto Creaks - FXEmpire",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVDFmQ3I2R2M1QTJZbmpWbTRvZnJRdDdaWHhYU0dEc3RUR0VQaFU3RTc4a3JuUVAxcUVuZ1c2SEpOTTVhMGllQm5FYks2RGVROUhUMVpQX2x3dWVZQzZFV2lpcWJ4RWY1VWtQVEdZcFZBU2NCbTRuTUpqdFFHbElkTmRneWFkMjk4LS1DdThwb2ZmaXhjMmhGc0hzSHRPQXNaXzBmYzYybEtmSS1xTGlNMEJmeWk?oc=5",
+  "trust": 1,
+  "scores": {
+   "dollar_index": 0,
+   "eurusd": 0,
+   "silver": 0,
+   "gold": 0
+  },
+  "words": {
+   "dollar_index": [],
+   "eurusd": [],
+   "silver": [],
+   "gold": []
+  },
+  "price_at": {
+   "dollar_index": 106.02200317382812,
+   "eurusd": 1.0738831758499146,
+   "silver": 39.0099983215332,
+   "gold": 335.3800048828125
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "dd6e842652f25284",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T10:24:45Z",
+  "source": "Dollar & euro headlines",
+  "title": "Germany ZEW Sentiment Falls to 24.0 as Reform Momentum Stalls - Action Forex",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3lGc0ZqdURBUUM1aVpvd1JVOFByQ1RfUm8yOHhkV09jSjZtNXcxWGdIbFhpUXZveWVPSThwRWtYcHUydHY3U1JqcmllR3g3ck1BLU5uQ1p2Q2l5U1JXNElCQUhDZ3p2OVpXUjd1MG9XT3N0ZDNIQnpOS0dldUxPM2R1c0hsZXQ2UWlnTTVTZWFSUl9wc1kyckhIOElINUNzSHhrQXdpUG9iNzdrYVpFXw?oc=5",
+  "trust": 1,
+  "scores": {
+   "dollar_index": -1,
+   "eurusd": -1,
+   "silver": -1,
+   "gold": -1
+  },
+  "words": {
+   "dollar_index": [
+    "-falls"
+   ],
+   "eurusd": [
+    "-falls"
+   ],
+   "silver": [
+    "-falls"
+   ],
+   "gold": [
+    "-falls"
+   ]
+  },
+  "price_at": {
+   "dollar_index": 106.02200317382812,
+   "eurusd": 1.0738831758499146,
+   "silver": 39.0099983215332,
+   "gold": 335.3800048828125
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a36bcc12e2187fbb",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T10:42:00Z",
+  "source": "Dollar & euro headlines",
+  "title": "China's forex regulator unveils measures to further facilitate cross-border investment, financing - \u5df4\u58eb\u7684\u5831",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNFh5cWVYLWtoQlQ4eC1HWVhOV0xBSDBtcjNOWkpkQ0U4OWlEVC1MM1NCSG5WVGwyUVBFR2ZSX1hrdkg3Zkw0YjhaVTNJV3JmeHpwbjlUaUlHUEZGNDFZNWVIWWN4UnNGRDRJcWVLbE1rUHFFTEdleW5ENTE4WW1QeWctUjdONTR2VXRYREFhY2lZbTN3R2Y1VG92M2RMeU1aaHVxQWY1QXgxbkRicGFmZHRrY3lzWXNuUlRpQWljSlRiS3ZxUFg2WURjSURERmM5SEJHSDNYaksxZDZzbDMtTw?oc=5",
+  "trust": 1,
+  "scores": {
+   "dollar_index": 0,
+   "eurusd": 0,
+   "silver": 0,
+   "gold": 0
+  },
+  "words": {
+   "dollar_index": [],
+   "eurusd": [],
+   "silver": [],
+   "gold": []
+  },
+  "price_at": {
+   "dollar_index": 106.02200317382812,
+   "eurusd": 1.0738831758499146,
+   "silver": 39.0099983215332,
+   "gold": 335.3800048828125
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "0c11daabc14057ca",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T10:02:22Z",
+  "source": "Dollar & euro headlines",
+  "title": "German Indicator of Economic Sentiment Experiences Year-End Decline - Forex Factory",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnNWNVc0RnRZOWNNOUdleWNLblM1c0NmdjExUGxPYUFHemNNdGR2V1RfSkFlQjBrVjlQVnFZOUFsOFNHNVJ1UHBua2R0d01SZHNmTERLY0NOVXoyQkhiTFJBYTJTajVmUXhvTGhfdk8xYlkzcG5xU2p2Nm9FbEIyVHFSRHhEb205T1FDdy14S0hUcUZsQklrMXNKeEx5WGhaeXJuUF9xMHJZS3B4SGfSAbMBQVVfeXFMTmlhLVJTR2xCR1ZvMnZwQWFSWEp0QzZ4dm41bGpMWmFheVZTZC0zX3gteDlmWkxTT3FGNlUxLWx4UVh5VFIycHQwLXNIdHJtUTY5Q1ZqeXJLRlF4Y3pXZERrUG1QTnl4eXVTak1pNlZXaEF5Qkd6Z2ZoRldDMGIxT2pxR0JhSmNxYWRnWmg5NkRBY1FONEdNYklETUM3U0NvSkRmOE9GVXc5NzJNZUs3MlhFRU0?oc=5",
+  "trust": 1,
+  "scores": {
+   "dollar_index": 0,
+   "eurusd": 0,
+   "silver": 0,
+   "gold": 0
+  },
+  "words": {
+   "dollar_index": [],
+   "eurusd": [],
+   "silver": [],
+   "gold": []
+  },
+  "price_at": {
+   "dollar_index": 106.02200317382812,
+   "eurusd": 1.0738831758499146,
+   "silver": 39.0099983215332,
+   "gold": 335.3800048828125
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "84a811c18efd5f85",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:57:50Z",
+  "source": "Pound headlines",
+  "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice - Bank of England",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT0ktaGpGTnJWSldLNmdPQ09mNVlkaEZMX3ltNHJ5Y0c3S0JkSDI3WVpsYklhU0ZKQ2hrRzJGTVd2dVAyOEhKd2U5ZTF1US1sNkE0RlVsNzZNOTFnZlNQc3dLN0dZVktOc1pucDEzRDVLbzdobzcwOFo5VkZUMFRTaFZHNVhKWXZfWUF6MEF6RDdiaC1DOGQta2ZtRlNPMURSWTl3ZGd6VDJMelZKUTJYZlpIQWdITW9a?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.193600058555603
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "c41afe502df0f991",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:04:00Z",
+  "source": "Pound headlines",
+  "title": "Euro extends gains against Pound Sterling as UK wage growth cools - FXStreet",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmlHdkI4T0RjYnRfcDJzdEZCUklwenRHOHN4dVNDV0U2bktVRHBQT1M0dGV1YzIzcW1JZGFVRlJweHVianFoeGhrVFVzSnF3OHk3MmlUb2RzbFRtbUd5dXNUSjVadmxERmZHMGtDbWRnMElZdC1PU3ZxNlZoVG53MlNveHAyb1JwVHdRT3ZmbG45TE85dHBlUkpOVUF0MlJEeDNkVTNFMEM5QUY4?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.193600058555603
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "984099c88eb92e16",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:25:00Z",
+  "source": "Pound headlines",
+  "title": "LONDON MARKET MIDDAY: Stocks and sterling fall after weak UK jobs data - London South East",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjZ6VG8wR1dMVDZlQldCS2pkTlBRVlhRZ1ZUYmpkZ1NtcHduTWYwc0RIcnVzMkUxcmxsa3JncTZ5VlNPazFld3ppTkFaNWVZNFB3ZlEzdFV1TnJFY3p0clNnVnd3QzhYNzNNYm1yZTR2eU9JY0ktY0tGdWxRbnRCa1J2ZXJzbk9JNmtyVWJqWmZmRHpCM0hicWVGcDFhdE5yYy1RQkRsSWtveWhYTXZaUXcyQjdNVkxU?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.193600058555603
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "3905ad06887ca404",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:44:00Z",
+  "source": "Pound headlines",
+  "title": "General Motors appoints Mark L. Reuss as vice chair, Sterling J Anderson as president - Investing.com UK",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQazZfcjdFRXpzTXVhQnBLMW5MZzNPNjhjZWJRandtNFNiMWhzSDhPVUNMRWU5eG93ZjZaY2VaTF95ZkhNMV9fUGhtODZCV1MwVGZoRU5fdmZWNV95eWNsWl90M1BqeHl4SWZxMkMxdU5KRk5qMnhaM3YtRlVOeEFuWHUtTkxNTEJlOGtlUXFmejNMQ0pWZGgtZ28yMVNPbl93ekI4U3R0WlBiX3h3eEtpbUs5cEFoR1RtbEpqOXVyUmFjaUpGQy1pMUlrYURIcnd5STBMSnFob2VVLWhD?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.193600058555603
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a566aa223bd3ca8e",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:41:51Z",
+  "source": "Pound headlines",
+  "title": "Pound Sterling Price News and Forecast: GBP trades vulnerably against US Dollar ahead of key UK releases - FXStreet",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZldCMWdDSFYyd3R4OGE2Y0ZWa1dZRW1rY1l2cFkwbzZlS21EdDFPS1l3dW4wSGFDT3pYUXZqWmQ0bDJHdS05Ri01M0ptMXVoUTMxY2htZEtaTWk3OUwzLWZDU1hIc19ZX0IzRFFlNWxfWHc1c19jb1JiNTdiLVFabFJqN3llQkxYNEVfOHRKTnlCSTRYSEdySTA1ZTBEUm5qbnVNRmhld185Sl90aUNZcGlLNkw5S0ZJdW9DWmxyWmdVOVZoQy1yS1dvV2hhUVBfMDlvWU9ZaUEya05Fcklv?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.193600058555603
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "1dd783b4418d8578",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T00:22:59Z",
+  "source": "Pound headlines",
+  "title": "Bank of England Keeps \u00a340 Billion Cap on Systemic Sterling Stablecoins - The Defiant",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWRCd2lHYVY2Qkd5djlya056MEZvV1dUNEg3MkkyZE5lVUpDMTBFWmdLYzVWUXl6ZkludnFYdFo2TEdTN19ET18wM2hvcTlKQzhaYlhDb29GclJnZ1Y4XzZBLXpKeXBLNjBxbGNKd0NGNkhpdjhIVjdDTjd5R1o2WTBmUUJiUjBRbW4zMDVDVDJ3RmozS2QxZFRPTTMydnpJYVp0SXpZZFJxVnhpZlgyRA?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.193600058555603
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "439218e1baa02dc2",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:01:00Z",
+  "source": "Pound headlines",
+  "title": "Sterling Infrastructure (NASDAQ:STRL): Affordable Growth at a Reasonable Valuation - ChartMill",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa0I0X1FnTTFBWHEyMU5yRWZoMGY3dFpSWWpXbWkyWUJXbTdhV3NuUmFma3MtZmx6ejE1MWlfRFhib1FlU1d1Vi1leVU3c2U0M2VWdkZrUWU1WldBRmpkWFdjR1FqRFRYRjdJRWtBcHBOWXBMOWNZR1ByQVdOc1Y2Y1ZKS0dCNnpFRFBudWpNcE5yVlg1ZHB4OWhOR0ZiNXFqbzBsTEc4bVZ3OFRTZFRyaUdZRGxrdXhyOWF2M3ZyVTIzeTJfLVVtaTJn?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.193600058555603
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "ad1d962882be46a0",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:38:56Z",
+  "source": "Reuters",
+  "title": "Dollar rises into slew of central bank meetings - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "eurusd": 0,
+   "dollar_index": 0
+  },
+  "words": {
+   "eurusd": [],
+   "dollar_index": []
+  },
+  "price_at": {
+   "eurusd": 1.0738831758499146,
+   "dollar_index": 106.02200317382812
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "388b74dd85a7e9f8",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:17:31Z",
+  "source": "Bloomberg",
+  "title": "Tether\u2019s $27 Billion Gold and Bitcoin Bets in Focus After Rout - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWxTSlpVYzZfYzZGbkY5a0VaTlJGNVR6c1gwc0xlR3JxZ1hRbkNSa29qYzRYQVh5X3JEVnVvUnBIdGliUDg3dnNna3RYYS1pNkFjeEIxVFI2YnRYWm5kendlOWtMVktWLW5GdDgtQkkzYXFOWTdMeVpwTEpVbzZjODFUeGNjdEtYRjdDTGptREMxM0xPalJ5RHBYdElyOVFJNVRQb3h5ZE5HSnIzZnZBT0ZuNUo2ZlU?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "gold": 0
+  },
+  "words": {
+   "gold": []
+  },
+  "price_at": {
+   "gold": 335.3800048828125
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "1dcf2d029923626d",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:37:38Z",
+  "source": "Bloomberg",
+  "title": "Tanker Rates on Key Route Hit Three-Month Low Despite Attacks - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNW1KT19BV1JTOGE2ZDFwcGNiMGJlRWEzQlhvVExHQWxNYUxnbWVLbE00LVpVUDJKWXhMZ0VWSjFTbm1DcU5oeWJlRXNjS0ZxWmZxdWZNdlpzaENJSUUtaGRFcjdQeFN3dWtVMGxFcXhtN3AtQTgxcTA3ZUprUjNjWlh3MHI4ckY1ZkhTMXZPdTNhckJJVHdBZU5uYThyeUpRT3RmU3Q4MXdmbTFLYkwyWGJ3?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "oil": 1,
+   "brent_crude": 1
+  },
+  "words": {
+   "oil": [
+    "+attacks"
+   ],
+   "brent_crude": [
+    "+attacks"
+   ]
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "65aa82158b5d17c3",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:05:31Z",
+  "source": "Bloomberg",
+  "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "05e2427ad9018443",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-14T10:57:45Z",
+  "source": "Bloomberg",
+  "title": "BP Investors Set Out Wish Lists Before Oil Major\u2019s Strategy Day - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmlvVURQQmxVb1J3dnRSd3NzWGV2bnZ4b2J5RnVTTS04TzdnUGJFMms0UmF1R2szTGhnRFBoSWVQLXY2eTM1M0ZTLS1CU1VGSkNBSkxvcW1oZmlsN0xWYmdOQS1NOVhsbjlOSjl4V195ZmdPMU1sODBHMVc3bktjUjIzeFNfUC03MVFoLTZfT0ZPdkdLMktaMWFlVzFSb2lMTUZXVk1YWVhVeE9iVndBQ0Zn?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": [],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 83.16000366210938,
+   "brent_crude": 82.7300033569336,
+   "motor_oil": 49.86000061035156
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "9ca350b44dc98493",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T07:48:22Z",
+  "source": "Ground News",
+  "title": "[Opinion] When Do We Get to the Euro? (Cristian Popa) - Ground News",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KdnVwMHVhSXZSajdzTWFMVS1LVll1RVhhNUlkRjZFNVZOU3N0Tlg4MHlUNlVfdEwwdE1ldlNZWVRNWlZ5aHk4bWJzbTBGODFmWjJqR2ZiMGExZ1JoY1otcXRWTXhSTWFoeXJWcW1UaVZvY1BFc3Mw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eurusd": 0
+  },
+  "words": {
+   "eurusd": []
+  },
+  "price_at": {
+   "eurusd": 1.0738831758499146
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "fde4094344bd4066",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-14T19:22:07Z",
+  "source": "Ground News",
+  "title": "First Major Redesign of Euro Banknotes Revealed - Ground News",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MQ1psR01tVHQwSHV5QkxFWVJjZTdwdWE3Nzk0b2xVUjd3T0pIZlUyLVg2MWI1QnJHa2dGa0dmdTVDdEFBWXc0aFRTY0VkVl83WWVjLUVnV1RyNWhJVTBBTFhVM2xjMmtHdmRKaDluU3U1UQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eurusd": 0
+  },
+  "words": {
+   "eurusd": []
+  },
+  "price_at": {
+   "eurusd": 1.0738831758499146
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "dd5d12d4dff95d9b",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:30:00Z",
+  "source": "Cointelegraph",
+  "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+  "link": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "989d6bb2d9d4d4e4",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:17:47Z",
+  "source": "Cointelegraph",
+  "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+  "link": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "b1fcec02f0229c59",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:49:58Z",
+  "source": "Cointelegraph",
+  "title": "Ledger traces private key vulnerability to operating system bug",
+  "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "325c19ba4a16d5cb",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:38:39Z",
+  "source": "Decrypt",
+  "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+  "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+  "trust": 0.5,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 45850.6484375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a68c2b58bd378e6c",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:50:46Z",
+  "source": "Decrypt",
+  "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+  "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+  "trust": 0.5,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1398.199951171875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "72250787ffad9231",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T08:38:00Z",
+  "source": "The Block (via Google News)",
+  "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting - The Block",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzhMZXk4S3JmQklHM1puaUwtS0NHMmxCXzN0b2dHaGpTbXNqRm8tRnVtZFVqUGQ2YjJIN0FxZGNmc09WQzdiYjNGcEtGTWVuYTFfcG1PbFFBZUt1Y3ZuMEU2NFRHaEdFTlJkVGd2cnBXbDBINDdDVHd3VEhpUjZsN2RycVJaUXFmekNxcURSQV9HUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": -2
+  },
+  "words": {
+   "btc": [
+    "-selloff",
+    "-slides"
+   ]
+  },
+  "price_at": {
+   "btc": 45850.6484375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a6bf47e25f2c24ca",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T13:06:25Z",
+  "source": "The Block (via Google News)",
+  "title": "NFT Marketplace Monthly Trading Volume - The Block",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVWm5RRzhRYm1fSUFyeWVvSW45WUk4bFd2LVFEcmJURE5zSmdqN0JkZV9SZTgwc0NmTE1rVzV2dnN2aXM3X29YdEdVcV81Sms2ZmpsNVY4alRHc09KYnRTNmxRMXE2Zw?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "9c51dce59c68b983",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:44:32Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Crypto's Weakest Link in 2026 Was People. What Will Stop the Next Big Hack? - BeInCrypto",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIOG5BRnFzblo3enkxRGJlX3J4cHo0YVB4bjNkdUNWdFBYQUhjYXdSOXUzdUZ3YllFQWQxWmxnTEhXLXp2OWxFVTl5OU1RbDJlTHVMY2NPTnBiNk9IQk5QalI5SkxNUUFiV1lrRzh5RmtYN3BaT09FTlBkSQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": -1,
+   "eth": -1,
+   "ltc": -1,
+   "sol": -1
+  },
+  "words": {
+   "btc": [
+    "-hack"
+   ],
+   "eth": [
+    "-hack"
+   ],
+   "ltc": [
+    "-hack"
+   ],
+   "sol": [
+    "-hack"
+   ]
+  },
+  "price_at": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "bdd16e93de7b51ce",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T11:57:51Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "$262K drained from Solana DeFi protocol Lavarage\u2019s lending pools - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0RTY245Rk00cmh1TFJvb2dZOVRCU3Jsd2llUUtOVTBNSUZIeDlKOG1laEx3YmdDUjBVN2tubnRMRkNDOHN3ZnlVcGZRclVic24wMlQwSnRnUTh0TER1akN4SFl6a0FuTDU5Slgyc2FxdU9nR2ZTcWZSLWFDVmk3N194ZUZvQWJ6SUo3WXVmT2FRT3ht?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": -1,
+   "eth": -1,
+   "ltc": -1,
+   "sol": -1
+  },
+  "words": {
+   "btc": [
+    "-drained"
+   ],
+   "eth": [
+    "-drained"
+   ],
+   "ltc": [
+    "-drained"
+   ],
+   "sol": [
+    "-drained"
+   ]
+  },
+  "price_at": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "0e62ee311864c779",
+  "seen": "2026-12-15T13:49:19Z",
+  "published": "2026-12-15T12:20:30Z",
+  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+  "title": "ESMA Urges Users of Unauthorized MiCA Crypto Platforms to Move Assets - bloomingbit",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GOGlIdWYwckNvWDJGXzl4Y2hGNzhvUF90d0Q4XzRsendZRVppM05DZENCcXh2VmkzY1F1Q09UdVFFNlBXNVZjb2xTU2xhaUc2d0Y5VA?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 45850.6484375,
+   "eth": 1398.199951171875,
+   "ltc": 39.558998107910156,
+   "sol": 56.279998779296875
   },
   "price_after": {},
   "move_pct": {}

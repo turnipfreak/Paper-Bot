@@ -413,6 +413,11 @@ feeds:
     assets: [ltc]
     trust: 1
 
+  - name: Ethereum news
+    url: https://news.google.com/rss/search?q=ethereum+OR+%22ETH+price%22+OR+%22ether+price%22&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [eth]
+    trust: 1
+
   # Risk-warning feeds: hacks, exchange trouble, regulators, forced selling.
   # These mostly produce bad-news scores, which trip the news brake.
   - name: RISK - crypto hacks & exploits

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-16T03:50:02Z",
+ "time": "2026-12-16T04:51:28Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 44,748.21 is below its 50-day average (62,938.33); 20-day change -25.9%",
-   "news_score_24h": -24.5,
+   "note": "price 44,906.52 is below its 50-day average (62,941.50); 20-day change -25.6%",
+   "news_score_24h": -25.5,
    "market_open": true,
-   "price": 44748.2109,
+   "price": 44906.5195,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,400.04 is below its 50-day average (1,818.82); 20-day change -17.2%",
-   "news_score_24h": -16.5,
+   "note": "price 1,404.64 is below its 50-day average (1,818.91); 20-day change -16.9%",
+   "news_score_24h": -13.5,
    "market_open": true,
-   "price": 1400.04,
+   "price": 1404.64,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.75 is below its 50-day average (45.17); 20-day change -2.3%",
+   "note": "price 42.71 is below its 50-day average (45.19); 20-day change -0.0%",
    "news_score_24h": -19.5,
    "market_open": true,
-   "price": 41.752,
+   "price": 42.712,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 55.78 is below its 50-day average (75.15); 20-day change -20.8%",
+   "note": "price 55.80 is below its 50-day average (75.15); 20-day change -20.7%",
    "news_score_24h": -20.5,
    "market_open": true,
-   "price": 55.78,
+   "price": 55.8,
    "currency": "USD"
   }
  ],
@@ -264,18 +264,18 @@
   "nbg": 1.0,
   "motor_oil": -20.5,
   "jumbo": 1.0,
-  "gold": -0.5,
+  "gold": 1.0,
   "brent_crude": 17.0,
-  "eurusd": -2.5,
+  "eurusd": -1.0,
   "gbpeur": -1.0,
-  "dollar_index": 5.5,
+  "dollar_index": 4.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -24.5,
-  "eth": -16.5,
+  "btc": -25.5,
+  "eth": -13.5,
   "ltc": -19.5,
   "sol": -20.5
  },
- "eurusd": 1.0744600296020508,
- "new_headlines": 33
+ "eurusd": 1.0743446350097656,
+ "new_headlines": 25
 }

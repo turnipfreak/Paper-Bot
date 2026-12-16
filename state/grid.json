@@ -8,41 +8,41 @@
    "cash": 100.0,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T01:00:00Z",
+   "last_bar": "2026-12-16T02:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
    "stops": 0,
    "fees_eur": 0.0,
-   "centre": 36.5890007019043,
+   "centre": 39.202999114990234,
    "slice_eur": 25.0,
    "rungs": [
     {
-     "buy": 35.67427568435669,
-     "sell": 36.5661325764656,
+     "buy": 38.22292413711548,
+     "sell": 39.17849724054336,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 34.78241879224777,
-     "sell": 35.651979262053956,
+     "buy": 37.26735103368759,
+     "sell": 38.19903480952978,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 33.91285832244157,
-     "sell": 34.760679780502606,
+     "buy": 36.3356672578454,
+     "sell": 37.244058939291534,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 33.06503686438053,
-     "sell": 33.89166278599004,
+     "buy": 35.42727557639926,
+     "sell": 36.31295746580924,
      "units": 0.0,
      "cost": 0.0
     }
    ],
-   "last_price": 39.70399856567383
+   "last_price": 38.90299987792969
   },
   "eth": {
    "id": "eth",
@@ -52,7 +52,7 @@
    "cash": 100.0,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T01:00:00Z",
+   "last_bar": "2026-12-16T02:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1299.0400390625
+   "last_price": 1303.8599853515625
   }
  },
  "trades": [
@@ -103,6 +103,13 @@
    "side": "START",
    "price": 1289.930054,
    "note": "fake \u20ac100 ladder started from 1,289.93"
+  },
+  {
+   "time": "2026-12-16T02:00:00Z",
+   "coin": "ltc",
+   "side": "MOVE UP",
+   "price": 39.202999,
+   "note": "price rose 5.0%+ above the ladder (36.59) while holding nothing - ladder moved up to start from 39.20"
   }
  ],
  "equity": [
@@ -141,7 +148,13 @@
    "value": 200.0,
    "hold_value": 209.22,
    "start": 200.0
+  },
+  {
+   "time": "2026-12-16T03:51:50Z",
+   "value": 200.0,
+   "hold_value": 207.4,
+   "start": 200.0
   }
  ],
- "last_run": "2026-12-16T02:52:28Z"
+ "last_run": "2026-12-16T03:51:50Z"
 }

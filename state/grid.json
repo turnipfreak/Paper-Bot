@@ -8,7 +8,7 @@
    "cash": 75.0,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T14:00:00Z",
+   "last_bar": "2026-12-16T15:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -42,17 +42,17 @@
      "cost": 0.0
     }
    ],
-   "last_price": 37.88399887084961
+   "last_price": 37.766998291015625
   },
   "eth": {
    "id": "eth",
    "name": "Ethereum",
    "ticker": "ETH-EUR",
    "start_cash": 100.0,
-   "cash": 75.0,
+   "cash": 50.0,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T14:00:00Z",
+   "last_bar": "2026-12-16T15:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -70,8 +70,8 @@
     {
      "buy": 1226.23975730896,
      "sell": 1256.895751241684,
-     "units": 0.0,
-     "cost": 0.0
+     "units": 0.02038753013102728,
+     "cost": 25.0
     },
     {
      "buy": 1195.5837633762358,
@@ -86,7 +86,51 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1234.760009765625
+   "last_price": 1227.280029296875
+  },
+  "sol": {
+   "id": "sol",
+   "name": "Solana",
+   "ticker": "SOL-EUR",
+   "start_cash": 100.0,
+   "cash": 100.0,
+   "start_price": 50.18000030517578,
+   "started": "2026-12-16T16:50:51Z",
+   "last_bar": "2026-12-16T15:00:00Z",
+   "stopped_until": null,
+   "round_trips": 0,
+   "profit_eur": 0.0,
+   "stops": 0,
+   "fees_eur": 0.0,
+   "centre": 50.18000030517578,
+   "slice_eur": 25.0,
+   "rungs": [
+    {
+     "buy": 48.925500297546385,
+     "sell": 50.14863780498504,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 47.70236279010773,
+     "sell": 48.89492185986042,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 46.50980372035503,
+     "sell": 47.6725488133639,
+     "units": 0.0,
+     "cost": 0.0
+    },
+    {
+     "buy": 45.34705862734615,
+     "sell": 46.4807350930298,
+     "units": 0.0,
+     "cost": 0.0
+    }
+   ],
+   "last_price": 50.36000061035156
   }
  },
  "trades": [
@@ -128,6 +172,22 @@
    "units": 0.01987784,
    "value_eur": 25.0,
    "note": "rung 1 bought the dip"
+  },
+  {
+   "time": "2026-12-16T15:00:00Z",
+   "coin": "eth",
+   "side": "BUY",
+   "price": 1226.239757,
+   "units": 0.02038753,
+   "value_eur": 25.0,
+   "note": "rung 2 bought the dip"
+  },
+  {
+   "time": "2026-12-16T16:50:51Z",
+   "coin": "sol",
+   "side": "START",
+   "price": 50.18,
+   "note": "fake \u20ac100 ladder started from 50.18"
   }
  ],
  "equity": [
@@ -244,7 +304,13 @@
    "value": 199.32,
    "hold_value": 199.26,
    "start": 200.0
+  },
+  {
+   "time": "2026-12-16T16:50:51Z",
+   "value": 299.12,
+   "hold_value": 298.72,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-16T15:49:36Z"
+ "last_run": "2026-12-16T16:50:51Z"
 }

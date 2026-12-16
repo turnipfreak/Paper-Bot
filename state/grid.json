@@ -5,10 +5,10 @@
    "name": "Litecoin",
    "ticker": "LTC-EUR",
    "start_cash": 100.0,
-   "cash": 100.0,
+   "cash": 75.0,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T09:00:00Z",
+   "last_bar": "2026-12-16T10:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -20,8 +20,8 @@
     {
      "buy": 38.22292413711548,
      "sell": 39.17849724054336,
-     "units": 0.0,
-     "cost": 0.0
+     "units": 0.6540577562909253,
+     "cost": 25.0
     },
     {
      "buy": 37.26735103368759,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 38.45899963378906
+   "last_price": 38.35300064086914
   },
   "eth": {
    "id": "eth",
@@ -52,7 +52,7 @@
    "cash": 100.0,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T09:00:00Z",
+   "last_bar": "2026-12-16T10:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1275.8499755859375
+   "last_price": 1284.1500244140625
   }
  },
  "trades": [
@@ -110,6 +110,15 @@
    "side": "MOVE UP",
    "price": 39.202999,
    "note": "price rose 5.0%+ above the ladder (36.59) while holding nothing - ladder moved up to start from 39.20"
+  },
+  {
+   "time": "2026-12-16T10:00:00Z",
+   "coin": "ltc",
+   "side": "BUY",
+   "price": 38.222924,
+   "units": 0.65405776,
+   "value_eur": 25.0,
+   "note": "rung 1 bought the dip"
   }
  ],
  "equity": [
@@ -196,7 +205,13 @@
    "value": 200.0,
    "hold_value": 204.02,
    "start": 200.0
+  },
+  {
+   "time": "2026-12-16T11:54:46Z",
+   "value": 200.09,
+   "hold_value": 204.37,
+   "start": 200.0
   }
  ],
- "last_run": "2026-12-16T10:58:12Z"
+ "last_run": "2026-12-16T11:54:46Z"
 }

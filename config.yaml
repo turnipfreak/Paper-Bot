@@ -59,6 +59,11 @@ grid:
       name: Ethereum
       ticker: ETH-EUR
       cash_eur: 100
+    # added 16 Dec: trial SOL with fake money before any real trade
+    - id: sol
+      name: Solana
+      ticker: SOL-EUR
+      cash_eur: 100
 
 # ---------------------------------------------------------------------
 #  WHAT THE BOT WATCHES

@@ -8,7 +8,7 @@
    "cash": 75.0,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T13:00:00Z",
+   "last_bar": "2026-12-16T14:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -42,17 +42,17 @@
      "cost": 0.0
     }
    ],
-   "last_price": 38.0359992980957
+   "last_price": 37.88399887084961
   },
   "eth": {
    "id": "eth",
    "name": "Ethereum",
    "ticker": "ETH-EUR",
    "start_cash": 100.0,
-   "cash": 100.0,
+   "cash": 75.0,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-16T13:00:00Z",
+   "last_bar": "2026-12-16T14:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -64,8 +64,8 @@
     {
      "buy": 1257.681802368164,
      "sell": 1289.123847427368,
-     "units": 0.0,
-     "cost": 0.0
+     "units": 0.019877841877751597,
+     "cost": 25.0
     },
     {
      "buy": 1226.23975730896,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1248.0699462890625
+   "last_price": 1234.760009765625
   }
  },
  "trades": [
@@ -117,6 +117,15 @@
    "side": "BUY",
    "price": 38.222924,
    "units": 0.65405776,
+   "value_eur": 25.0,
+   "note": "rung 1 bought the dip"
+  },
+  {
+   "time": "2026-12-16T14:00:00Z",
+   "coin": "eth",
+   "side": "BUY",
+   "price": 1257.681802,
+   "units": 0.01987784,
    "value_eur": 25.0,
    "note": "rung 1 bought the dip"
   }
@@ -229,7 +238,13 @@
    "value": 199.88,
    "hold_value": 200.71,
    "start": 200.0
+  },
+  {
+   "time": "2026-12-16T15:49:36Z",
+   "value": 199.32,
+   "hold_value": 199.26,
+   "start": 200.0
   }
  ],
- "last_run": "2026-12-16T14:58:18Z"
+ "last_run": "2026-12-16T15:49:36Z"
 }

@@ -77,3 +77,10 @@ run the workflow once.
 - The keyword scoring is deliberately simple so you can see *why* it scored a headline.
 - The backtest has no news (old headlines aren't available free) and one year is a small
   sample. Judge it on months of live paper results, against the benchmarks.
+
+## Real trades log (real money)
+`real_trades.csv` is a hand-kept record of the **real** Revolut X trades, separate from the
+fake-money bot. The Friday weekly report compares it with the grid test.
+To add a trade: open the file on GitHub, click the pencil, add one line per filled order
+(copy the details from the Revolut X "order filled" email), and *Commit changes*.
+A buy with no matching sell yet counts as an open position.

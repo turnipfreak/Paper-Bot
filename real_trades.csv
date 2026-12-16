@@ -1,0 +1,4 @@
+date_utc,exchange,pair,side,order_type,quantity,price_eur,value_eur,fee_eur,order_id,notes
+2026-12-15 08:22,Revolut X,LTC-EUR,buy,limit,0.8333333,36,30.00,0,057d3799-d5f9-e3cd-0240-1f087e4f63f5,First real test trade
+2026-12-16 01:43,Revolut X,LTC-EUR,sell,limit,0.8333333,38,31.67,0,057d810d-b024-e34b-0240-1fc05a93ace7,Closed LTC test: +1.67 EUR (+5.6%)
+2026-12-16 14:21,Revolut X,ETH-EUR,buy,limit,0.02380952,1260,30.00,0,057d839e-a305-e3bd-0240-1f4a56a09008,Open position

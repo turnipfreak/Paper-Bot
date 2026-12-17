@@ -1,5 +1,5 @@
 {
- "time": "2026-12-17T18:51:39Z",
+ "time": "2026-12-17T19:46:05Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 39.13 is below its 50-day average (44.68); 20-day change -3.6%",
-   "news_score_24h": 3.0,
+   "news_score_24h": 6.0,
    "market_open": false,
    "price": 39.13,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 29.71 is below its 50-day average (31.26); 20-day change +7.1%",
-   "news_score_24h": 6.0,
+   "news_score_24h": 7.0,
    "market_open": false,
    "price": 29.71,
    "currency": "EUR"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 87.54 is below its 50-day average (90.55); 20-day change +1.8%",
-   "news_score_24h": 78.0,
+   "news_score_24h": 84.0,
    "market_open": false,
    "price": 87.54,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.00 is below its 50-day average (61.29); 20-day change -16.0%",
-   "news_score_24h": 13.0,
+   "news_score_24h": 16.0,
    "market_open": false,
    "price": 51.0,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,145.63 is below its 50-day average (61,489.28); 20-day change -22.9%",
+   "note": "price 45,899.22 is below its 50-day average (61,484.36); 20-day change -23.3%",
    "news_score_24h": -5.0,
    "market_open": true,
-   "price": 46145.6289,
+   "price": 45899.2188,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,488.35 is below its 50-day average (1,781.24); 20-day change -10.4%",
-   "news_score_24h": -3.0,
+   "note": "price 1,488.11 is below its 50-day average (1,781.24); 20-day change -10.4%",
+   "news_score_24h": -2.0,
    "market_open": true,
-   "price": 1488.35,
+   "price": 1488.11,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.56 is below its 50-day average (44.46); 20-day change -7.8%",
+   "note": "price 41.62 is below its 50-day average (44.46); 20-day change -7.7%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 41.565,
+   "price": 41.621,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 58.00 is below its 50-day average (73.30); 20-day change -19.0%",
+   "note": "price 57.66 is below its 50-day average (73.29); 20-day change -19.4%",
    "news_score_24h": -5.0,
    "market_open": true,
-   "price": 58.0,
+   "price": 57.66,
    "currency": "USD"
   }
  ],
@@ -181,8 +181,8 @@
    "items": 50
   },
   "Greek News Agenda (economy)": {
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.greeknewsagenda.gr', port=443): Max retries exceeded with url: /tag/economy-development/feed/ (Caused by ConnectTimeoutE"
   },
   "Dollar & euro headlines": {
    "ok": true,
@@ -254,28 +254,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 38
+   "items": 39
   }
  },
  "news_scores_24h": {
-  "silver": 3.0,
-  "silver_miners": 6.0,
-  "oil": 78.0,
+  "silver": 6.0,
+  "silver_miners": 7.0,
+  "oil": 84.0,
   "nbg": 2.0,
-  "motor_oil": 13.0,
+  "motor_oil": 16.0,
   "jumbo": 0.0,
-  "gold": -2.0,
-  "brent_crude": 78.0,
-  "eurusd": -1.0,
-  "gbpeur": -13.0,
-  "dollar_index": 2.5,
+  "gold": 0.0,
+  "brent_crude": 84.0,
+  "eurusd": 0.0,
+  "gbpeur": -17.5,
+  "dollar_index": 1.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -5.0,
-  "eth": -3.0,
+  "eth": -2.0,
   "ltc": -4.0,
   "sol": -5.0
  },
- "eurusd": 1.0716965198516846,
- "new_headlines": 50
+ "eurusd": 1.0726161003112793,
+ "new_headlines": 30
 }

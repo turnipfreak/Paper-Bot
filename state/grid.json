@@ -8,7 +8,7 @@
    "cash": 75.0,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-17T01:00:00Z",
+   "last_bar": "2026-12-17T02:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 37.42499923706055
+   "last_price": 37.60200119018555
   },
   "eth": {
    "id": "eth",
@@ -52,7 +52,7 @@
    "cash": 101.25,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-17T01:00:00Z",
+   "last_bar": "2026-12-17T02:00:00Z",
    "stopped_until": null,
    "round_trips": 2,
    "profit_eur": 1.2499999999999964,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1300.3800048828125
+   "last_price": 1307.6300048828125
   },
   "sol": {
    "id": "sol",
@@ -96,7 +96,7 @@
    "cash": 100.0,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-17T01:00:00Z",
+   "last_bar": "2026-12-17T02:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 51.619998931884766
+   "last_price": 51.869998931884766
   }
  },
  "trades": [
@@ -390,7 +390,13 @@
    "value": 300.73,
    "hold_value": 305.96,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-17T03:49:45Z",
+   "value": 300.84,
+   "hold_value": 307.51,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-17T02:54:22Z"
+ "last_run": "2026-12-17T03:49:45Z"
 }

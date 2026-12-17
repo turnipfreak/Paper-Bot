@@ -5,13 +5,13 @@
    "name": "Litecoin",
    "ticker": "LTC-EUR",
    "start_cash": 100.0,
-   "cash": 50.0,
+   "cash": 75.625,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-17T10:00:00Z",
+   "last_bar": "2026-12-17T12:00:00Z",
    "stopped_until": null,
-   "round_trips": 0,
-   "profit_eur": 0.0,
+   "round_trips": 1,
+   "profit_eur": 0.625,
    "stops": 0,
    "fees_eur": 0.0,
    "centre": 39.202999114990234,
@@ -26,8 +26,8 @@
     {
      "buy": 37.26735103368759,
      "sell": 38.19903480952978,
-     "units": 0.6708284679906926,
-     "cost": 25.0
+     "units": 0.0,
+     "cost": 0.0
     },
     {
      "buy": 36.3356672578454,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 38.1510009765625
+   "last_price": 38.88600158691406
   },
   "eth": {
    "id": "eth",
@@ -52,7 +52,7 @@
    "cash": 101.25,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-17T10:00:00Z",
+   "last_bar": "2026-12-17T12:00:00Z",
    "stopped_until": null,
    "round_trips": 2,
    "profit_eur": 1.2499999999999964,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1337.8699951171875
+   "last_price": 1344.010009765625
   },
   "sol": {
    "id": "sol",
@@ -96,7 +96,7 @@
    "cash": 100.0,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-17T10:00:00Z",
+   "last_bar": "2026-12-17T12:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 53.22999954223633
+   "last_price": 53.09000015258789
   }
  },
  "trades": [
@@ -224,6 +224,16 @@
    "side": "MOVE UP",
    "price": 53.040001,
    "note": "price rose 5.0%+ above the ladder (50.18) while holding nothing - ladder moved up to start from 53.04"
+  },
+  {
+   "time": "2026-12-17T11:00:00Z",
+   "coin": "ltc",
+   "side": "SELL",
+   "price": 38.199035,
+   "units": 0.67082847,
+   "value_eur": 25.62,
+   "pnl_eur": 0.62,
+   "note": "rung 2 sold one step up"
   }
  ],
  "equity": [
@@ -460,7 +470,13 @@
    "value": 301.8,
    "hold_value": 314.06,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-17T13:00:15Z",
+   "value": 302.31,
+   "hold_value": 316.27,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-17T11:48:14Z"
+ "last_run": "2026-12-17T13:00:15Z"
 }

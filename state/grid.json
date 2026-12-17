@@ -8,7 +8,7 @@
    "cash": 75.625,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-17T13:00:00Z",
+   "last_bar": "2026-12-17T14:00:00Z",
    "stopped_until": null,
    "round_trips": 1,
    "profit_eur": 0.625,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 38.444000244140625
+   "last_price": 38.66899871826172
   },
   "eth": {
    "id": "eth",
@@ -52,41 +52,41 @@
    "cash": 101.25,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-17T13:00:00Z",
+   "last_bar": "2026-12-17T14:00:00Z",
    "stopped_until": null,
    "round_trips": 2,
    "profit_eur": 1.2499999999999964,
    "stops": 0,
    "fees_eur": 0.0,
-   "centre": 1289.9300537109375,
-   "slice_eur": 25.0,
+   "centre": 1383.72998046875,
+   "slice_eur": 25.3125,
    "rungs": [
     {
-     "buy": 1257.681802368164,
-     "sell": 1289.123847427368,
+     "buy": 1349.1367309570312,
+     "sell": 1382.8651492309568,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 1226.23975730896,
-     "sell": 1256.895751241684,
+     "buy": 1315.4083126831054,
+     "sell": 1348.293520500183,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 1195.5837633762358,
-     "sell": 1225.4733574606416,
+     "buy": 1282.5231048660278,
+     "sell": 1314.5861824876783,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 1165.69416929183,
-     "sell": 1194.8365235241256,
+     "buy": 1250.460027244377,
+     "sell": 1281.7215279254863,
      "units": 0.0,
      "cost": 0.0
     }
    ],
-   "last_price": 1389.0899658203125
+   "last_price": 1371.4599609375
   },
   "sol": {
    "id": "sol",
@@ -96,7 +96,7 @@
    "cash": 100.0,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-17T13:00:00Z",
+   "last_bar": "2026-12-17T14:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 54.0
+   "last_price": 53.470001220703125
   }
  },
  "trades": [
@@ -234,6 +234,13 @@
    "value_eur": 25.62,
    "pnl_eur": 0.62,
    "note": "rung 2 sold one step up"
+  },
+  {
+   "time": "2026-12-17T14:00:00Z",
+   "coin": "eth",
+   "side": "MOVE UP",
+   "price": 1383.72998,
+   "note": "price rose 5.0%+ above the ladder (1,289.93) while holding nothing - ladder moved up to start from 1,383.73"
   }
  ],
  "equity": [
@@ -488,7 +495,13 @@
    "value": 302.02,
    "hold_value": 320.37,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-17T15:48:53Z",
+   "value": 302.17,
+   "hold_value": 318.56,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-17T14:56:20Z"
+ "last_run": "2026-12-17T15:48:53Z"
 }

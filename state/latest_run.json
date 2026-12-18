@@ -1,5 +1,5 @@
 {
- "time": "2026-12-18T22:41:32Z",
+ "time": "2026-12-18T23:42:58Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -37,7 +37,7 @@
    "name": "National Bank of Greece",
    "action": "WAIT",
    "note": "market closed - price 15.58 is below its 50-day average (16.21); 20-day change -3.3%",
-   "news_score_24h": 1.0,
+   "news_score_24h": 2.0,
    "market_open": false,
    "price": 15.58,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 45,796.45 is below its 50-day average (60,822.25); 20-day change -22.8%",
-   "news_score_24h": -10.5,
+   "note": "price 45,806.20 is below its 50-day average (60,822.44); 20-day change -22.8%",
+   "news_score_24h": -13.5,
    "market_open": true,
-   "price": 45796.4492,
+   "price": 45806.1992,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,518.37 is below its 50-day average (1,765.56); 20-day change -7.8%",
-   "news_score_24h": 3.0,
+   "note": "price 1,517.80 is below its 50-day average (1,765.55); 20-day change -7.8%",
+   "news_score_24h": -1.0,
    "market_open": true,
-   "price": 1518.37,
+   "price": 1517.8,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.14 is below its 50-day average (44.20); 20-day change -3.7%",
-   "news_score_24h": -10.0,
+   "note": "price 41.92 is below its 50-day average (44.19); 20-day change -4.2%",
+   "news_score_24h": -13.0,
    "market_open": true,
-   "price": 42.139,
+   "price": 41.917,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.84 is below its 50-day average (72.51); 20-day change -17.9%",
-   "news_score_24h": -11.0,
+   "note": "price 57.77 is below its 50-day average (72.51); 20-day change -18.0%",
+   "news_score_24h": -14.0,
    "market_open": true,
-   "price": 57.84,
+   "price": 57.77,
    "currency": "USD"
   }
  ],
@@ -254,28 +254,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 41
+   "items": 42
   }
  },
  "news_scores_24h": {
   "silver": -5.0,
   "silver_miners": -4.0,
   "oil": 38.0,
-  "nbg": 1.0,
+  "nbg": 2.0,
   "motor_oil": 1.5,
   "jumbo": -1.0,
   "gold": -1.0,
   "brent_crude": 38.0,
-  "eurusd": 1.0,
+  "eurusd": 0.0,
   "gbpeur": -1.0,
   "dollar_index": 5.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -10.5,
-  "eth": 3.0,
-  "ltc": -10.0,
-  "sol": -11.0
+  "btc": -13.5,
+  "eth": -1.0,
+  "ltc": -13.0,
+  "sol": -14.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 22
+ "new_headlines": 18
 }

@@ -8,7 +8,7 @@
    "cash": 75.625,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-18T01:00:00Z",
+   "last_bar": "2026-12-18T02:00:00Z",
    "stopped_until": null,
    "round_trips": 1,
    "profit_eur": 0.625,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 37.70600128173828
+   "last_price": 38.084999084472656
   },
   "eth": {
    "id": "eth",
@@ -52,7 +52,7 @@
    "cash": 75.9375,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-18T01:00:00Z",
+   "last_bar": "2026-12-18T02:00:00Z",
    "stopped_until": null,
    "round_trips": 2,
    "profit_eur": 1.2499999999999964,
@@ -86,17 +86,17 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1321.949951171875
+   "last_price": 1329.780029296875
   },
   "sol": {
    "id": "sol",
    "name": "Solana",
    "ticker": "SOL-EUR",
    "start_cash": 100.0,
-   "cash": 100.0,
+   "cash": 75.0,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-18T01:00:00Z",
+   "last_bar": "2026-12-18T02:00:00Z",
    "stopped_until": null,
    "round_trips": 0,
    "profit_eur": 0.0,
@@ -108,8 +108,8 @@
     {
      "buy": 51.714000892639156,
      "sell": 53.00685091495513,
-     "units": 0.0,
-     "cost": 0.0
+     "units": 0.48342807689355244,
+     "cost": 25.0
     },
     {
      "buy": 50.42115087032318,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 51.529998779296875
+   "last_price": 51.72999954223633
   }
  },
  "trades": [
@@ -249,6 +249,15 @@
    "price": 1349.136731,
    "units": 0.018762,
    "value_eur": 25.31,
+   "note": "rung 1 bought the dip"
+  },
+  {
+   "time": "2026-12-18T02:00:00Z",
+   "coin": "sol",
+   "side": "BUY",
+   "price": 51.714001,
+   "units": 0.48342808,
+   "value_eur": 25.0,
    "note": "rung 1 bought the dip"
   }
  ],
@@ -576,7 +585,13 @@
    "value": 301.03,
    "hold_value": 308.23,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-18T03:54:34Z",
+   "value": 301.43,
+   "hold_value": 310.27,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-18T02:54:49Z"
+ "last_run": "2026-12-18T03:54:34Z"
 }

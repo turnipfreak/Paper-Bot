@@ -1,5 +1,5 @@
 {
- "time": "2026-12-18T07:05:33Z",
+ "time": "2026-12-18T08:11:21Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 87.54 is below its 50-day average (90.55); 20-day change +1.8%",
-   "news_score_24h": 71.0,
+   "news_score_24h": 72.0,
    "market_open": false,
    "price": 87.54,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 44,827.75 is below its 50-day average (60,802.88); 20-day change -24.4%",
-   "news_score_24h": -8.5,
+   "note": "price 44,788.74 is below its 50-day average (60,802.10); 20-day change -24.5%",
+   "news_score_24h": -7.5,
    "market_open": true,
-   "price": 44827.75,
+   "price": 44788.7383,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,429.68 is below its 50-day average (1,763.79); 20-day change -13.1%",
-   "news_score_24h": 1.5,
+   "note": "price 1,430.84 is below its 50-day average (1,763.81); 20-day change -13.1%",
+   "news_score_24h": 2.5,
    "market_open": true,
-   "price": 1429.6801,
+   "price": 1430.84,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 40.63 is below its 50-day average (44.17); 20-day change -7.1%",
-   "news_score_24h": -9.5,
+   "note": "price 40.44 is below its 50-day average (44.16); 20-day change -7.6%",
+   "news_score_24h": -8.5,
    "market_open": true,
-   "price": 40.629,
+   "price": 40.437,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 55.67 is below its 50-day average (72.46); 20-day change -21.0%",
-   "news_score_24h": -9.5,
+   "note": "price 55.49 is below its 50-day average (72.46); 20-day change -21.2%",
+   "news_score_24h": -8.5,
    "market_open": true,
-   "price": 55.67,
+   "price": 55.49,
    "currency": "USD"
   }
  ],
@@ -149,8 +149,8 @@
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
+   "ok": true,
+   "items": 15
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
@@ -260,22 +260,22 @@
  "news_scores_24h": {
   "silver": 4.0,
   "silver_miners": 6.0,
-  "oil": 71.0,
+  "oil": 72.0,
   "nbg": 7.5,
   "motor_oil": 10.0,
   "jumbo": 0.0,
   "gold": 1.0,
-  "brent_crude": 71.0,
-  "eurusd": 2.0,
-  "gbpeur": -17.5,
-  "dollar_index": 3.5,
+  "brent_crude": 72.0,
+  "eurusd": 0.5,
+  "gbpeur": -18.5,
+  "dollar_index": 2.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -8.5,
-  "eth": 1.5,
-  "ltc": -9.5,
-  "sol": -9.5
+  "btc": -7.5,
+  "eth": 2.5,
+  "ltc": -8.5,
+  "sol": -8.5
  },
- "eurusd": 1.0742292404174805,
- "new_headlines": 26
+ "eurusd": 1.071926236152649,
+ "new_headlines": 32
 }

@@ -1,1182 +1,5 @@
 [
  {
-  "key": "d66ccb18a6aad361",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T19:46:03Z",
-  "source": "Decrypt",
-  "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-  "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-  "trust": 0.5,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "f1b8d6c02807683e",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T19:16:03Z",
-  "source": "Decrypt",
-  "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-  "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-  "trust": 0.5,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "8ffcbebfe1c54fd6",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T18:36:04Z",
-  "source": "Decrypt",
-  "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-  "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-  "trust": 0.5,
-  "scores": {
-   "btc": 0,
-   "eth": 0,
-   "ltc": 0,
-   "sol": 0
-  },
-  "words": {
-   "btc": [],
-   "eth": [],
-   "ltc": [],
-   "sol": []
-  },
-  "price_at": {
-   "btc": 47714.98828125,
-   "eth": 1471.9300537109375,
-   "ltc": 40.33100128173828,
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "btc": 46882.8203125,
-   "eth": 1452.8699951171875,
-   "ltc": 39.39400100708008,
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "btc": -1.744,
-   "eth": -1.295,
-   "ltc": -2.323,
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "a14614b8670d9cf1",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T17:46:30Z",
-  "source": "Decrypt",
-  "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-  "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-  "trust": 0.5,
-  "scores": {
-   "btc": -1
-  },
-  "words": {
-   "btc": [
-    "-falls"
-   ]
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "cf226f9d08439b1b",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T17:06:15Z",
-  "source": "Decrypt",
-  "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-  "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-  "trust": 0.5,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "fefa568fa75be09a",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T14:11:40Z",
-  "source": "Decrypt",
-  "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-  "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-  "trust": 0.5,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "87567d77b867ffe4",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T14:02:20Z",
-  "source": "Decrypt",
-  "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-  "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-  "trust": 0.5,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "40264c68fd1844a1",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T13:34:20Z",
-  "source": "Decrypt",
-  "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-  "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-  "trust": 0.5,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "13f876717ec1c77d",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T21:12:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority' - The Block",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWXNNc2pyakJ3Tk9fNVJlY080cXlYWG9ITE5EdVlZU0V2eU0zaE85cndGNmFxenBVR25LekZzaXZQTl9iM1JTbWtqSTV1UjZ3Nks2NGc0OUtDZDlvZmxFbWtKbHgwc2pVUVJRMDFDRXNhUVlGdDZ4SzJGOE5RQU9RV3hFdlVXc0hqNVRwUzBFeERnbVJJOUdiWE5oc21GY3VfQURWTDgtdEpxQWRNZ24xamhHTkgzZzczcGFKbVItLVVuV195NkdpY2Zpd2hyRDYzRmg2TWdVRmV1dzVCNUdIS25wdWRzdkZO?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "0b6706b058b44480",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T18:39:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says - The Block",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeF9TSnpNcEJmd3FPZFV0NWlVTVJUbVZVVHVXem5TQ0JnUHZ3Y0RrbGJBRjk3eVk2MUwtTW0td0JKdW1ZMWNydGxLODZ6bGx3eU1jTkJ1VEpKLU93S0NPZG9mc1RHTjV5c0VXNWtKNTdYcVBHajVXQko1aVhLNXgyTWxOSGt5dWMtVWZZcnJ3NE9YdDFuaDVTYlFKTl8tRjY3LUFCVzd1eVBGaE85MkN6X1llYTlNSlRJNEZSenRzanBzR1J4M21mWWVqQ1BBeGYybFhoTVhKdVRKUQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "5c6656d36d2016c8",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T19:01:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses - The Block",
-  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRE1lUV95N3RfWkFtbllwRVJJS01KVERNSTFTR2hJdnNxRmJDOU5GcEUya0Jkdi1wZXQyVjlrMURBa1lfUEgtS0pmQ0RPSHR1SjVvOGJCOEUzY0lmUi1JcjZtVGNGNWVxSjMwR004VFdBbTJqTFd1cnFQcWk5MEhnMVJyMGg2Y2tQNFFLM3V4cnpIcHF2TjE4bV9BUTBoV3d2Y3JNbFZ3cnFCLXc4RWdXM1JrUm9aUDJpdjRQc3l5MEl0Rjk1bHR0a0I2TW9nQnpsZ19DTWFyd0czRVJlZmJFbjlLYw?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "3e9984650c364c61",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T13:14:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today - The Block",
-  "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWpua280TXFINTY3Y1ljYUQ2dXlaTXJDblg0aXF1R0UyZkJLRklfYjYtVWRIU3FsU21xUEt6dlNlT1ZZaXdnQnZnS2lDVkpSM2VkbENMRjl0ZXFsZE9OWXVQUjFoNWhMRkpNNUJib21WZFNGbmZTUHVrbG9TZUtPUXYtb0FndWZsYnhsR2FiOGpNMzM4SnpfS3dzWDN6Y1ZNc2pWcTYwSUZ0czVVRkFvYTdWWFE0Q1lTazZrYjlOTEpMenozRmxHTjBVdkZEd05BUlNaSlREcmNrOWJteEpnclFQUm9ZejZtT0hR?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "2c8f3f64dc4e4623",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T20:16:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Fed\u2019s Waller says 'DeFi crypto bros' can\u2019t escape the need for trust - The Block",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajJjWml3VHhtVjZua2gzSm9LSnd2eGR6VS1VSDlPOEwyaERvallYZ0VTNVVsY0hNc2dMYWswZ3VER1F3ZDhQWXdFQ3hWN0tPZ05NVlNUTFhmcm1CX3o4STJKWWxIeGRRQVhaMTFaVE91SzllZTlBMkhZNjVyVEdwbWVuX0UxWDFHY1dMUk82aHBRa2hEdVRvQnlTTWJFclRsaS10Slc3RHkzVmNCZzN5N0RxdjZQcnc?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0,
-   "eth": 0,
-   "ltc": 0,
-   "sol": 0
-  },
-  "words": {
-   "btc": [],
-   "eth": [],
-   "ltc": [],
-   "sol": []
-  },
-  "price_at": {
-   "btc": 47714.98828125,
-   "eth": 1471.9300537109375,
-   "ltc": 40.33100128173828,
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "btc": 46882.8203125,
-   "eth": 1452.8699951171875,
-   "ltc": 39.39400100708008,
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "btc": -1.744,
-   "eth": -1.295,
-   "ltc": -2.323,
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "d96fc01ce11e1810",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T09:01:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Japanese conglomerate SBI\u2019s stake in XRP treasury firm Evernorth plunges 57% in value - The Block",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTZBSGZaZm1EWXZSOGhsd2MwRktFSXk2OUNDVlhfQlNHYkR4bDVwMXJjTHFWd3FNbEFtYVVITlF1bVNBQUJwbXcwbkJaaXRua1pEUEpudnFhdTBLTndyRVU3NzFyb3VrS1d4Vy1VT054YVB4bEtFQkhoblY2SEFmOUxuTG1iYVJCTEtVcnJqZGE?oc=5",
-  "trust": 1,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "d7c012f49ba257ab",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T17:51:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXFOOFBkLTh0RG8tMUY5dWJ6UFdNcjd1R0gyazEzRk9FdU9tMURWSElGUk1oT3dhUGlYVENVWEs5VG1tR0ZpT2JON2NROXpMVkl1RkQyVTBVRjRPZ2txQkNqUGhCa01mTGRjRVM1VjZ5dk9PaG1ORTh2bmtYMTZQXzJVV205Z3dpNDl2UFpZaE9qNnhGV2RVa0QzRE1FMjR2VTNLWnNxcWNlN21pdDE4VlBsUjM5UzlsTkxKb0lydjlRZlE0T1BoZHNn?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "58a2cf1654f1abad",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T03:06:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Bitcoin developer issues 'urgent security warning' on older Ledger devices involving Taproot keys - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNtZl9DTGJ3OXRnWWtURGZWSFhySzF4TThRV0c1LURDanBONHYwakJvY09SUGZwRHQ5ckVjQVp4bmVlVlRIUnhlelRjM0txU1liX1lQVlUzU09Yc0ozSmYzZVV4S3RUUHhDRUZNUTJwNWx6UDRsZElIdXRadS1JUGhsbXhGR1M2ZXQ2bWxGeXNRWmJxMXJqUFJFV3ZhdE01ZjM4?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "df705c13ea12a5b0",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T18:41:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says - The Block",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZmZ6T1ZySXowMms1dWZoMzhXMmp0YXk4bmVldjI4UXJ2MktoSFp4dkhkR2hkYkVDTkZRYVN3ZkxzdDdyeFhyZ3lKSmNyb1p3ZkRaSVBPRlpfNENpSE1uTF9raU5iYUQxQ2pZaVM4NFI2ZEFwdFZhblUzMlZsVGJrQ3JuSnJYc3haMDlwS2hrTUtXYkp2Y1lnNU4xQmhYWTd5ZVM2QS1NVjVxQkF0ZHdWeVZIbU5GZGlSVG9oaFdDTkdsbVVRUWMxOUZ3cm1BTWxDekcw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1471.9300537109375
-  },
-  "price_after": {
-   "eth": 1452.8699951171875
-  },
-  "move_pct": {
-   "eth": -1.295
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "b9e8e571777637a9",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T21:01:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Nestl\u00e9 confirms data breach as hackers demand $80 million in bitcoin, monero - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFJ1Mi1JdUdtVGY5YjJHRkNvb1REM0E5a3AwS0ZlZE5uSWpsZEhRNG95QnBrWF9SY1ozSGZYWGJEdDFwUlFHdzQ2Wl9uN1h2bEJ2RzNZQ2pMZElyUXEyUTNZUFNjOFFaQnFWYlRLeUdxYkJ0TVpEVmNqUmw0bjhxOHZ5M3k5djRmeFdKVTcwb0c3b0k5MUt4R1JNb1pFX19wQlB3RURDRTJWdWI0UktPdUpUa2t3akJ3dUd5NDhhT2ZMdw?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "4a6f5d387696e5d3",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T15:03:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdsbWRXR25kci11QUZpMWxIdzRiYWl4c1pNalJVY1JfWUE1TGxGWXUzaExHMWxyeF9GcW5ZWm9hdlZ1d0ViS3NQWjgtZlJRcnFUVVhqVGhGdjZ4c2ZOcVBhdlRaNFJxTkJpMTUtLVpPVEc1aWdCT2xzWFNnX3NWNUt3MDFDUm9wRGhPVm0wdmVablZaZDFQYWZ5ajhSRjlFN2tlaUJkY0lmSkN4VEZYSGI2aFZra0ZUdVM4cXBPS2s?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1,
-   "eth": -1,
-   "ltc": -1,
-   "sol": -1
-  },
-  "words": {
-   "btc": [
-    "-crash"
-   ],
-   "eth": [
-    "-crash"
-   ],
-   "ltc": [
-    "-crash"
-   ],
-   "sol": [
-    "-crash"
-   ]
-  },
-  "price_at": {
-   "btc": 47714.98828125,
-   "eth": 1471.9300537109375,
-   "ltc": 40.33100128173828,
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "btc": 46882.8203125,
-   "eth": 1452.8699951171875,
-   "ltc": 39.39400100708008,
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "btc": -1.744,
-   "eth": -1.295,
-   "ltc": -2.323,
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "69307b0070005b2b",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T17:15:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March - The Block",
-  "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLV9iZkdockdIellVNHRUbHNIT09XU3VLbW5UUTZJQVhkSGxWTFVwaTZrTE5JZTljWHZvdXcwWTFHMDFnbFF3QWVhMkRuVFd3UW1kWVFfMC1VM0ljMHZmUGNWeUNjMHY4WjFCT1pKcEt5djEtWjVzWnNxTXJxOHQ2Yk1oOUFXNDNMWksyTGt5WXBqYkhIYXhXZWEyWXk3Nm93WFQzbE51NFZJbjRhMHVJdXMyMEJzUTB6ZTc0SS13OE5oVzdibklrZ3RwdnMzcGNZLV9YWk5LWDBxNVNGRHppZWNMTEk3TVl3SGR3RDJn?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "aa7ef43e87d5daf9",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-13T09:17:16Z",
-  "source": "Litecoin news",
-  "title": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYTd1UVZ5eDdFa2otWFZtem9meVFsN250YlZ0WTUyMzhvVHBja1AySHpOWXpXa21FT2h4RjljLU93QnR3cTl5SVFkV1NsNlhFdmtJRnJJejhnZXhNR3NtRzJHbGd6WHJ6cG9TanFtZEhxbUJsRkt1UzBmWFUzSnNFYTQ5NHI3UjR2TTJ5RkVTQVZPU0NhZllNR1VVNUR6T0JMYkHSAa4BQVVfeXFMTld0SWNKX1JQTHktNWFWYzRVVzc4MUk2NVVZRjktN3RwZFRadm5oU0ZGR2ZDQ2V4Y09kNXp2NldUZ3lZaFBVUDYxQ0ZGdENiTHk3QmZCRGhEd3FVRUhGNkZsSFhpTUdSWl9BM3lFR0lLMGZnZ0xCOFAzN0NrYkU0MWdFTVZaODhUQ3lvNkh6cW0yX2ZVcXdSdGRKQzhZYWtPc1liQ2lJUU5HbER0THRB?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "849ef74ac5de082c",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T17:11:00Z",
-  "source": "Litecoin news",
-  "title": "Litecoin Climbs 10.24% In Rally By Investing.com - Investing.com UK",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVJ5ZFpNNTBwLVNEdHh5YVZ4REY5RUpDR1U3X1NsZ2FIeEotZjE0Y1VCZUdPdUl0NkhpdW5qUnVIOHE1d2JKclE2RDJaSzlucU5BS0RWdzlGVUl5UHNxY1F2YU5MSGVXdVhpNXB6VGVWTlZTaGN5bjZlZ1d5cGZKZURxMFo3SnVUZUNnWDktbEs?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 2
-  },
-  "words": {
-   "ltc": [
-    "+rally",
-    "+climbs"
-   ]
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "189a4fb2889735d7",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T06:20:07Z",
-  "source": "Litecoin news",
-  "title": "Bitwise Physical Litecoin ETP (DE000A3GN5J9.SG) Seasonal returns chart - Yahoo Finance UK",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EODZjbG5Kc3RsNFgzWTVIVTRDS252U0lZNWg3R2ZjeUt4SGlwMkRMLW5XeFlrUG5xeHFvZC00WWlLRHp4MlRXREJFMUxlU202V0RadnU4cTlmcERwNUlPN2tCM2llOUY0WUtJSV94Ymo?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "9d320ff8c843d36b",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T00:59:16Z",
-  "source": "Litecoin news",
-  "title": "Litecoin Whales Grow Despite LTC Price Crashing Since November - Coinpedia",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdVczV0NEZGhDVmo3Y3JmamIxM1VkTUdHVkhfdXRYWUdfNHlpa0pWSGc4b2RxeXVOUGFFY3l4SE1yYnE1THA4akhfT3h1bXcyM2ZHajdvS3Zzc1dkTGp1RGFEZEc5eXYwSmRfV0hWTzlpTUJNWTd6eW02TjkwWHBqNWo0S2V1ZDRiT2ZKRXdJWTBfTGRKOG8tMy03VVdwcS1Ca3fSAacBQVVfeXFMT3hYUUxfWV9yRnU5RzltQzlLZXFBMUhMUG9MMmZPQnk4Y1ZsNE5BS2dqdE5HbWRabGFvbC0ydmF3RmdNbnE3Y2NBYlZ3YkpFRDJhcUxTR2h5V2lrd0ZFZElhX3lvd2Z2QzJTQzNYczRCUEJIMU1hUDhDQ1FPVVFfenJPenZYU1VQRUxpYUF6TlhKM3htaHhFXzE2UVpUMGp6dlhOTjBPVHc?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "543c11c054f2f1ba",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T20:02:08Z",
-  "source": "Litecoin news",
-  "title": "Litecoin Jumps About 10% for Its Best Day Since September as Bitcoin and Ether Slip - PrimeXBT",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUlNFQkJULXdSNHI3QlFqbzNXTk9QMmNENE9hcGh4dnZSa0ZyV2xqNGJuQ1ZhVmxSbTI1SlVIYkZkVlQ0SUE4bWVaQzJWSEZxblVQS3g0d3dZeTB4ajNpZm84dFFpRE9BZjdxS1p1ejZpVEd6cGFRb09Xa0dKaFVDekRoSlQxdTJhV1ZHX2dOMm9XZDExYTJpN0g4MVpEelIyUWFyZTNJZHJkSk0?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 1
-  },
-  "words": {
-   "ltc": [
-    "+jumps"
-   ]
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "8a25f52f86f62620",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T17:51:00Z",
-  "source": "Litecoin news",
-  "title": "Litecoin (LTC) Shark Wallets Rise 3.7% to 5,096 in Five Weeks - Cryptonews.net",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hcUJacF9pOXk5NW5zbGFjUC1QdTlVUWFSOVp3dzR6TlBUY1NjUWhaNk91Ui1RRXZaVFdiMHpEZmVEQVBPc1lXajNCU1Z2YkN0cHZKN3J5OVplZw?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "20cf9e9bf52ba003",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-13T06:36:25Z",
-  "source": "Litecoin news",
-  "title": "Litecoin rises around 5.5% as bullish hourly momentum challenges key resistance - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkMxdTdOR01WT1NrbHJrVWhCUEkwTUxoNkc5N3JVUEJKMllBRkNSWWx1VlZNYktOdFJJU2dETzU3cGg0ZTUzZWpjX2JmanF2Rlo2X3lFU2lrdWRxVm1mTGpwcGM1Ri03eUNHT2ZzVVdiTVY0N0N6RzNyNGkxN1NNVjhLalkwNDNkT09ZQ1R2S3NDeTBKOUJuMG9jU1VCMGxOUVE?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "5028379b67099a52",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T12:57:57Z",
-  "source": "Litecoin news",
-  "title": "Litecoin Weekly Price Prediction: Future LTC Forecast and Trends to 2030 - CoinDCX",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10SGJGMFQ3WE9qdmIxaXNuMHZyeXlTMS1may1aMC10SkF5c3JtdWNDaHpyUjVRYXl0NFU0Vnd3bm82T0RJWDJqTlJQNjdzOUZWWXpLbFgzYUF0bGRfdmxCbVVYb3VrSlJGcWY1N1FLUE04UQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "178a1ecce8035b86",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T01:55:00Z",
-  "source": "Litecoin news",
-  "title": "Litecoin Jumps 13% as Whale Wallets Swell by 180; Santiment Sees $45 in Play - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbFFSd3hLam9yY3N4Yi1BYVFkVHFMYVRSaUsxQnJHRHB2RUhUdVVQeS1ESDFiUUhRS0FMLVNWZFI3c0N3RXA4LVlieG1kMEJveDRkZk4ya1N5eEI1UGNzWHl5QnltelFEWXdiTmExMUtnZEhUYnc?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 1
-  },
-  "words": {
-   "ltc": [
-    "+jumps"
-   ]
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "5fce24c34c47afa6",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T08:00:00Z",
-  "source": "Litecoin news",
-  "title": "Litecoin Price Prediction: Can LTC Reclaim $40 And Quantum-Resistant? - Cryptonews.net",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ta1N6ZHdyY2ZIX0djNXVpRmxxOUlqbDF4NnVEcmxGRWxCZkVZYWJJVG1DdGtseFVsbWtCZ3JqUUxJZTlUWXJ4cTRMNGtEVmdMWUVmMHFia3MycGs?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "e69458041312b037",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-10T19:55:00Z",
-  "source": "Litecoin news",
-  "title": "Litecoin Holds Near $35.70 as LitVM Testnet Tops 22 Million Wallets and Charts Still Point Lower - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuaVJlOVVNN3FyclJ1VlRNQTRnZWZQNTFaaW1oTDF6NEp3Q3hVSXF5RkFKY25jdkpwNzJ3bEhRWnl5NmkzSzIzNlluNE16R21TNmtSUmdidU5NQXRqMXdGMkNwdHE1LTNIZzAyVjJnbndyZFpYWFE?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "fe6989ad75edacb6",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T06:52:09Z",
-  "source": "Litecoin news",
-  "title": "Bitwise Physical Litecoin ETC (ELTC.AS) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1md3JHX0hjMVNJajVVSmNmY3JCelhGTklFYnVkOHg0YlpwaTR5WmNDTmIzWUg3dnlXSkNfVGxPRkNIOWZ6RzhNdG1aaC1tS21YeExoYUd6N0ZLdW1nYzlIZnl1aE0zQQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "43cff7aaf31d805e",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T07:11:27Z",
-  "source": "Litecoin news",
-  "title": "Litecoin rises over 5% as strong session open boosts momentum - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQW0wTHlpMndOXzlRRGhjZjlqOG5Na2F3RldrbVVZaWY0TUhMajJHV0cyN3lCQ0JDSzRNV0dqZ0RWSzkxUHdkNnpScnJNNWYzM1RsVnMwMmR1V1o4RVJ1cHh4N0hOU1dEbkFwQUhjc19ZWWo0YVJ1TC04aFdKS3gyYVFmbjlHT0x2VmVHdUVRcUE4cXJqUmtjdHp2a241UV9sWGc?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "e93ba43f63a19727",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T18:38:38Z",
-  "source": "Litecoin news",
-  "title": "Will Litecoin sustain its rally as bullish momentum persists? - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVZzdmtVQm82dlpzeWJ2SUU4Sk9wd09sQ1VmVmlPS1hKWGJMSEw4OC1FcG5Jb2lmdnBlelVCc2Rla01XMjZqVThyNTVqY25JYVFNaldaamUyRTg2MkNMcEVEVHktTjJrU1VUOURvUkVLWU50Q2lKNlNGU1NWb040ZUhNdDBrNnE3S3ZRRktkc1J0YnAzVzBKdW40Y3BOYUpFOVE?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 1
-  },
-  "words": {
-   "ltc": [
-    "+rally"
-   ]
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "cbfba70c2f2f2f69",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T13:27:33Z",
-  "source": "Litecoin news",
-  "title": "Support at $36.66 in focus with decline risk elevated: Litecoin weekly forecast - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXpBbVlUNHdaRDk1U25aWTViNU0tZnJoZHlLOVNvbUdscUdFajBfcS1Ja2s0bHFzMW43Q2Zaa1Z5cTROaDZYMm9VUi1KSXZnR0d1LVdOcDRQTWxRWXczRzFvMkk0bjlFbnpGVWtELWZLM0ZJSlRhYWhqSGZtMFAyWkw3UkN1cXVXQm1JRGZnS0FNeVhHMXBpYk9OcFJrdEtU?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 40.33100128173828
-  },
-  "price_after": {
-   "ltc": 39.39400100708008
-  },
-  "move_pct": {
-   "ltc": -2.323
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "8357c1facb5b4d05",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-13T09:01:52Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Kaspa Warns Ledger Users of Possible Signing-Software Exploit After Large Address Moves Funds - PrimeXBT",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVlxZEhLNE04c1hCaU4xQVNyam5JLXpxa0hxSmxhMHR6NG9WVjhpaXNRZkN5c1RvTHkyb0JkMDA1b2M1cktPbnhwQXg1RDNmQTZlSUdGNWp3bnhwZ2FKTWFLMWFscDdoelNnVVNzZVhzVHdOSU5rSlB4QTV6WGtsT2pWbnBWZDNrT1Bqbko2WVZUcDJ4VFo0MGFSNWc2ZXo0bWx5ZTltOHFSLVU?oc=5",
-  "trust": 1,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "0d1e88217b4325a1",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-13T09:00:49Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "CASE STUDY | This Solana Decentralized Protocol Suffers ~$10 Million Exploit After a Solana Token Price Manipulation - BitKE",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsRjBaenRYSGJ2azdyV212bGtzVkhIQUVmcHlKa3Y5RDV3WUo4NTM0VHNaMXZ0ai03MGdXLXVScHdYd0Q1TUVRbURwSEVTX3ZkdUlsd0RzbWw3V1NnT1ZZ?oc=5",
-  "trust": 1,
-  "scores": {
-   "sol": -1
-  },
-  "words": {
-   "sol": [
-    "-exploit"
-   ]
-  },
-  "price_at": {
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "8953647782d1a272",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T17:16:39Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits - CoinDesk",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORjY2cnlkMlI5VEtyRDNKTWJYZGRUMXY4eDR4MURZSXlZSXdjVWpWcFFPcENhSnVzajhzZVplWVRlVENqRVpzUzVfLXliZXJXeU5TTEF0dk5qMFlWS2hOOU5lOEl0TEdFWGo5QjdWS2ZUb0FEMXZfTTE5QU8waldNV2Q3Z2lMQkphbHVfa0VYYUxhelZvQ2kzdnlONzlJVnFuZVNXZ0Q2YURkRTRwU3RMNkgyUS1jdUFGNUNxaXQwTnBqSl81dnd6bVNiYTRyRk4xTWtRajlEV3dXelk?oc=5",
-  "trust": 1,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "951a405816828f35",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-13T10:27:03Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Reflect pauses eHYUSD market after $9.86 million exploit - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNdmRzcEtEX0ZtTWc4dThRVl9ZOEZERjV2UGt5QkNYM2l1cTBpLXFxWWQ3dmxPSVhXNUMwRHlzajRoSmVMSUtuZ3lIazBURTFXaEEwaDNCdWJNTkVVU3E4TmJZbzhHQjZ5bWhDclJfc0tiS3J1aElSbHh3?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1,
-   "eth": -1,
-   "ltc": -1,
-   "sol": -1
-  },
-  "words": {
-   "btc": [
-    "-exploit"
-   ],
-   "eth": [
-    "-exploit"
-   ],
-   "ltc": [
-    "-exploit"
-   ],
-   "sol": [
-    "-exploit"
-   ]
-  },
-  "price_at": {
-   "btc": 47714.98828125,
-   "eth": 1471.9300537109375,
-   "ltc": 40.33100128173828,
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "btc": 46882.8203125,
-   "eth": 1452.8699951171875,
-   "ltc": 39.39400100708008,
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "btc": -1.744,
-   "eth": -1.295,
-   "ltc": -2.323,
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "6dbc02b7062f076f",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-13T11:19:25Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Hylo Offers Attacker 10% Bounty After $9.86 Million Solana Exploit: 9 outlets compared - NewsCord",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFVMUlJ1NFBOM3JYVUtfOFM3QndEcjNfMks5bk9pWjkwRUozd0N4eHU1X3g3YXB3SU9ZTjZheDlRVFNmODNQR0xJOGNCXzJOMktYd3o0MlNRZXFBMHRuNTlLM2JmSnNGTFZqT1BrODAxSi1GdzZaS1pJMExqRWREb0tSQXA1d1F2SEU4TTJiYUlKbEZMUGRndUNZbHVMWG9TWmc0cmVFWHR5cHdLUFpWX0M3MEpGdzVQTEJabkJWaFFNTElONXVzaVEyeXBSVnBHRkNJ?oc=5",
-  "trust": 1,
-  "scores": {
-   "sol": -1
-  },
-  "words": {
-   "sol": [
-    "-exploit"
-   ]
-  },
-  "price_at": {
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "c39db63b86a3ab77",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T22:00:00Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Solana\u2019s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2R3ZHJibHozNzFtUmJ6R0Y5M2pDNG1aVGZCZW03ZElzajdXVlUyVEJzZXhFTU8wRnZOMDZBQV9HN1AxSnJ6M01Rd1FtUG9PREpUcmZxUlFFSXhmQTk2M01Mb3kyUFdHS25WWWdHendPOHpaTTZmRUJrX2lhQklpQWsyR19TREtBaXpSOEE4MGdnUQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1,
-   "sol": -1
-  },
-  "words": {
-   "btc": [
-    "-exploit"
-   ],
-   "sol": [
-    "-exploit"
-   ]
-  },
-  "price_at": {
-   "btc": 47714.98828125,
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "btc": 46882.8203125,
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "btc": -1.744,
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "87b492d19398bdb0",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-12T06:20:00Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Hylo offers 10% bounty after exploit burns 9.86M hyUSD - Crypto News",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GRmxtYzRmRDd0bnFTOFlxSXdWWnBoLVlic2ZIZnU2d3JTV0phTUJvb2NGTVVZNEp5TXlIc29QRzVRSURGM0R6b1VBWW5LcThwOWVMVkt4TVRLbG5qZjJ0TTZLaTZEU2swcjliVFowaw?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1,
-   "eth": -1,
-   "ltc": -1,
-   "sol": -1
-  },
-  "words": {
-   "btc": [
-    "-exploit"
-   ],
-   "eth": [
-    "-exploit"
-   ],
-   "ltc": [
-    "-exploit"
-   ],
-   "sol": [
-    "-exploit"
-   ]
-  },
-  "price_at": {
-   "btc": 47714.98828125,
-   "eth": 1471.9300537109375,
-   "ltc": 40.33100128173828,
-   "sol": 57.52000045776367
-  },
-  "price_after": {
-   "btc": 46882.8203125,
-   "eth": 1452.8699951171875,
-   "ltc": 39.39400100708008,
-   "sol": 57.31999969482422
-  },
-  "move_pct": {
-   "btc": -1.744,
-   "eth": -1.295,
-   "ltc": -2.323,
-   "sol": -0.348
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "25833e7cdef52ac7",
-  "seen": "2026-12-13T12:40:49Z",
-  "published": "2026-12-11T04:21:50Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Ledger Users Urged to Update Firmware After Taproot Bitcoin Addresses Drained - Cryptopolitan",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXR6WklMV19XcFB5c1NoZVRNcG9lNnozSl9KTlk4bGw5SDNZZ0dpcmxLNkhLdlZicEp5MDZZczlGMGZRdjd1cVkwLUVvZ010VGpJVndpOGxERU45T2xDaDNnRk1FZjA0djNtSllVYm42a3RxQ3VmeFhJX2lwc3N5ZQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1
-  },
-  "words": {
-   "btc": [
-    "-drained"
-   ]
-  },
-  "price_at": {
-   "btc": 47714.98828125
-  },
-  "price_after": {
-   "btc": 46882.8203125
-  },
-  "move_pct": {
-   "btc": -1.744
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "2b1332d3d29b68cd",
   "seen": "2026-12-13T12:40:49Z",
   "published": "2026-12-12T10:25:39Z",
@@ -90623,6 +89446,1005 @@
    "eth": 1432.0400390625,
    "ltc": 40.36399841308594,
    "sol": 55.16999816894531
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "ffcbb980b1c91786",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T08:24:10Z",
+  "source": "Bloomberg",
+  "title": "Yen Pares Gains After BOJ Raises Rates With Two Dissents - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "dd2dea5e8c715a23",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-17T21:40:43Z",
+  "source": "Bloomberg",
+  "title": "Pipeline Firms Push Congress to Overhaul US Transport Rules - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWY0RkVLd1g1YlIxRVAzMUp1Mk50djM0RjJjVW53NFBTUFVNYnR1NENpbVBKVTFEaTREeWtMeFJId1dYLWhlZFZoWkhpU2NuVmRYNi1zMHBkN3RQM3I4dUlMLVBTZ040UWJHVi1jeTZ3ejhBRVlYd0JWQWhlbllwS0xrT0ItU1RNTTZjRXgwaUVoaXhZNWRmaGdlU096YUtVVUJiZ1dPcUVzZTNweFVV?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "c926d31f88d5f5aa",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:51:47Z",
+  "source": "Cointelegraph",
+  "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+  "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "daf2808fb9c8cb97",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:07:43Z",
+  "source": "Decrypt",
+  "title": "Morning Minute: Anthropic Offers $100M to Test Claude\u2019s Biology Ideas",
+  "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+  "trust": 0.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "920fd804ac03cbaf",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:23:47Z",
+  "source": "Kitco (gold & silver)",
+  "title": "US funding markets face modest year-end stress, but debt ceiling risks loom - Kitco",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjFRZmFyTmtHUEZHOUhIQUx2cXZYQXo2NUx5Rm05SDAxa0c2Q25DbjRwQkdpWFNwT2VzQ0dwbzE0OXFNRU53MU9oTkZXYVcwakZuMVBiVV9hbE9pUEdKQTBBZHNodVlUTGtWSDktSVhBNlFpdzZXUEx1Uy1QRExNUV9WTklwN1BFNG9wOFJKN0FPbGlmTU1fdk5NbndiRU90WG5fNWc1NUZwVFZCMjFCMzFORWRFeTBBemJwMHpn?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0,
+   "gold": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": [],
+   "gold": []
+  },
+  "price_at": {
+   "silver": 38.369998931884766,
+   "silver_miners": 29.170000076293945,
+   "gold": 339.1400146484375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "cdf1876cad25f448",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T08:16:02Z",
+  "source": "Kitco (gold & silver)",
+  "title": "Videos - Kitco",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeml0YTdlb2c4bW44MFBwZVNtZjdDZmhPUU9HRV9GNUtIM0xrYk56UkhvaG9SRDdtckc4Ym5VcDhTUEhmeEhXSDVPeDNRelRJV0R4M0tqT0lzNkVrNlhQclNER2FITEdUZnhZSDFCMXQtYjZlWVhGdjY4TGlkYWxndHA4OTUtbzVpVFlOTUp1dlkzMkZLa3VOQXpBczg5Y3JTYWlKNUxyMlV5RXM1UjIzdjhocGtMUUp0bjZZRDlqMUs2WlJJal93UVE0c2RXdw?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0,
+   "gold": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": [],
+   "gold": []
+  },
+  "price_at": {
+   "silver": 38.369998931884766,
+   "silver_miners": 29.170000076293945,
+   "gold": 339.1400146484375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "3e67c68d41cd39d4",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:22:10Z",
+  "source": "Kitco (gold & silver)",
+  "title": "Bitcoin likely to remain subdued next year after a painful 2026 - Kitco",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMER1V0ZJNW9LSFZCb2NmODdpaGN1WUtmZDEyem9aTGdyZHU1UEtCNU42UF9Mc3JXSXpMWVN0dmUwNEkzdVZoTDNXYjZiR1pGX1Q2RV9nTnRxaVNLTGlyQmJXZ3ZIN1M1Z2NUcEpoM0t5czBMdU5yMGNyMjhTM2wzdHlnSzFYNU9fU2x5QlJvMUNXY1NKd2xKYzNQS21QbGJ1NWZuSUY3T3FiTmtrenc?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0,
+   "gold": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": [],
+   "gold": []
+  },
+  "price_at": {
+   "silver": 38.369998931884766,
+   "silver_miners": 29.170000076293945,
+   "gold": 339.1400146484375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "bb7dbd0bff145262",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:32:31Z",
+  "source": "Kitco (gold & silver)",
+  "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Kitco",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTTBrTGRvNGROUEVNS2s4cEozSHAxU3RjUGdBS3FwdU00T1E2cWdHQkVDV0VYeE5oRFVCNEFERWlEMmpYcmprTFF4b25LTHc4SUNDMFhaWnRLX3lqYTBvZGYzUDEtUW5RQlRvdFZIM1NLQjAwWWxyLWo4ZFVRdnRrcVBFS1J3djBVQ2lhSEhBOGVjZ2N1anJJVGJfck83WG84MkFkQVdIVE5jTk1fNXVpSnYwcFNMS0hj?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 1,
+   "silver_miners": 1,
+   "gold": 1
+  },
+  "words": {
+   "silver": [
+    "+rally"
+   ],
+   "silver_miners": [
+    "+rally"
+   ],
+   "gold": [
+    "+rally"
+   ]
+  },
+  "price_at": {
+   "silver": 38.369998931884766,
+   "silver_miners": 29.170000076293945,
+   "gold": 339.1400146484375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "dae522deafb77e52",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T06:33:16Z",
+  "source": "Silver market headlines",
+  "title": "Current price of silver as of Friday, Dec. 18, 2026 - Fortune",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3Z3FzTF9femtzRjVjU2hQdGJONHpSMGd0SmJ4azlQUmZkTGRtdkg3WU93V2FyWG1yTE85dHFZS29XNm9kVXRRUzFjYmk4YWNmUzZERkcya21BakRpTGg0R3czZnZqeEhxS0Z5SjBmcTY?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 38.369998931884766,
+   "silver_miners": 29.170000076293945
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "ff53a82f904e50a8",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:30:00Z",
+  "source": "OilPrice.com",
+  "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
+  "link": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
+  "trust": 1,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": [],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 87.47000122070312,
+   "brent_crude": 87.94999694824219,
+   "motor_oil": 52.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "e0a4694e13c791ac",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:35:00Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "JPMorgan Sees Brent Crude Sliding Below $70 in Late 2027 as Global Oil Glut Looms - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92czNyUnhWTTVFdmxEWGZQZy1ZUXV1MnZUbkNjaHBIeFFlOVFVenJPUlJzU1lnVmVwWlg0S1MweWtxdnZiTWZ2ZGwyWlE5ZlVPUm1DRXRRZTBNS3NXT3J1LU5nLWVpdC1pZmRlR0liLU9yYmRMUVE?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": [],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 87.47000122070312,
+   "brent_crude": 87.94999694824219,
+   "motor_oil": 52.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "03a2ff69512531ee",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T02:11:00Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Oil slips but Middle East tanker attacks reboot risk premium - CNBC",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QMUJKaVdOeEdpYVdBaGRhWjdKN2dsa0RQYTZhaFVBZ1NVSUlPTEJ0SnJUbmRveXBjRTdGTktsYjZaZWRjVUhlNEJRdnZrSHBleXFtLUZNUGxUai0tczBOVWxSUy1sQU1UVkJjazR2RUpIVjdrQTJuWdIBfkFVX3lxTE5WazFOd1AxZXpLMUtRRDZSS2tzaGx4bWJTaTZmNV85dTNLWV9OdWVFVGZWamRHTllwYnZlTmhNem9Ed2VnNWwyWk1SQTBqZnVqTEVKbUVIX3JNU3JxY1A3eE5EbFJlb2N1T3ZvZThEN2VFVzBKRGpZZjlmSjVGQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 1,
+   "brent_crude": 1,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+attacks"
+   ],
+   "brent_crude": [
+    "+attacks"
+   ],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 87.47000122070312,
+   "brent_crude": 87.94999694824219,
+   "motor_oil": 52.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "8ded685d295de4ba",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T12:58:32Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Oil Price Forecast 2027: JPMorgan Expects Brent to Fall Below $70 - Coinpaper",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUUzT2s3LTI0Nm9FcFFoeFYwWlc1bUJpX1p0SlhzYlF4WXhVVUhUbVJFRUxJNF9LZUlLQUhiT1BaTE5IZlRlYkc5U29RVWhGZ2FlQmlIOUYzQldTRkRtYXl3cWJhX1VDNkhuZU1ad0d1bnQ5TFQ2VGdZTjZnd3J1TkQ4YVhmOThjc1FYN3llZTVzcEJFOXo0?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": [],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 87.47000122070312,
+   "brent_crude": 87.94999694824219,
+   "motor_oil": 52.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "cba1995a657e65e7",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T10:17:00Z",
+  "source": "Shipping attacks & UKMTO alerts",
+  "title": "With 15 Indians onboard, Singapore-flagged oil tanker attacked in Strait of Hormuz, details here - DNA India",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN0VBVVpBZXB2Ul9qVXVXVGlsZFMwUHNJcG1LZlBpR0FTWWRHVU5MM0xrUXFsZV8zT291QS1qdk5rMVQ2MmpKbktDQ1NOYy1xWHRENmRfZzZwbS15MEl6eHljckRxeUpMM2RSenRQYlhkRVkwVzFSZnd0SVUyc1d0eE9wZEF5Ym5COThrU2tQUmhBSG10NHhYQkwycWtqemp6X0VldmhTbkpZSklOelBXTHk5eXFVWDRVdC1TTVFsajFpSnJTWTc4V05ZSkJVN3BvUDFud9IB2gFBVV95cUxOZ19YWm1mNkptVEVQS2FLZTZJWDhjcUVTZk9lQ2tnV0N1QWVzR1g3NzJGbUZRRF90NUt5Z1VOQ2JGMThiNFBTMVlOaDcxZHgtSzVocXNmV0JObmZfbm5TYTJfMGliSGJBdFJMSzNjcWFXUS1pMjRabVhGbnVSZ2dpdUxjclRFd05KZWMweFVGaXo5SHYxbWZtWWNTRThWdXRVWkpqMjZvMktEejlFRldGMUV4a3ZkQnVPVGNOSjBlZXdnY0UwaW9nUjZRaENwTjNHdHZfd2VvR2pzZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 1,
+   "brent_crude": 1,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+hormuz"
+   ],
+   "brent_crude": [
+    "+hormuz"
+   ],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 87.47000122070312,
+   "brent_crude": 87.94999694824219,
+   "motor_oil": 52.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "40cb4be65a27284c",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-16T07:13:13Z",
+  "source": "eKathimerini business (Greek paper, English)",
+  "title": "Tax deposit being phased out - eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kTFJHdHpRS21pN0ZKZVpaU0t4b25ocWRzaXAwc0QtNnlxWlI4amZkTUhDWEhiSDBrWlVDWVpOS0ptLUVzR3BEaGwzMWFvT19vYmlqZHlrZkFhaTZRSFR5RmZvYWJlWEp2Rlp6TjVpTXZjSGVKNjk3TG5mX05lT0k?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "motor_oil": 0,
+   "jumbo": 0
+  },
+  "words": {
+   "nbg": [],
+   "motor_oil": [],
+   "jumbo": []
+  },
+  "price_at": {
+   "nbg": 15.694999694824219,
+   "motor_oil": 52.0,
+   "jumbo": 27.139999389648438
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a2d81ddcf404b08f",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:06:00Z",
+  "source": "Pound headlines",
+  "title": "Sterling to acquire Birdsong Construction for $405M By Investing.com - Investing.com UK",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0hQTDQyVW9ONEptQWhiZG9tblpUWUswOExlcTRZUFR2eUM3WndZWHpBaUR3TjNGSVN5SzRWcUNqelV4cmFUZkItbVZZb2NuYUxUVWFVU1BpUGpoVVdEYXZrMmZ2LXEwTWRhTDRJRDVYcmNqaWFLQUZlLUhFYlNvbDFud29LWS1NaWZXSVBYcFl0VTRIR0VfM1J1QUNXTVVadW12UWpENXlvdlFfZXpmSw?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.1970000267028809
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "f488c1a0034f8c07",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:20:00Z",
+  "source": "Pound headlines",
+  "title": "Sterling Infrastructure, Inc. Enters Into Agreement to Acquire Birdsong Construction Company, Inc. for $405 Million - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTFlHVTlLLWxUVjFYS0dTYzdldnVpUGRfQk1PSTAySUF1cVVZR004Z05oeWxFTmw1VzlVMEdEREpIU2RMR1BscDVGUjdrZzZWUEVqcllJeFJ0Q2I3Mkg3VG4zd2dOcVFxeW84UTltM2dTbkF1VUpSemtXM2xpQzU0c2kyNFhwa1lzWE1aRG93QTN3UVNSOV9JRW9lM2ZITGN3OXNfRDhBZ3g2UTJnVkdVTkVfaWZwUEVLYzNjYnJMNA?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.1970000267028809
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "d6dd5f0fb5db0f3f",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:00:00Z",
+  "source": "Pound headlines",
+  "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company - PR Newswire",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWTFuNlIyNjFqTFdhYUc1S3RSQ0lwWnNVQ1d2T2w5ZVVZQWJSOXVkYlZ4M1pfcGp5R19taU04UEhOS1E0M21nTzNLUk5veDItMjNuWnY3aURSVFRmeE5FOFc3M2toRVBURTJ2RTdBQ0dpeHR5MXN3UGl3Q2NPVUJSTVlfdW9sVy1xSHRuZmRFLXpQZWdvamFqc0VVeFV3VlRwczBJNlJWV3VjMDBnR2V5blpLd3Y4OVR1d1pNZ1pGRmI4NlE?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.1970000267028809
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "e8514f81bf5e88e2",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:18:22Z",
+  "source": "Pound headlines",
+  "title": "Alert wrongly tagged to Sterling Group Holdings withdrawn - marketscreener.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHlPalFLY25KbFpTQzc2VEpuY3pWY1hENExmYWVGajFtOFJTc25mT0FfaXJLQ3phbkJzNzRCVE1LVDNNZXpnZm5YTmdDQUJ2bWNOeUhuSG9KUTlEb0NTM24yMFFQUmVvajZBX0ZDMF9jX3Y1UGJiMGp1dFpHTkZDOVdCNFoyTGpxMThWXzVWZ2gwUkplT1lPNExGY1hLNThVRmFudnFkWHpDTXJQb3VJ?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.1970000267028809
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "3058cb5ea1c5800e",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T12:19:02Z",
+  "source": "Reuters",
+  "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "eurusd": 0,
+   "dollar_index": 0
+  },
+  "words": {
+   "eurusd": [],
+   "dollar_index": []
+  },
+  "price_at": {
+   "eurusd": 1.0697474479675293,
+   "dollar_index": 106.21399688720703
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a39987aff2485a24",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T06:33:00Z",
+  "source": "Bloomberg",
+  "title": "ECB\u2019s Kaasik Sees More Worrying Outlook as Inflation Worsens - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkFyLW91Wmw3cnhqY1VQTVVqMEQzY3pYcWJCYUc1QVhRSHBTWEx3MHEzWFhRM3MxX1ByT2x6cDByTGZzUHhndXBpb0pkNUJGZzhHMHhndW5GVEo4eF9sbXVTSlJSMk92dDhNdExQcHBOOWpQSjk2MUpVQ3g2ZFQwbUs0aGZ6eG5WWTVSdmtvbWo2akc1M0c3cFFIV1Z4XzhraXhsaERrRDdKaWIyLVFkWA?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "nbg": 0,
+   "eurusd": 0
+  },
+  "words": {
+   "nbg": [],
+   "eurusd": []
+  },
+  "price_at": {
+   "nbg": 15.694999694824219,
+   "eurusd": 1.0697474479675293
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "1a2b97a808b116a6",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T11:20:30Z",
+  "source": "Bloomberg",
+  "title": "ECB\u2019s Moulin Says Rates Are Still Very Moderate Despite Hike - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamROMU91UnE5bVZ0Q2NOS0ZKa3dHb3p4Q2lWclRqZld6UTB0a1ZqcVJnVnFDU3ZzTUl0LWdYTkZCY19aUTl5dVRpQnJSWm94cTdiMEZoeVZpWU1id0RIR0Y1UWhhejlhWWtodVZvcFJuVFZXdFhKaXN1OFN4cE50bXJyNnBIQWNvdmRya1ZiRHRMajBoQmxEUnRmcEJuekpWdkdfRUVrdjFZWW5KQU1HMw?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "nbg": 0,
+   "eurusd": 0
+  },
+  "words": {
+   "nbg": [],
+   "eurusd": []
+  },
+  "price_at": {
+   "nbg": 15.694999694824219,
+   "eurusd": 1.0697474479675293
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "1177c839664bed5d",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T00:00:00Z",
+  "source": "Bloomberg",
+  "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaUVkWV92TVNYbTM3Q0cyXzk2Xy15WmxNZjRwaTl0TUE0bGJTazh6c1AyRUhNVjdYTU82b3J2T1BSNkJnSDRZYUctdE9ya1VKTER3blFqcHpSNDVpRmF6aHV3dUQ5T0hNSzVDeS1RWU9CaTl5TkoydzM4d0hHNGNjN3pGcEkzVlB2M2ZacDVSYklJanp0M3ZfUTFUTnRfUDZJVmg1MGNEQW5GVklPX3RkQzU1TQ?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+rally",
+    "-falls"
+   ],
+   "brent_crude": [
+    "+rally",
+    "-falls"
+   ],
+   "motor_oil": [
+    "+rally",
+    "-falls"
+   ]
+  },
+  "price_at": {
+   "oil": 87.47000122070312,
+   "brent_crude": 87.94999694824219,
+   "motor_oil": 52.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "208ff61eed06d6b7",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T10:52:52Z",
+  "source": "Bloomberg",
+  "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzY5cEhWMnZWQURKbFFGX09idFgyOFJlenBKMkl1dnVHOWtZaTRsQ3JINFNjUy1nck1YUFlhdnJxaVpVVW1sc2NvbjBvNEY3N0Q5bGFHSWZFOW1rWkV4NGZ6TUtaMnluWWVXeXYxMGxaVjh0YWxZbl85YVA0bTZkUDR0enVhLVpBZFgtN2FuWXg3OEx4SmhfOTExQTAxckJkSjc0X2xKWGY2a0NCT2Y2WkFUYmdHUQ?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": []
+  },
+  "price_at": {
+   "oil": 87.47000122070312,
+   "brent_crude": 87.94999694824219
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "b5989869adf105cb",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T12:46:40Z",
+  "source": "Ground News",
+  "title": "Eye: Greece and Cyprus Signed an Agreement for 9 Million Euro Projects on the Coastal Front - Ground News",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcEJDREdfRm1hbmdSYzZyUnY5Y09mR1RjZm9KeDJtVVQ4TXNXLUNqTjgyNDhjMWYzSm9LZnVPbXFpcV8zY28yVmxZaXZwekFUaHNsWWZuYV9Oczl3eGFrSlpxY0FwblE3dXhHS3ZwYVo2a3lQZkg4OWVZZms4a0N1OVllcUFGN3UtU0dRUkZIVk5BNHRSeU9YaHBxT0lRb0MxbXF5Slp2X3dTai1LUExsQ1NUbGU5RVRZSXc?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "eurusd": 0
+  },
+  "words": {
+   "nbg": [],
+   "eurusd": []
+  },
+  "price_at": {
+   "nbg": 15.694999694824219,
+   "eurusd": 1.0697474479675293
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "4e3a335674227dbe",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T09:17:10Z",
+  "source": "Ground News",
+  "title": "[Opinion] V. Korkidis: Opportunities and Risks for Greece From the EU Agreement - Ground News",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb1BUZjZmX3p5M2JkODdRcmFlMDdmc3BVQ3NsbTdqTHVCNklzeW5fZGQ2aUJFU2UzUHFnekFUR2pJTXoxQTNjVEtNMWJqeDUwVDNpWGxibDlxQWxNUWlNd3NyZFo0T2lDN2ZYQXhnNWJPZHZtclNXVlI4SDl6V0k4WVoxcmJGOWt6RWtNT0dGQl8xVTJ4S2lrT3pSZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0
+  },
+  "words": {
+   "nbg": []
+  },
+  "price_at": {
+   "nbg": 15.694999694824219
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a6c127ec826710e1",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T08:27:42Z",
+  "source": "Ground News",
+  "title": "European shares steady as investors digest ECB decision; Novo Nordisk gains - Ground News",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWFOSkNpWld6WXR5NWxPZUJ2WlFLRkJQc0YyM19yWUd5bU90U0NLanBKNFFiLUNkdkloX2E1eTI3bVZmTGtKVjRlbFJQVm5SOFNLbl9XN05pUlFfQjBRdHczVXFFbFlvV1R5VnFVUUFBZVdsLTFzY0JuOUlWNGVpZ1M4OXZFWHhrTENaTnVTQTdNb3pOZUxmZVZGZXNTaHV6b0JIZQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "eurusd": 0
+  },
+  "words": {
+   "nbg": [],
+   "eurusd": []
+  },
+  "price_at": {
+   "nbg": 15.694999694824219,
+   "eurusd": 1.0697474479675293
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "362e6a3dbd31569f",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-17T02:04:40Z",
+  "source": "Ground News",
+  "title": "North Macedonia brings forward Greek gas link to June 2027 - Ground News",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWYxZXBCTVhjX1FrRi05LXlJbllLQVJLWThhSV9JV2RFUEtVUzF6cDk0ZWhUaVd1aXFWN1E3dE94b2pkZnFDQ3hVelBObjg2d2o3NWxPby1Bc0ZwSTBiLTNNdGlZcnNUbGE1X3VnclhqSFNRbVlub1c5NFFfYU0wQ281OWR3QXk4cDI2LWI3ZGpWMFFkNnhnNQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0
+  },
+  "words": {
+   "nbg": []
+  },
+  "price_at": {
+   "nbg": 15.694999694824219
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "0073e6f471ef21a5",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:00:00Z",
+  "source": "TradingView (euro & dollar news)",
+  "title": "Sterling Infrastructure (STRL) to Acquire Birdsong for $405M - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMDRNcGNfaUNzMUozQ09xRTVJZnRlcEhsdTJfMms4OFd1clNvTDZLQk1NN3YyaG1SWlFPZlhPWEJWZl93Y3dWOG9UWXB0UmgtRm5MVXpDcTByYXA5OVh0NUgtcFZQLWxIbjRULTBoQlJjSDdLQ2ZRb0RuZ3hfdkUwamlCemdnMm1mQktKNDBHUUI1MzNta190aDdpNmVuU3hCZk1QWGVtZy0zYkVxSklaZFlFQXdpUXhqeHlF?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.1970000267028809
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "bb3f5bfe4beaca7e",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:00:00Z",
+  "source": "TradingView (euro & dollar news)",
+  "title": "Sterling Announces Agreement to Acquire Birdsong Construction Company - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmJuem16TzBON2p4TnFPYjE2TUthcWpLdUw4UDJscy1oeXh1U2h5ay1fcmhMN2NrUDF1dVpnNXg5M0pRMjRZenVtS3dSQ1VJckpzWUtKUFpHYUE3SUwxbzc0OTlPcVlzXzdXV0haVXhCeWJ6UTN3cm5PZ2Q5b2J3czZaODBrdkR0OXhfbDN2MHhvWG9STGNmS3E2bUtZcnEyZ1A2cjF1SkVfc21FeVlhaktwbVZEdVhaQ0Z2VGNpRDJmcDhNSzFTMm13?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 0
+  },
+  "words": {
+   "gbpeur": []
+  },
+  "price_at": {
+   "gbpeur": 1.1970000267028809
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "17f1e4b4013171c3",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-16T08:06:19Z",
+  "source": "TradingView (euro & dollar news)",
+  "title": "Euro zone bond yields steady before PMIs, ECB - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR29BM0xsMERwd0NmZHR2bjRzY0tZeEFDT093bDhQLUpLczdMSjVYR3lTZV9CUnZBN3V6Xzg0LTJaSTNUTU9VMmY4a0k4WThtRXdhRERrbUJ2RHBGM09nbkdHX1k5aGNPUHNDLW81amZUdFB2M05iMnc5NGpVeG05WjY1MzhmdkhlOTk4WWJGNlAzWUoxeWR2SUgxYTZuanZVU1lTTm5STWxtUmlwekFIZGZvX0c?oc=5",
+  "trust": 1,
+  "scores": {
+   "eurusd": 0
+  },
+  "words": {
+   "eurusd": []
+  },
+  "price_at": {
+   "eurusd": 1.0697474479675293
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "413b71f077fe3f74",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:02:59Z",
+  "source": "TradingView (euro & dollar news)",
+  "title": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbTdnelhoNUtMc185R2tRUUxoR3YyNXVZZGdPQTAwMlVqUHl4OXFBam5rUEdEYndRdGdjVFFOSDUyZ0pPRmR2T291bkNWX0FVVTlpbjRUU21fVHdWTXFrZmMweXBiYnpKaDhoZHd1TU5TNlA5SEphY0tMZzRnQlBLWFFPd3hBT1Z4YTVNNGNOZUxNWnVOY2lOa3NRQzd4azRQV01iTGs1ckJIMkcxMHRWcG9JOUVUUmJXa2N6ckN3Y1lIdEw5bjJpSjFGTnc4d1Jq?oc=5",
+  "trust": 1,
+  "scores": {
+   "eurusd": 0
+  },
+  "words": {
+   "eurusd": []
+  },
+  "price_at": {
+   "eurusd": 1.0697474479675293
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "aa44a2836906546c",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:18:36Z",
+  "source": "Decrypt",
+  "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+  "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+  "trust": 0.5,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 44035.37890625,
+   "eth": 1425.3499755859375,
+   "ltc": 40.28499984741211,
+   "sol": 54.7599983215332
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "109d06a6fb540f25",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:45:01Z",
+  "source": "Ethereum news",
+  "title": "After AI and Quantum Fears, Ethereum Is Now in \"War Mode.\" Here's What That Means for ETH Investors. - The Motley Fool",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNTBjcjktaVAyb194aUxURi1EaUtPWGJTc1RkT2ppM3ZHQS00d0tua3NPMmphbTh4UmRRSjF4YnE4eTRtUlZDcm1UcTB3T0NEaUJDZmM5QlBuNnQzRUZCdEUyaHUyWTNhNmF2WVdlazRuRTlfU09VMW03cWxUSWRtd1VkZlJQYlJaM1hnZFExcEY0cFV4TzdtVGpXME5welByU25KRjdJeGlwUXd4WmIwZkJKZi1hakYyV2dCNVI2QVNqb1NJck1Zd2dIajJzSzNDRkhB?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1425.3499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "858ea67ecf567884",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:03:07Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 18, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDE2eTY0YUFHOGRTbWg5RXBwWGoxZUhkRFJZM2RLYV9vbmRlU3lic3pKRE5xUGhrNEpRVGh1UE5CQktYRnh6RDctQnJMOUU2VDlKWXFvQ3FJc1hkTFp2TC1TUGNTM1NZcjJHLUZoVDRodHA1aC1KNjB4cmUzbXd2bXNlZ3FSem5PNWFGRlFfOUpPdUxLc1NHQTZsVXE0bkNWU0FEcDdpYnFVR1NHX21KVFpGTTM5QQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1425.3499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "f982080c4df2bb0f",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T07:12:01Z",
+  "source": "Ethereum news",
+  "title": "ETH Briefly Tops $1,500 as Spot Ether ETFs Pull $49.2M - FinanceFeeds",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGpoaFBMUnI2YlZSNGNGQUdId3JPbTNJbXMyQnNldnd4YWwwR1NTWVljU2lINlh2dEQ1dmZZVncyYjlZQnJGSktkamMtN1U2LWtHNldTczFicWJUbFNGSHFQQ3lKLUVoQkNJdkV5eDVVYm1YRXZ5ckkyYmNpRC1qbnZtSXdIc2VrVzZjVG5razhLTjRiQUFZZzFn?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1425.3499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "ee2b552d13a10cd6",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T12:36:22Z",
+  "source": "Ethereum news",
+  "title": "CIRCLE $Circle (CRCL.US)$ URGES ETHEREUM $Ethereum (ETH.CC)$ DEVS TO SUPPORT ML-DSA-65 QUANTUM-RESISTANT SIGNATURES CIRCLE CITES COMPLIANCE AND GAS COSTS FOR THE NIST STANDARD AS ETHEREUM DEVS FAVOR - Moomoo",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmU4QXNtbElNV2FZcW01RnFqbFBZbUVHTFFfZjkzMncyMUpGMm5rSUxrREdhajBYZUtlWllEN2JjYy1zblRKX29Bd2lQRmZkbGpOanFQaENEa0ZvRW41RkZ4bFZqa0paZE1wNWJ3dEVGTll3dFV1bzlTOEV4Y3RqLURfR0ZQUVBXN2x6dnFhRzk1LUdDUlk3SUR5OGRzQnNBbTVSdFpzT1o1T2JCc3pRbw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1425.3499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "e63f6ebe8c26aea7",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T03:30:00Z",
+  "source": "Ethereum news",
+  "title": "On the Chain: Bitcoin rally fades as ETF outflows top US$1 billion and Ethereum outperforms - Proactive financial news",
+  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOLWJ5THNEQ1RobUpiaXVxN29mVDRuaW53X1N5NEhHUlBWT21PSDMxdURiR3VuWVlBVGVQMkhzT19aOE1mV1RDSEFUdmxoU0VFalhvOWNRNUxkVWhfSDl6RlZQZ2RLUnJ5bnYxZmJJUHNlbVNwZ085QVpyeERKVHNpT0JHYmtRMHhtZjR1dDQ4di1fLXNsWk5IaWFsLVpRLVNzWndmbld4NC1VNnctNXJSUlRSM29oTEtEd0YydFRNTzlXVGNoS3BHenpQbncwVWZOWDJXeHFtTmRCSlNLRTBzTjc4OEVNcHRjQ2UxeXotWUg2Ukk?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": [
+    "+rally",
+    "-outflows"
+   ]
+  },
+  "price_at": {
+   "eth": 1425.3499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "d7ddefecbee9c84e",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T05:37:48Z",
+  "source": "Ethereum news",
+  "title": "ETH Price Jumps 11% as S&P Ranks Ethereum Lowest-Risk Network - Cryptonews.net",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40N0xrNGNXNE9kbjkzdmVXbDAtcUJqYVZCdjFtRGpNMVRpbWVoM1lnQzNNTWJVYlZWa2g5QlBCdUtDM3hualFjX3J1SmlWckZsNUpNZg?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 1
+  },
+  "words": {
+   "eth": [
+    "+jumps"
+   ]
+  },
+  "price_at": {
+   "eth": 1425.3499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "d741eb37471d3088",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T11:07:55Z",
+  "source": "Ethereum news",
+  "title": "Scroll to migrate SCR to Ethereum, keeping supply at 1 billion - Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BLWZ6d3B2Y2JwOWpveEdRY3E3U1lBdWtlWXgxLWdYVnR3YWtWUVRKSXQ2QXhXV2pPNkV5ZmVmRE1KTjgtcGJLTmotdmJQLW9IVXR6QllNcXU4U2UxbzhvaTdWOXh4Vnc?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1425.3499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "d7cc61f5f87b70f9",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:07:16Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Crypto Theft Surpasses $10B in 2026, More Than Double 2025 Losses - CCN.com",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaS3ZoY09OU211WTVWMHU2Z2FMdkJNa0J3SEM5MFNCLVZ3cHdOM1VxVF9MREFNNTlFVDF1Rnp2Yl9hUGQ1VTl5eTc5VWc3NUpRejNPTGsxMC1xRVI4S0dZcS1VYml6UDJHM3RzQzhTazFrZHhKUGFN?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 44035.37890625,
+   "eth": 1425.3499755859375,
+   "ltc": 40.28499984741211,
+   "sol": 54.7599983215332
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "4c410e4c74c5fc0c",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-18T13:45:54Z",
+  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+  "title": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban - Bitcoin News",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlpiSzF0ZDNtSHpPcnVzRU5IUXcwN194Y19hNVNQRW5fWWZMQmlaVWJFMlNZZENsdzQxTGYxZDllbzBwLVVWUXh2QkRZWngzd0U2LUhaZ2ZKM0MzWGpFVk1UNHlrb2ptZEg1cTFBWF9sZGdTZS1OMlQyVGdaVEJQbUhNM2loenhZSDB4QUptajZ2Qm02WnR1ZmdOSlhRVDIwRkE?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": -1,
+   "eth": -1,
+   "ltc": -1,
+   "sol": -1
+  },
+  "words": {
+   "btc": [
+    "-ban"
+   ],
+   "eth": [
+    "-ban"
+   ],
+   "ltc": [
+    "-ban"
+   ],
+   "sol": [
+    "-ban"
+   ]
+  },
+  "price_at": {
+   "btc": 44035.37890625,
+   "eth": 1425.3499755859375,
+   "ltc": 40.28499984741211,
+   "sol": 54.7599983215332
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "699fab10c3d601b4",
+  "seen": "2026-12-18T13:58:14Z",
+  "published": "2026-12-17T11:47:52Z",
+  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+  "title": "SEC Enforcement Doubles Down On Crypto - Legal 500",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWsydmlVSzI2UlJRVU5na2ZIVnM1ejQtd2YxY0tKWU5WVHExWmdDdGc5RXFXeDU1a0hvOHNPOU9NNlpySWszelBQc1hkOU5Hc2lja09XMm4zTGRyOVdiSU5FVktRUmxRczVXamJUVHFBMFVkbXBfZmFkS3lGRzdxUjFYVmNPTVBPbm1OZlROMkhMLVFRT2FsOU1YMG1vX1l6ejRN?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 44035.37890625,
+   "eth": 1425.3499755859375,
+   "ltc": 40.28499984741211,
+   "sol": 54.7599983215332
   },
   "price_after": {},
   "move_pct": {}

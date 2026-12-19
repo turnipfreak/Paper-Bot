@@ -29,5 +29,20 @@
    "New rules target property discrepancies - eKathimerini.com",
    "Trading halted on Athens stock exchange - Crisis Monitor"
   ]
+ },
+ {
+  "time": "2026-12-19T21:38:46Z",
+  "asset": "ltc",
+  "side": "BUY",
+  "units": 38.674819,
+  "price_eur": 41.2324,
+  "value_eur": 1597.85,
+  "fee_eur": 3.2,
+  "reason": "trend up: price 44.00 is above its 50-day average (43.95); 20-day change +0.8%",
+  "headlines": [
+   "Litecoin Price (LTC - EUR) price chart - Business Insider",
+   "Convert 1 LTC (Litecoin) to RON (Romanian Leu) - Bybit",
+   "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027"
+  ]
  }
 ]

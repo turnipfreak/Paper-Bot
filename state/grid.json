@@ -8,41 +8,41 @@
    "cash": 101.25,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-19T19:00:00Z",
+   "last_bar": "2026-12-19T20:00:00Z",
    "stopped_until": null,
    "round_trips": 2,
    "profit_eur": 1.2499999999999964,
    "stops": 0,
    "fees_eur": 0.0,
-   "centre": 39.202999114990234,
-   "slice_eur": 25.0,
+   "centre": 41.292999267578125,
+   "slice_eur": 25.3125,
    "rungs": [
     {
-     "buy": 38.22292413711548,
-     "sell": 39.17849724054336,
+     "buy": 40.26067428588867,
+     "sell": 41.26719114303588,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 37.26735103368759,
-     "sell": 38.19903480952978,
+     "buy": 39.25415742874145,
+     "sell": 40.23551136445998,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 36.3356672578454,
-     "sell": 37.244058939291534,
+     "buy": 38.27280349302291,
+     "sell": 39.22962358034848,
      "units": 0.0,
      "cost": 0.0
     },
     {
-     "buy": 35.42727557639926,
-     "sell": 36.31295746580924,
+     "buy": 37.31598340569734,
+     "sell": 38.24888299083977,
      "units": 0.0,
      "cost": 0.0
     }
    ],
-   "last_price": 41.13999938964844
+   "last_price": 41.233001708984375
   },
   "eth": {
    "id": "eth",
@@ -52,7 +52,7 @@
    "cash": 101.8828125,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-19T19:00:00Z",
+   "last_bar": "2026-12-19T20:00:00Z",
    "stopped_until": null,
    "round_trips": 3,
    "profit_eur": 1.8828124999999964,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1451.56005859375
+   "last_price": 1462.3299560546875
   },
   "sol": {
    "id": "sol",
@@ -96,7 +96,7 @@
    "cash": 100.625,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-19T19:00:00Z",
+   "last_bar": "2026-12-19T20:00:00Z",
    "stopped_until": null,
    "round_trips": 1,
    "profit_eur": 0.625,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 56.119998931884766
+   "last_price": 56.52000045776367
   }
  },
  "trades": [
@@ -303,6 +303,13 @@
    "side": "MOVE UP",
    "price": 55.75,
    "note": "price rose 5.0%+ above the ladder (53.04) while holding nothing - ladder moved up to start from 55.75"
+  },
+  {
+   "time": "2026-12-19T20:00:00Z",
+   "coin": "ltc",
+   "side": "MOVE UP",
+   "price": 41.292999,
+   "note": "price rose 5.0%+ above the ladder (39.20) while holding nothing - ladder moved up to start from 41.29"
   }
  ],
  "equity": [
@@ -875,7 +882,13 @@
    "value": 303.76,
    "hold_value": 336.81,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-19T21:40:13Z",
+   "value": 303.76,
+   "hold_value": 338.69,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-19T20:42:51Z"
+ "last_run": "2026-12-19T21:40:13Z"
 }

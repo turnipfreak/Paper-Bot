@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T16:44:25Z",
+ "time": "2026-12-19T17:37:00Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 30.03 is below its 50-day average (31.12); 20-day change +16.0%",
-   "news_score_24h": -1.0,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 30.03,
    "currency": "EUR"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 10.0,
+   "news_score_24h": 11.0,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 52.65 is below its 50-day average (60.68); 20-day change -9.7%",
-   "news_score_24h": 0.0,
+   "news_score_24h": 1.0,
    "market_open": false,
    "price": 52.65,
    "currency": "EUR"
@@ -259,16 +259,16 @@
  },
  "news_scores_24h": {
   "silver": -4.0,
-  "silver_miners": -1.0,
-  "oil": 10.0,
+  "silver_miners": 0.0,
+  "oil": 11.0,
   "nbg": -1.0,
-  "motor_oil": 0.0,
+  "motor_oil": 1.0,
   "jumbo": -1.0,
-  "gold": -3.0,
-  "brent_crude": 10.0,
-  "eurusd": -1.0,
+  "gold": -4.0,
+  "brent_crude": 11.0,
+  "eurusd": -3.0,
   "gbpeur": -1.0,
-  "dollar_index": 1.0,
+  "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -7.0,
@@ -277,5 +277,5 @@
   "sol": -7.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 16
+ "new_headlines": 12
 }

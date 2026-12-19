@@ -1,201 +1,5 @@
 [
  {
-  "key": "64afe454f409d039",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-14T16:30:00Z",
-  "source": "OilPrice.com",
-  "title": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June",
-  "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html",
-  "trust": 1,
-  "scores": {
-   "oil": 1,
-   "brent_crude": 1,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [
-    "+attack"
-   ],
-   "brent_crude": [
-    "+attack"
-   ],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 84.0199966430664,
-   "brent_crude": 85.12999725341797,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 81.62999725341797,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -4.111,
-   "oil": -1.5,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "4fdca7b64e6c8c68",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-14T16:00:00Z",
-  "source": "OilPrice.com",
-  "title": "OECD Oil Stocks Keep Draining as US Emergency Reserve Falls",
-  "link": "https://oilprice.com/Energy/Crude-Oil/OECD-Oil-Stocks-Keep-Draining-as-US-Emergency-Reserve-Falls.html",
-  "trust": 1,
-  "scores": {
-   "oil": -1,
-   "brent_crude": -1,
-   "motor_oil": -1
-  },
-  "words": {
-   "oil": [
-    "-falls"
-   ],
-   "brent_crude": [
-    "-falls"
-   ],
-   "motor_oil": [
-    "-falls"
-   ]
-  },
-  "price_at": {
-   "oil": 84.0199966430664,
-   "brent_crude": 85.12999725341797,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 81.62999725341797,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -4.111,
-   "oil": -1.5,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "c4dabb48fcea9d7a",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-14T15:30:00Z",
-  "source": "OilPrice.com",
-  "title": "QatarEnergy Cuts India's Biggest LNG Contract by a Third for 2027",
-  "link": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html",
-  "trust": 1,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 84.0199966430664,
-   "brent_crude": 85.12999725341797,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 81.62999725341797,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -4.111,
-   "oil": -1.5,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "fd59bf5e94cd76d2",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-14T13:31:58Z",
-  "source": "Oil & Hormuz headlines",
-  "title": "Current price of oil as of December 14, 2026 - Fortune",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HWDRudXNaZnh4NGp4SmpWN0VpaGx6MHlPdVlxX09vcnA2LV9BZUp0dmozWXJFTmI2eVltYVU0VHp0NG5oWDA4amJjWkhOS1M5dG1JUTlMNGt2OHVtTmp0Rzdn?oc=5",
-  "trust": 1,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 84.0199966430664,
-   "brent_crude": 85.12999725341797,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 81.62999725341797,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -4.111,
-   "oil": -1.5,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "095ead3b8ea53f6a",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-14T15:00:01Z",
-  "source": "Oil & Hormuz headlines",
-  "title": "Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQai01WGZueUtOeHVwczk2NVBMV2dod0ZhNTVwVEdFVmhuVkVJRHN5LXEzaDJVSEgxbk9sRU5qdU1wdDYxY0YwMmRHbGRmQlBPVFVCM2hxWF83V285VHBTVTB1RkV5dHdLMENEOHl2TGNvQ2ZWSDg4OEdqMHNmM2piR3BDcVJ0Yk1YQTBuREcxdG9UdzdRelNnNkVLOFVGTElH?oc=5",
-  "trust": 1,
-  "scores": {
-   "oil": 2,
-   "brent_crude": 2,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [
-    "+attacks",
-    "+hormuz"
-   ],
-   "brent_crude": [
-    "+attacks",
-    "+hormuz"
-   ],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 84.0199966430664,
-   "brent_crude": 85.12999725341797,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 81.62999725341797,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -4.111,
-   "oil": -1.5,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "1910330a87550ed3",
   "seen": "2026-12-14T16:47:50Z",
   "published": "2026-12-14T13:46:00Z",
@@ -81516,6 +81320,177 @@
   "archived": true
  },
  {
+  "key": "0e619db519704985",
+  "seen": "2026-12-18T18:54:03Z",
+  "published": "2026-12-18T17:40:44Z",
+  "source": "Cointelegraph",
+  "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+  "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 45693.3203125
+  },
+  "price_after": {
+   "btc": 47006.23046875
+  },
+  "move_pct": {
+   "btc": 2.873
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "e541a85dceca3ed4",
+  "seen": "2026-12-18T18:54:03Z",
+  "published": "2026-12-18T14:03:06Z",
+  "source": "Ethereum news",
+  "title": "Current price of Ethereum for December 18, 2026 - Fortune",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRkwzRWgzMmlBSFdVc211X09JZ1NBcHhVdk5WNXlhOXFVTmFnRjFwbDlwR05kVjBUN0VSQnpLMGRiUVlWRWVfMlFIZEtkaWc3R2p3c09TUzliZGJYcU5ma3FtR0xEWng0?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.4000244140625
+  },
+  "price_after": {
+   "eth": 1547.2900390625
+  },
+  "move_pct": {
+   "eth": 3.263
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "7d33f9a9b4b9006c",
+  "seen": "2026-12-18T18:54:03Z",
+  "published": "2026-12-18T18:03:56Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDlaUG9sazEySjRvZHEwZTV4Rkh3ZE15TVB3Y3hKUVJoSll1TTMwTWdaNmItbUJQUmlUX2NEZV9LQ1d1dDJHOTdfV2ladFFjMWlHUHcwQ2lSb0V1VzlYVlhraGpjT1EtNU9lTVhvZEtKRENRNTVzNDhnSFZsNFJsQWVmaVpsbnNjbDJMU2ZmdTBDYWpmd3FCQmZVWDdzdlloN0xTM05KeEQzYXNLbi1lWlBHUm1fZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.4000244140625
+  },
+  "price_after": {
+   "eth": 1547.2900390625
+  },
+  "move_pct": {
+   "eth": 3.263
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "6c419e38ddccf54f",
+  "seen": "2026-12-18T18:54:03Z",
+  "published": "2026-12-18T18:05:57Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 2 PM EST on Dec 18, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmxZdGRmREZ5dEJNY1VmVVNocjdwZzZ2WmFndHJEbm1VUnBUaXZiQ2NWWGxIczBIQ25kSURaU1R3Z2ZhdkhCZGJ5MzN4OFhVWVVGT2NmelhHTm5TRXE2ZG5jM19sM1FQSzlDZUh6XzdfZ1N3dTFhS3kya1BXTUhGU0o1aUFXcUhjYnJ5b21DcmlUTTJ2TWlmNjkzV2JOcm80SGtRNFUtcGxna2h2RTh3?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.4000244140625
+  },
+  "price_after": {
+   "eth": 1547.2900390625
+  },
+  "move_pct": {
+   "eth": 3.263
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "8fb5f46ab0d222e9",
+  "seen": "2026-12-18T18:54:03Z",
+  "published": "2026-12-18T17:45:59Z",
+  "source": "Ethereum news",
+  "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - TradingNEWS",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSWhrUnh0OUN1SEhvV2R2UExoRXpDd1psaGU1dHJweGUxZVlkOUt6eG03YUVCVjEtcXVYSmItMkdKUldZeENMWTc3T1BPMWx1LVdnaTFZN1V1VUkxVXlrSGtpblJaTDNVMG4xcEFHVFhjdW5mbGlsdWJOekJyUURXc3N2NlpIeXo4UGxGR3Q4ZHNpSFQ1MklHaWc5N2k1djdqTUF2b1JBX3dMdXBwYzBTbk5YWGl2TWw1eVBtTW9fT3UyQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.4000244140625
+  },
+  "price_after": {
+   "eth": 1547.2900390625
+  },
+  "move_pct": {
+   "eth": 3.263
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "e8047226bc8bc96a",
+  "seen": "2026-12-18T18:54:03Z",
+  "published": "2026-12-18T18:42:11Z",
+  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+  "title": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1hoSUxCbnUxclVTOUVqZnQxX21OVnNIS2FneUxwMlVURzM4U3huWHV2VHk4emFEeksxUUwxRFI3aFpKQXlfZGU0NGFlaXVJWVlmRVNJUWJnenVXWDkwOWNXQ2pvbEd2d3NEQkhBT1pnUHBhMlJabW1JNjFHRFllM2h3OG9YR2drTjhzRjR3WVZyU2FWMEtmRUluLUMzU2NlaFJFM1pXZ3E0clVxVXZyLUZEZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 45693.3203125,
+   "eth": 1498.4000244140625,
+   "ltc": 41.494998931884766,
+   "sol": 57.75
+  },
+  "price_after": {
+   "btc": 47006.23046875,
+   "eth": 1547.2900390625,
+   "ltc": 43.66899871826172,
+   "sol": 59.849998474121094
+  },
+  "move_pct": {
+   "btc": 2.873,
+   "eth": 3.263,
+   "ltc": 5.239,
+   "sol": 3.636
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
   "key": "222bad403ae55afa",
   "seen": "2026-12-18T18:54:03Z",
   "published": "2026-12-18T18:00:59Z",
@@ -81869,135 +81844,6 @@
   },
   "price_at": {
    "nbg": 15.579999923706055
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "0e619db519704985",
-  "seen": "2026-12-18T18:54:03Z",
-  "published": "2026-12-18T17:40:44Z",
-  "source": "Cointelegraph",
-  "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-  "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 45693.3203125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "e541a85dceca3ed4",
-  "seen": "2026-12-18T18:54:03Z",
-  "published": "2026-12-18T14:03:06Z",
-  "source": "Ethereum news",
-  "title": "Current price of Ethereum for December 18, 2026 - Fortune",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vRkwzRWgzMmlBSFdVc211X09JZ1NBcHhVdk5WNXlhOXFVTmFnRjFwbDlwR05kVjBUN0VSQnpLMGRiUVlWRWVfMlFIZEtkaWc3R2p3c09TUzliZGJYcU5ma3FtR0xEWng0?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.4000244140625
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "7d33f9a9b4b9006c",
-  "seen": "2026-12-18T18:54:03Z",
-  "published": "2026-12-18T18:03:56Z",
-  "source": "Ethereum news",
-  "title": "ETH price range on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDlaUG9sazEySjRvZHEwZTV4Rkh3ZE15TVB3Y3hKUVJoSll1TTMwTWdaNmItbUJQUmlUX2NEZV9LQ1d1dDJHOTdfV2ladFFjMWlHUHcwQ2lSb0V1VzlYVlhraGpjT1EtNU9lTVhvZEtKRENRNTVzNDhnSFZsNFJsQWVmaVpsbnNjbDJMU2ZmdTBDYWpmd3FCQmZVWDdzdlloN0xTM05KeEQzYXNLbi1lWlBHUm1fZw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.4000244140625
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "6c419e38ddccf54f",
-  "seen": "2026-12-18T18:54:03Z",
-  "published": "2026-12-18T18:05:57Z",
-  "source": "Ethereum news",
-  "title": "ETH price at 2 PM EST on Dec 18, 2026 - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmxZdGRmREZ5dEJNY1VmVVNocjdwZzZ2WmFndHJEbm1VUnBUaXZiQ2NWWGxIczBIQ25kSURaU1R3Z2ZhdkhCZGJ5MzN4OFhVWVVGT2NmelhHTm5TRXE2ZG5jM19sM1FQSzlDZUh6XzdfZ1N3dTFhS3kya1BXTUhGU0o1aUFXcUhjYnJ5b21DcmlUTTJ2TWlmNjkzV2JOcm80SGtRNFUtcGxna2h2RTh3?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.4000244140625
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "8fb5f46ab0d222e9",
-  "seen": "2026-12-18T18:54:03Z",
-  "published": "2026-12-18T17:45:59Z",
-  "source": "Ethereum news",
-  "title": "Ethereum Price Forecast \u2014 ETH-USD ($1,433) $1,610 Upside Target on $48.5M ETHA Inflow and ETH/BTC at 0.0320 - TradingNEWS",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSWhrUnh0OUN1SEhvV2R2UExoRXpDd1psaGU1dHJweGUxZVlkOUt6eG03YUVCVjEtcXVYSmItMkdKUldZeENMWTc3T1BPMWx1LVdnaTFZN1V1VUkxVXlrSGtpblJaTDNVMG4xcEFHVFhjdW5mbGlsdWJOekJyUURXc3N2NlpIeXo4UGxGR3Q4ZHNpSFQ1MklHaWc5N2k1djdqTUF2b1JBX3dMdXBwYzBTbk5YWGl2TWw1eVBtTW9fT3UyQQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.4000244140625
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "e8047226bc8bc96a",
-  "seen": "2026-12-18T18:54:03Z",
-  "published": "2026-12-18T18:42:11Z",
-  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
-  "title": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1hoSUxCbnUxclVTOUVqZnQxX21OVnNIS2FneUxwMlVURzM4U3huWHV2VHk4emFEeksxUUwxRFI3aFpKQXlfZGU0NGFlaXVJWVlmRVNJUWJnenVXWDkwOWNXQ2pvbEd2d3NEQkhBT1pnUHBhMlJabW1JNjFHRFllM2h3OG9YR2drTjhzRjR3WVZyU2FWMEtmRUluLUMzU2NlaFJFM1pXZ3E0clVxVXZyLUZEZw?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0,
-   "eth": 0,
-   "ltc": 0,
-   "sol": 0
-  },
-  "words": {
-   "btc": [],
-   "eth": [],
-   "ltc": [],
-   "sol": []
-  },
-  "price_at": {
-   "btc": 45693.3203125,
-   "eth": 1498.4000244140625,
-   "ltc": 41.494998931884766,
-   "sol": 57.75
   },
   "price_after": {},
   "move_pct": {}
@@ -90215,6 +90061,112 @@
   },
   "price_at": {
    "btc": 46939.46875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "67cac50fc14ad287",
+  "seen": "2026-12-19T19:41:01Z",
+  "published": "2026-12-18T19:15:00Z",
+  "source": "Jumbo news",
+  "title": "Discount retailer Jumbo opens first Canadian store at Vaughan Mills - YorkRegion.com",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1E4WThqQW9LTXQxTWdHaC15RDcyeFZPYUtKb0dRTnRGaGxrNV9MVmZRTUNpSU4yOE0xcE9Da2g1WThsTk1JOHVJeF9LZ1lZeXJFY1Z4VVUySDJDY3F1SGdoZVEzSndzajVvUjhkNTVpOUtON1RCMEs4eFIyUWhoaHdfcHpxdWdnTlNwOFM2STl2NHpubWdiNmxkWVZsdXJxWkE4eUoxU0lPWllVdW5N?oc=5",
+  "trust": 1,
+  "scores": {
+   "jumbo": 0
+  },
+  "words": {
+   "jumbo": []
+  },
+  "price_at": {
+   "jumbo": 27.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "5ae5e8c01541b41a",
+  "seen": "2026-12-19T19:41:01Z",
+  "published": "2026-12-19T08:26:29Z",
+  "source": "eKathimerini business (Greek paper, English)",
+  "title": "Tourism growth loses steam - eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLRjJoR3dLeTExQk9vTHhyNjRiWTQ5V1A5SHpLcHV2OURVckx1UVhBTG9xUWRrbzhKaDNlT2p3T2t5SlJfd3dKYjY2c2tfR3hxT2I5UjJWY2xnOV9KYXJZOHVMbFA1aF9tT0JBOUNfaml1dWlJbEZYWFd3cno?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "motor_oil": 0,
+   "jumbo": 0
+  },
+  "words": {
+   "nbg": [],
+   "motor_oil": [],
+   "jumbo": []
+  },
+  "price_at": {
+   "nbg": 15.579999923706055,
+   "motor_oil": 52.650001525878906,
+   "jumbo": 27.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "fbbb5526b84f3ab2",
+  "seen": "2026-12-19T19:41:01Z",
+  "published": "2026-12-19T19:07:38Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 19, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU0tVY1dtU2ZhSWVPdXhldVdTdGt6ZWZiMlNIODZvQlYyamQ2Qzk0cHJUcUR2b01IMjdJN1hTYXNfemVveEVZWk14UVBjUzc3LWtTemd2djFMQ1dmbFJiUmVQNGluZlItOVlJenFndmpuN2xvYVFpaXo3T05naWNCOEVYYTJwSUhlU3ZvaUYtYmltd0ZndlpyU3Zqd2xOZzFScjNRMzZSc1JnNFJEQzlrbVhaV1E4QQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1547.2900390625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "3dde928c27613a25",
+  "seen": "2026-12-19T19:41:01Z",
+  "published": "2026-12-16T20:05:00Z",
+  "source": "Ethereum news",
+  "title": "Crypto Market Update: S&P Gives Ethereum Top Blockchain Risk Score - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3ZmSjd1V0l6cTdjUDN5TW56YUc5bkhqOHhJMHg5MXVUcnRjblNRVXZiUEdrVjl0MVdYcjFFSzZXcVl1QlQ2eDRYWFhrbUhUdl9FZExZZTVuaUhhNEs5VkFSV1Ewa3ZnRVEzOHNuQkFTU2J5RGpJcTIxZXZCTWRXRHBVVDU2THYyamx0VWtwT1kybVpxMU9JQUdJWkQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1547.2900390625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "4e1c0595f4ba8a95",
+  "seen": "2026-12-19T19:41:01Z",
+  "published": "2026-12-19T17:26:00Z",
+  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+  "title": "SEC Plan Would Leave Bitcoin at U.S. Brokers Outside Investor Protection Law - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY0pCX1RqQ0JiSVBSWFlsZEdkY3VqN2RDLWt6SGQ0TVNKN2JwV2NkS1l2NEZJUGNCdUdXZElIM2Q0cnB2QXVzYWsxTVZDcUV0VlJfRXgybGxWay1RZUxmZUpaaXh4c04wOWdjbGJtOVltR1hoLVZaNnZKczNtUVJYMldQU0hVeHlScXNKT0hQaHYxalkxamVxSXA5aTBhSHNPblhEYnJ6dy1sS1NDWGwwOE5jWG1EYzJhTFFJNXVUbTZqWWlpQjdMdnd1bHJXVHdFSnRQS2pIOGI?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 47006.23046875
   },
   "price_after": {},
   "move_pct": {}

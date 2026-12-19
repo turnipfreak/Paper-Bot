@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T18:46:19Z",
+ "time": "2026-12-19T19:41:01Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.68 is below its 50-day average (44.35); 20-day change +2.9%",
-   "news_score_24h": -4.0,
+   "news_score_24h": -3.0,
    "market_open": false,
    "price": 38.68,
    "currency": "USD"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,939.47 is below its 50-day average (60,215.20); 20-day change -21.7%",
-   "news_score_24h": -7.0,
+   "note": "price 47,006.23 is below its 50-day average (60,216.54); 20-day change -21.6%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 46939.4688,
+   "price": 47006.2305,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,546.17 is below its 50-day average (1,751.59); 20-day change -6.6%",
-   "news_score_24h": 8.0,
+   "note": "price 1,547.29 is below its 50-day average (1,751.61); 20-day change -6.5%",
+   "news_score_24h": 10.0,
    "market_open": true,
-   "price": 1546.17,
+   "price": 1547.29,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 43.16 is below its 50-day average (43.93); 20-day change -1.1%",
-   "news_score_24h": -6.0,
+   "note": "price 43.67 is below its 50-day average (43.94); 20-day change +0.1%",
+   "news_score_24h": -4.0,
    "market_open": true,
-   "price": 43.157,
+   "price": 43.669,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.74 is below its 50-day average (71.78); 20-day change -16.3%",
-   "news_score_24h": -7.0,
+   "note": "price 59.85 is below its 50-day average (71.78); 20-day change -16.1%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 59.74,
+   "price": 59.85,
    "currency": "USD"
   }
  ],
@@ -225,8 +225,8 @@
    "items": 30
   },
   "Decrypt": {
-   "ok": true,
-   "items": 37
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
   },
   "The Block (via Google News)": {
    "ok": true,
@@ -258,24 +258,24 @@
   }
  },
  "news_scores_24h": {
-  "silver": -4.0,
+  "silver": -3.0,
   "silver_miners": 1.0,
   "oil": 9.0,
   "nbg": -1.0,
   "motor_oil": 1.0,
   "jumbo": -1.0,
-  "gold": -5.0,
+  "gold": -4.0,
   "brent_crude": 9.0,
-  "eurusd": -5.0,
+  "eurusd": -4.0,
   "gbpeur": 0.0,
-  "dollar_index": -1.0,
+  "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -7.0,
-  "eth": 8.0,
-  "ltc": -6.0,
-  "sol": -7.0
+  "btc": -5.0,
+  "eth": 10.0,
+  "ltc": -4.0,
+  "sol": -5.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 15
+ "new_headlines": 5
 }

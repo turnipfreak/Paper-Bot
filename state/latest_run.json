@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T04:47:04Z",
+ "time": "2026-12-19T05:43:23Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.68 is below its 50-day average (44.35); 20-day change +2.9%",
-   "news_score_24h": -6.0,
+   "news_score_24h": -7.0,
    "market_open": false,
    "price": 38.68,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 30.03 is below its 50-day average (31.12); 20-day change +16.0%",
-   "news_score_24h": -4.0,
+   "news_score_24h": -5.0,
    "market_open": false,
    "price": 30.03,
    "currency": "EUR"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 30.5,
+   "news_score_24h": 31.5,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 52.65 is below its 50-day average (60.98); 20-day change -11.6%",
-   "news_score_24h": 0.5,
+   "news_score_24h": 1.5,
    "market_open": false,
    "price": 52.65,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,916.45 is below its 50-day average (60,844.65); 20-day change -20.9%",
+   "note": "price 46,921.22 is below its 50-day average (60,844.74); 20-day change -20.9%",
    "news_score_24h": -17.5,
    "market_open": true,
-   "price": 46916.4492,
+   "price": 46921.2188,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,556.24 is below its 50-day average (1,766.32); 20-day change -5.5%",
-   "news_score_24h": -5.0,
+   "note": "price 1,557.74 is below its 50-day average (1,766.35); 20-day change -5.4%",
+   "news_score_24h": -8.0,
    "market_open": true,
-   "price": 1556.24,
+   "price": 1557.74,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.81 is below its 50-day average (44.21); 20-day change -2.1%",
+   "note": "price 42.86 is below its 50-day average (44.21); 20-day change -2.0%",
    "news_score_24h": -16.0,
    "market_open": true,
-   "price": 42.81,
+   "price": 42.86,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.69 is below its 50-day average (72.55); 20-day change -15.3%",
+   "note": "price 60.01 is below its 50-day average (72.55); 20-day change -14.8%",
    "news_score_24h": -17.0,
    "market_open": true,
-   "price": 59.69,
+   "price": 60.01,
    "currency": "USD"
   }
  ],
@@ -157,8 +157,8 @@
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -254,28 +254,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 42
+   "items": 41
   }
  },
  "news_scores_24h": {
-  "silver": -6.0,
-  "silver_miners": -4.0,
-  "oil": 30.5,
+  "silver": -7.0,
+  "silver_miners": -5.0,
+  "oil": 31.5,
   "nbg": 2.0,
-  "motor_oil": 0.5,
+  "motor_oil": 1.5,
   "jumbo": -1.0,
   "gold": -2.0,
-  "brent_crude": 30.5,
+  "brent_crude": 31.5,
   "eurusd": -3.0,
   "gbpeur": -1.0,
   "dollar_index": 2.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -17.5,
-  "eth": -5.0,
+  "eth": -8.0,
   "ltc": -16.0,
   "sol": -17.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 8
+ "new_headlines": 7
 }

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T02:50:01Z",
+ "time": "2026-12-19T03:47:28Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,772.23 is below its 50-day average (60,841.76); 20-day change -21.2%",
+   "note": "price 46,782.88 is below its 50-day average (60,841.98); 20-day change -21.1%",
    "news_score_24h": -15.5,
    "market_open": true,
-   "price": 46772.2305,
+   "price": 46782.8789,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,556.06 is below its 50-day average (1,766.31); 20-day change -5.5%",
-   "news_score_24h": -2.0,
+   "note": "price 1,556.02 is below its 50-day average (1,766.31); 20-day change -5.5%",
+   "news_score_24h": -3.0,
    "market_open": true,
-   "price": 1556.0601,
+   "price": 1556.02,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.51 is below its 50-day average (44.20); 20-day change -2.8%",
+   "note": "price 42.66 is below its 50-day average (44.21); 20-day change -2.5%",
    "news_score_24h": -15.0,
    "market_open": true,
-   "price": 42.51,
+   "price": 42.664,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.36 is below its 50-day average (72.54); 20-day change -15.8%",
+   "note": "price 59.47 is below its 50-day average (72.54); 20-day change -15.6%",
    "news_score_24h": -16.0,
    "market_open": true,
-   "price": 59.36,
+   "price": 59.47,
    "currency": "USD"
   }
  ],
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 42
+   "items": 41
   }
  },
  "news_scores_24h": {
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -15.5,
-  "eth": -2.0,
+  "eth": -3.0,
   "ltc": -15.0,
   "sol": -16.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 13
+ "new_headlines": 10
 }

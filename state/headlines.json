@@ -1,101 +1,5 @@
 [
  {
-  "key": "2e3677dded2b65b4",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-12T23:05:05Z",
-  "source": "Dollar & euro headlines",
-  "title": "Gold Tries to Turn the Corner but Bottoming Still To be Confirmed - FOREX.com",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdWRROGU1Y0F5ZWZzTl8tM2tURFRMT3lyWjNfNENwdlphbzEyRk1Wb1hTZEtmQTl2ZG96UEhmM0FhNE5ZektldUowdXpHZU5wclk1a0c0bk5JaU9LMTd2Sk5kdzFGdjFxeUppcVVzMER3T0tlTnh4NWg1ZDRnbWNrR2taQUo1ZlNKQ1lXdVhtR053dnd3WVJ1dzNhZU1fU2NsVW5IRC1ENHJBQ1NiaDVKaldB?oc=5",
-  "trust": 1,
-  "scores": {
-   "dollar_index": 0,
-   "eurusd": 0,
-   "silver": 0,
-   "gold": 0
-  },
-  "words": {
-   "dollar_index": [],
-   "eurusd": [],
-   "silver": [],
-   "gold": []
-  },
-  "price_at": {
-   "dollar_index": 105.89399719238281,
-   "eurusd": 1.0749220848083496,
-   "silver": 38.470001220703125,
-   "gold": 335.4599914550781
-  },
-  "price_after": {
-   "dollar_index": 105.77200317382812,
-   "eurusd": 1.0768898725509644,
-   "gold": 339.45001220703125,
-   "silver": 38.20000076293945
-  },
-  "move_pct": {
-   "dollar_index": -0.115,
-   "eurusd": 0.183,
-   "gold": 1.189,
-   "silver": -0.702
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "058ce08fa16a6fc6",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-14T15:45:13Z",
-  "source": "Pound headlines",
-  "title": "Pound Sterling Price News & Forecast: GBP/USD breaks below 1.2900 to its lowest since April 2025 - FXStreet",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUzY4RXJlR0xKeUtPckQwaUMzanM3aWVDZlN0ZHVrMDFGbTRHb0F1bmpvSFRPMlRVcXZ1eXNLVWJRMms2cUl1NWhiUmNLalR1aUllUnluNHRhaGVlVWg4OVFUSFAwYmhzVklhUkdYc3F2cFR6MTdjVDE5eDBuRmowZUo3UnM3cTdxQlpvanNrWUVtTlhzTWpRd2lXRG9XaHUzRFAwcGtfSlV4Z1Nxd1lyTWV3LUNpSkdIRkQzcW9SU2U0Z0VjaWhVb3dROGpWVko3?oc=5",
-  "trust": 1,
-  "scores": {
-   "gbpeur": 0
-  },
-  "words": {
-   "gbpeur": []
-  },
-  "price_at": {
-   "gbpeur": 1.1964000463485718
-  },
-  "price_after": {
-   "gbpeur": 1.1930999755859375
-  },
-  "move_pct": {
-   "gbpeur": -0.276
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "d87b515a646e67d7",
-  "seen": "2026-12-14T16:47:50Z",
-  "published": "2026-12-14T15:22:35Z",
-  "source": "Pound headlines",
-  "title": "Pound Sterling slides to fresh 20-month lows ahead of key data - FXStreet",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnlIMnlMbGRJSlV5Vk5QbW4tdDNqb3U0amdXb0FsZzZSTWxUa0x6TVQ3MGp3THc0NkRzQUtXRDB1UndydmtEektDcnlSUHBUbkd6V2RKT1FpekljTkYxOTkwOEU2SjRXSlBYMzUyLXBzQlMxV0l5ZUFCYkZ1S0pNazd4OENCYk1hUldBU3IxT0NpTEpwX20wRjd5WXE1aHJuUXhlTHNDeEs?oc=5",
-  "trust": 1,
-  "scores": {
-   "gbpeur": -2
-  },
-  "words": {
-   "gbpeur": [
-    "-slides",
-    "-sterling slides"
-   ]
-  },
-  "price_at": {
-   "gbpeur": 1.1964000463485718
-  },
-  "price_after": {
-   "gbpeur": 1.1930999755859375
-  },
-  "move_pct": {
-   "gbpeur": -0.276
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "9e4b59c7402279de",
   "seen": "2026-12-14T16:47:50Z",
   "published": "2026-12-14T15:39:02Z",
@@ -82817,6 +82721,304 @@
   "archived": true
  },
  {
+  "key": "beff848ade2ab737",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T21:09:22Z",
+  "source": "Cointelegraph",
+  "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+  "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 45556.53125
+  },
+  "price_after": {
+   "btc": 47079.51171875
+  },
+  "move_pct": {
+   "btc": 3.343
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "fc0404953589ae52",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T21:36:02Z",
+  "source": "Decrypt",
+  "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+  "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+  "trust": 0.5,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 45556.53125,
+   "eth": 1498.739990234375,
+   "ltc": 41.80699920654297,
+   "sol": 57.33000183105469
+  },
+  "price_after": {
+   "btc": 47079.51171875,
+   "eth": 1558.43994140625,
+   "ltc": 43.946998596191406,
+   "sol": 60.119998931884766
+  },
+  "move_pct": {
+   "btc": 3.343,
+   "eth": 3.983,
+   "ltc": 5.119,
+   "sol": 4.867
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "e644c7252dcc65c5",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T10:49:00Z",
+  "source": "Litecoin news",
+  "title": "Convert 5 LTC (Litecoin) to CLP (Chilean Peso) - Bybit",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kMXF1bkQwckx2eWtwejRZVGJURkZ0d1JrV0YwMG1ONmVPR0lKeHpqZWJUSWpfMUdjYnVqdXlEaExfZFktWkFxazF0Wi1sbDVnYWpUSmNHN1psUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "ltc": 0
+  },
+  "words": {
+   "ltc": []
+  },
+  "price_at": {
+   "ltc": 41.80699920654297
+  },
+  "price_after": {
+   "ltc": 43.946998596191406
+  },
+  "move_pct": {
+   "ltc": 5.119
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "25122ae391a69d8f",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-17T11:33:41Z",
+  "source": "Ethereum news",
+  "title": "Ethereum price forecast \u2013 double bottom raises recovery hopes - ig.com",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemZnc0s2MGthOUc3Q004alRPcUxSaTRjQVZCSkUxNERLcDBtNXg4NWdwVjRVS3QyOE9Nemo4UnVZNnZITlU2TkNPQW9sZUdSalFHbGM5RHNPU2NENFZsNmpqb2FDZ3RVWE9ZZUJXN3prTXhGMkh2bGRWT0tLY1FIa3JydmtfSk1kRkg1ay1GMlAyd3ZSZVMtag?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.739990234375
+  },
+  "price_after": {
+   "eth": 1558.43994140625
+  },
+  "move_pct": {
+   "eth": 3.983
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "51611f465992cad5",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T21:04:19Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 19, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEZBRWg3RzZJOTJwcDV6amx6T3cweHNxM1J0a2praV9tOGpYZ0RpSjZRYWRCeDV0dHFQb3V1WjJidklTak8xRXJ5VUc2d1lrQ2RjLWk5V1RveUxMTDE4Ukp0RmNCN1YwRDhyWFNCLVNzVy0xRjhLM1R1RGVwSDg1V1pQQ0pNX2dPNldiOVVqWks2NVM4eTRaMjFWRDVIVS1VMEo0RUFqTW0wYTU2TXpyU29PQ3pZUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.739990234375
+  },
+  "price_after": {
+   "eth": 1558.43994140625
+  },
+  "move_pct": {
+   "eth": 3.983
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "b7f82ed30d828e59",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T21:08:19Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 5 PM EST on Dec 25, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSk03ZWhMV0lFa0VSbU5UYWRiVHN4NGExR2lHeDliT3AyRExUYkV0Mk1TRWxMN01fNGRMQzVoZGk3b0RGYjJJcTJuaUI1b1AxNWlJaGJWWk9ZZTZDMmM2RVZ0b0JjeXJwa1hZTVM2UVFyZUF5V0lOUlhZNGhVRVU2V2pXbHUwbHdlR20xdC1yTXVIWV9TWHNPU2lPVTFHS0d0cXdpNi1MM3F0YlBpVDhZ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.739990234375
+  },
+  "price_after": {
+   "eth": 1558.43994140625
+  },
+  "move_pct": {
+   "eth": 3.983
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "310625eec3a3b0dc",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T21:23:40Z",
+  "source": "Ethereum news",
+  "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum - Cryptonews.net",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42RFRodVowN2JvRWt0S0pnQW1fc2JkRzMtbS12WWdlaTdQYk0yQWtadi0tdGZ5clpzLTItUHVPZXNZQzIxXzBlbGU2eFFrU0VCWXZUSg?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.739990234375
+  },
+  "price_after": {
+   "eth": 1558.43994140625
+  },
+  "move_pct": {
+   "eth": 3.983
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "29658c654ee8ef11",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T20:49:16Z",
+  "source": "Ethereum news",
+  "title": "Bitcoin (BTC USD) and Ethereum (ETH USD) prices recover today from weekly lows, but $915 million in BTC ET - The Economic Times",
+  "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQRnBNaHRUTWZJWlRtUHNJSmVkamxpcEZhNHppMFFLTFpIWWk2ekZhM3ZBd0FvQmFZNnBRaDQyV3hWbUtPb1RKdWp0TF9NSUhLTjBweDNCU095VFVVYU9lV1NMc2UtVVpjMnBkbHlnMVJ2SWlFeWF0NERLX3JyVDFxd0RQMkxkWjFmbWRZTm1ldGpscVhIM2huNm1BTExMODdLOFJVWk1zcVBBcWF3eUFXM2tlRVBtWW1nRkhpSWhZVnZiSE1MbmR1MjNOaG1uRG02Uy00dGVIMGpxZVR0eHF2aVI5OWNJdnRaUEVGby1Gc0l5OVVLWGE5cFNEOGdFZUdVT1phZUt5cXg5UHhzMXhfUm9iVUlxUDY1ZnR4Mnk0YUlVSmg0eXZPNjZXTk9NemppeGxLUmxPNklENHFEZWNNVG9kQlhIOGVieEU3MnhfU0plVGtoeWlGNTBxSmF5RkZyd1B2NnlmeEZ1bkNla3fSAfMCQVVfeXFMTW9lYkhvdy1wbGJuUVpKWER3U1pQVnhxVklMbUFLNEU3ZFJSVE9tUWdabzJ2M3BZV2NFZXZRZ3RiV1RXa0pnd1JCeXVMdVh5WEdSVXFYeFlEeUdNaGczdDl3SnNnUmxxR0oxa2tqY2NwVVhKbGphTnVSMnljOFJ5YjdjM3VvTFo2dlFpX1VyZG9lVHdHV0tyOTBGVnJJclRMMmRIXy1NY1JxdkxJU3Q4VXVvY1hNd1JocnlZOUFmN1hsTVBvTWJtWXFTTWNmcTRUT2lMSjZuNDRjUkNiRTdDcmFSS3FhVllWa1p0UHl2aHVjeGcyRFRjZDlMaHUxWnhDcVJSREhDMHR0NHpoSW9IYkwwMG9kbGJyQ0IxVHVkdGhOT0dDYUVSSThvQnRBSHRmSzlCcklYUk5raUFsa2pKX1RBSFJpMDY5NWtqd0t6SzhTOVVySGVCNmtnT3hyY2d1cFBFMFpxZTNYNGlNcGJ0bDBUWFk?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.739990234375
+  },
+  "price_after": {
+   "eth": 1558.43994140625
+  },
+  "move_pct": {
+   "eth": 3.983
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "b19053b1d9976e5f",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T15:29:35Z",
+  "source": "Ethereum news",
+  "title": "Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YSXdDV0E0OHZPREdxRDJNYmZKQ2VNNENlQUY2VEFTY0FPQlZhUHdmYk1jUE5helpTT0dxQ01GTlFfV2hDSlVqaUJDQmE2bnBHdzFuMElvWGZ5dWVOcDhFSWxxeXViXzZZeTVqejZ4M0NmYldq?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1498.739990234375
+  },
+  "price_after": {
+   "eth": 1558.43994140625
+  },
+  "move_pct": {
+   "eth": 3.983
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "7d6f525d3fc1c19d",
+  "seen": "2026-12-18T21:42:25Z",
+  "published": "2026-12-18T20:43:23Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Binance\u2019s $6.3B hack linked to fake blockchain startup - Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3d3NScjF0S0ZHbk56S3hKMjVtSFBHc3hvR19ZOWE4dVlLbGY2cWhnckJLQjBSaGNfZF8xd2tSNERxVW5CaG5VbGJNNVdxaDNxcDV4b0Y4VDRJNmE2WWNXOGFzQTJ4Z3YxemYtdld6UGNCQzRqT3RlY0l2aFBjZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": -1,
+   "eth": -1,
+   "ltc": -1,
+   "sol": -1
+  },
+  "words": {
+   "btc": [
+    "-hack"
+   ],
+   "eth": [
+    "-hack"
+   ],
+   "ltc": [
+    "-hack"
+   ],
+   "sol": [
+    "-hack"
+   ]
+  },
+  "price_at": {
+   "btc": 45556.53125,
+   "eth": 1498.739990234375,
+   "ltc": 41.80699920654297,
+   "sol": 57.33000183105469
+  },
+  "price_after": {
+   "btc": 47079.51171875,
+   "eth": 1558.43994140625,
+   "ltc": 43.946998596191406,
+   "sol": 60.119998931884766
+  },
+  "move_pct": {
+   "btc": 3.343,
+   "eth": 3.983,
+   "ltc": 5.119,
+   "sol": 4.867
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
   "key": "22c01d87ad8e9e12",
   "seen": "2026-12-18T21:42:25Z",
   "published": "2026-12-18T21:30:00Z",
@@ -83207,232 +83409,6 @@
   },
   "price_at": {
    "eurusd": 1.0666667222976685
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "beff848ade2ab737",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T21:09:22Z",
-  "source": "Cointelegraph",
-  "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-  "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 45556.53125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "fc0404953589ae52",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T21:36:02Z",
-  "source": "Decrypt",
-  "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
-  "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-  "trust": 0.5,
-  "scores": {
-   "btc": 0,
-   "eth": 0,
-   "ltc": 0,
-   "sol": 0
-  },
-  "words": {
-   "btc": [],
-   "eth": [],
-   "ltc": [],
-   "sol": []
-  },
-  "price_at": {
-   "btc": 45556.53125,
-   "eth": 1498.739990234375,
-   "ltc": 41.80699920654297,
-   "sol": 57.33000183105469
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "e644c7252dcc65c5",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T10:49:00Z",
-  "source": "Litecoin news",
-  "title": "Convert 5 LTC (Litecoin) to CLP (Chilean Peso) - Bybit",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kMXF1bkQwckx2eWtwejRZVGJURkZ0d1JrV0YwMG1ONmVPR0lKeHpqZWJUSWpfMUdjYnVqdXlEaExfZFktWkFxazF0Wi1sbDVnYWpUSmNHN1psUQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 41.80699920654297
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "25122ae391a69d8f",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-17T11:33:41Z",
-  "source": "Ethereum news",
-  "title": "Ethereum price forecast \u2013 double bottom raises recovery hopes - ig.com",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemZnc0s2MGthOUc3Q004alRPcUxSaTRjQVZCSkUxNERLcDBtNXg4NWdwVjRVS3QyOE9Nemo4UnVZNnZITlU2TkNPQW9sZUdSalFHbGM5RHNPU2NENFZsNmpqb2FDZ3RVWE9ZZUJXN3prTXhGMkh2bGRWT0tLY1FIa3JydmtfSk1kRkg1ay1GMlAyd3ZSZVMtag?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.739990234375
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "51611f465992cad5",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T21:04:19Z",
-  "source": "Ethereum news",
-  "title": "ETH price range on Dec 19, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaEZBRWg3RzZJOTJwcDV6amx6T3cweHNxM1J0a2praV9tOGpYZ0RpSjZRYWRCeDV0dHFQb3V1WjJidklTak8xRXJ5VUc2d1lrQ2RjLWk5V1RveUxMTDE4Ukp0RmNCN1YwRDhyWFNCLVNzVy0xRjhLM1R1RGVwSDg1V1pQQ0pNX2dPNldiOVVqWks2NVM4eTRaMjFWRDVIVS1VMEo0RUFqTW0wYTU2TXpyU29PQ3pZUQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.739990234375
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "b7f82ed30d828e59",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T21:08:19Z",
-  "source": "Ethereum news",
-  "title": "ETH price at 5 PM EST on Dec 25, 2026 - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSk03ZWhMV0lFa0VSbU5UYWRiVHN4NGExR2lHeDliT3AyRExUYkV0Mk1TRWxMN01fNGRMQzVoZGk3b0RGYjJJcTJuaUI1b1AxNWlJaGJWWk9ZZTZDMmM2RVZ0b0JjeXJwa1hZTVM2UVFyZUF5V0lOUlhZNGhVRVU2V2pXbHUwbHdlR20xdC1yTXVIWV9TWHNPU2lPVTFHS0d0cXdpNi1MM3F0YlBpVDhZ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.739990234375
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "310625eec3a3b0dc",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T21:23:40Z",
-  "source": "Ethereum news",
-  "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum - Cryptonews.net",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42RFRodVowN2JvRWt0S0pnQW1fc2JkRzMtbS12WWdlaTdQYk0yQWtadi0tdGZ5clpzLTItUHVPZXNZQzIxXzBlbGU2eFFrU0VCWXZUSg?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.739990234375
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "29658c654ee8ef11",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T20:49:16Z",
-  "source": "Ethereum news",
-  "title": "Bitcoin (BTC USD) and Ethereum (ETH USD) prices recover today from weekly lows, but $915 million in BTC ET - The Economic Times",
-  "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQRnBNaHRUTWZJWlRtUHNJSmVkamxpcEZhNHppMFFLTFpIWWk2ekZhM3ZBd0FvQmFZNnBRaDQyV3hWbUtPb1RKdWp0TF9NSUhLTjBweDNCU095VFVVYU9lV1NMc2UtVVpjMnBkbHlnMVJ2SWlFeWF0NERLX3JyVDFxd0RQMkxkWjFmbWRZTm1ldGpscVhIM2huNm1BTExMODdLOFJVWk1zcVBBcWF3eUFXM2tlRVBtWW1nRkhpSWhZVnZiSE1MbmR1MjNOaG1uRG02Uy00dGVIMGpxZVR0eHF2aVI5OWNJdnRaUEVGby1Gc0l5OVVLWGE5cFNEOGdFZUdVT1phZUt5cXg5UHhzMXhfUm9iVUlxUDY1ZnR4Mnk0YUlVSmg0eXZPNjZXTk9NemppeGxLUmxPNklENHFEZWNNVG9kQlhIOGVieEU3MnhfU0plVGtoeWlGNTBxSmF5RkZyd1B2NnlmeEZ1bkNla3fSAfMCQVVfeXFMTW9lYkhvdy1wbGJuUVpKWER3U1pQVnhxVklMbUFLNEU3ZFJSVE9tUWdabzJ2M3BZV2NFZXZRZ3RiV1RXa0pnd1JCeXVMdVh5WEdSVXFYeFlEeUdNaGczdDl3SnNnUmxxR0oxa2tqY2NwVVhKbGphTnVSMnljOFJ5YjdjM3VvTFo2dlFpX1VyZG9lVHdHV0tyOTBGVnJJclRMMmRIXy1NY1JxdkxJU3Q4VXVvY1hNd1JocnlZOUFmN1hsTVBvTWJtWXFTTWNmcTRUT2lMSjZuNDRjUkNiRTdDcmFSS3FhVllWa1p0UHl2aHVjeGcyRFRjZDlMaHUxWnhDcVJSREhDMHR0NHpoSW9IYkwwMG9kbGJyQ0IxVHVkdGhOT0dDYUVSSThvQnRBSHRmSzlCcklYUk5raUFsa2pKX1RBSFJpMDY5NWtqd0t6SzhTOVVySGVCNmtnT3hyY2d1cFBFMFpxZTNYNGlNcGJ0bDBUWFk?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.739990234375
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "b19053b1d9976e5f",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T15:29:35Z",
-  "source": "Ethereum news",
-  "title": "Ethereum price rebounds 12% from weekly low, can ETH break $1,540? - Crypto News",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YSXdDV0E0OHZPREdxRDJNYmZKQ2VNNENlQUY2VEFTY0FPQlZhUHdmYk1jUE5helpTT0dxQ01GTlFfV2hDSlVqaUJDQmE2bnBHdzFuMElvWGZ5dWVOcDhFSWxxeXViXzZZeTVqejZ4M0NmYldq?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1498.739990234375
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "7d6f525d3fc1c19d",
-  "seen": "2026-12-18T21:42:25Z",
-  "published": "2026-12-18T20:43:23Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Binance\u2019s $6.3B hack linked to fake blockchain startup - Crypto News",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3d3NScjF0S0ZHbk56S3hKMjVtSFBHc3hvR19ZOWE4dVlLbGY2cWhnckJLQjBSaGNfZF8xd2tSNERxVW5CaG5VbGJNNVdxaDNxcDV4b0Y4VDRJNmE2WWNXOGFzQTJ4Z3YxemYtdld6UGNCQzRqT3RlY0l2aFBjZw?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1,
-   "eth": -1,
-   "ltc": -1,
-   "sol": -1
-  },
-  "words": {
-   "btc": [
-    "-hack"
-   ],
-   "eth": [
-    "-hack"
-   ],
-   "ltc": [
-    "-hack"
-   ],
-   "sol": [
-    "-hack"
-   ]
-  },
-  "price_at": {
-   "btc": 45556.53125,
-   "eth": 1498.739990234375,
-   "ltc": 41.80699920654297,
-   "sol": 57.33000183105469
   },
   "price_after": {},
   "move_pct": {}
@@ -90111,6 +90087,74 @@
   },
   "price_at": {
    "eth": 1557.3199462890625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "b155b8aace2315d1",
+  "seen": "2026-12-19T22:38:51Z",
+  "published": "2026-12-19T22:00:00Z",
+  "source": "OilPrice.com",
+  "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+  "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
+  "trust": 1,
+  "scores": {
+   "oil": 0,
+   "brent_crude": 0,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [],
+   "brent_crude": [],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 88.4800033569336,
+   "brent_crude": 87.80000305175781,
+   "motor_oil": 52.650001525878906
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "2cacaa10339ed995",
+  "seen": "2026-12-19T22:38:51Z",
+  "published": "2026-12-19T22:17:00Z",
+  "source": "Litecoin news",
+  "title": "Dogecoin and Litecoin Share Miners. What Does Litecoin's Upcoming Halving Mean for the Future of DOGE? - 24/7 Wall St.",
+  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOVI4dTl2QS0td1AtdmU2bVlQSU5RTXFHR0s2eS16dkh3blFNZEpFM3c1N1pIeDVYekJXSk1HekJyRzZMYTZnUGV6cFgwc29MLXVfMnN5aU1sYVpVNEZRN0FsTTNtQkNsaDBHVkFpZTlyRkpKcGNFU05nZEpsMWxDSlByMG1MUzFWNjVNZkUyUkR2T2V0Ry1SUTZady1jRHN2djJFQXlfcl9jb3dfZHZ5YWVla3F0NDl3blNuMmtHLVdhVXhldmNaMmpfR1gxZGlhSmE4SWpfSEtEV3BDNmNpVi1NZGx5ak9tS2tfTl9Xdw?oc=5",
+  "trust": 1,
+  "scores": {
+   "ltc": 1
+  },
+  "words": {
+   "ltc": [
+    "+halving"
+   ]
+  },
+  "price_at": {
+   "ltc": 43.946998596191406
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "c1f0d811ef32d47a",
+  "seen": "2026-12-19T22:38:51Z",
+  "published": "2026-12-19T22:04:18Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 19, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjRLNHQ4YVZBUV9BTkwzZUttNERRMW5jS1Y4OHppU0RCYzMzdkhQWm84bkpDbUdTd1g5aWhyZVk0Z3hvYV85dHUzN1Ywc1pPdkpWZ0g1M3JRM29LaEFySnc4VmQxcUN3QmI4VTZxcXZ6WGNmUlo4MWZPcDJXd3pWNzV5U1YxVEFVRzJsa2JLYktQaXhwNHdmZVNZaXlBOGwyMTlZNXc4S08tbWJDdU1kdkI5eUxSUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1558.43994140625
   },
   "price_after": {},
   "move_pct": {}

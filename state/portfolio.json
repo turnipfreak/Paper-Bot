@@ -1,19 +1,13 @@
 {
- "cash": 8388.719271263471,
- "positions": {
-  "ltc": {
-   "units": 38.67481890273271,
-   "cost_eur": 1597.8512897644707,
-   "since": "2026-12-19T21:38:46Z"
-  }
- },
+ "cash": 9978.268503029893,
+ "positions": {},
  "started": "2026-12-13T10:09:11Z",
  "start_benchmarks": {
   "sp500": 705.3699951171875,
   "athens": 2539.659912109375
  },
  "peak": 10000,
- "last_run": "2026-12-19T21:38:46Z",
+ "last_run": "2026-12-19T22:38:51Z",
  "last_prices_eur": {
   "silver": 36.247,
   "silver_miners": 30.03,
@@ -26,11 +20,11 @@
   "eurusd": 1.0,
   "gbpeur": 1.1968,
   "dollar_index": 99.7459,
-  "gold_weekend_paxg": 3404.7373,
-  "gold_weekend_xaut": 3412.3711,
-  "btc": 44204.4305,
-  "eth": 1459.3645,
-  "ltc": 41.2324,
-  "sol": 56.4134
+  "gold_weekend_paxg": 3405.965,
+  "gold_weekend_xaut": 3412.7633,
+  "btc": 44118.21,
+  "eth": 1460.4141,
+  "ltc": 41.1827,
+  "sol": 56.3385
  }
 }

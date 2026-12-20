@@ -5,10 +5,10 @@
    "name": "Litecoin",
    "ticker": "LTC-EUR",
    "start_cash": 100.0,
-   "cash": 101.25,
+   "cash": 75.9375,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-20T01:00:00Z",
+   "last_bar": "2026-12-20T02:00:00Z",
    "stopped_until": null,
    "round_trips": 2,
    "profit_eur": 1.2499999999999964,
@@ -20,8 +20,8 @@
     {
      "buy": 40.26067428588867,
      "sell": 41.26719114303588,
-     "units": 0.0,
-     "cost": 0.0
+     "units": 0.6287152525130959,
+     "cost": 25.3125
     },
     {
      "buy": 39.25415742874145,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 40.279998779296875
+   "last_price": 39.840999603271484
   },
   "eth": {
    "id": "eth",
@@ -52,7 +52,7 @@
    "cash": 101.8828125,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-20T01:00:00Z",
+   "last_bar": "2026-12-20T02:00:00Z",
    "stopped_until": null,
    "round_trips": 3,
    "profit_eur": 1.8828124999999964,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1452.22998046875
+   "last_price": 1448.6400146484375
   },
   "sol": {
    "id": "sol",
@@ -96,7 +96,7 @@
    "cash": 100.625,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-20T01:00:00Z",
+   "last_bar": "2026-12-20T02:00:00Z",
    "stopped_until": null,
    "round_trips": 1,
    "profit_eur": 0.625,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 55.7599983215332
+   "last_price": 55.619998931884766
   }
  },
  "trades": [
@@ -310,6 +310,15 @@
    "side": "MOVE UP",
    "price": 41.292999,
    "note": "price rose 5.0%+ above the ladder (39.20) while holding nothing - ladder moved up to start from 41.29"
+  },
+  {
+   "time": "2026-12-20T02:00:00Z",
+   "coin": "ltc",
+   "side": "BUY",
+   "price": 40.260674,
+   "units": 0.62871525,
+   "value_eur": 25.31,
+   "note": "rung 1 bought the dip"
   }
  ],
  "equity": [
@@ -918,7 +927,13 @@
    "value": 303.76,
    "hold_value": 333.79,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-20T03:49:05Z",
+   "value": 303.49,
+   "hold_value": 332.03,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-20T02:49:10Z"
+ "last_run": "2026-12-20T03:49:05Z"
 }

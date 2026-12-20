@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T23:36:52Z",
+ "time": "2026-12-20T01:00:09Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 5.5,
+   "news_score_24h": 3.5,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,085.72 is below its 50-day average (60,218.13); 20-day change -21.5%",
+   "note": "price 46,955.38 is below its 50-day average (60,215.52); 20-day change -21.7%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 47085.7188,
+   "price": 46955.3789,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,563.61 is below its 50-day average (1,751.94); 20-day change -5.5%",
-   "news_score_24h": 13.0,
+   "note": "price 1,562.83 is below its 50-day average (1,751.92); 20-day change -5.5%",
+   "news_score_24h": 14.0,
    "market_open": true,
-   "price": 1563.61,
+   "price": 1562.83,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 43.84 is below its 50-day average (43.95); 20-day change +0.5%",
+   "note": "price 43.47 is below its 50-day average (43.94); 20-day change -0.4%",
    "news_score_24h": 3.0,
    "market_open": true,
-   "price": 43.839,
+   "price": 43.471,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.36 is below its 50-day average (71.79); 20-day change -15.4%",
+   "note": "price 60.16 is below its 50-day average (71.78); 20-day change -15.7%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 60.36,
+   "price": 60.16,
    "currency": "USD"
   }
  ],
@@ -229,8 +229,8 @@
    "items": 37
   },
   "The Block (via Google News)": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:theblock.co+bitcoin+OR+ethereum+OR+litecoin+OR+solana&hl=en-GB&"
   },
   "Litecoin news": {
    "ok": true,
@@ -260,22 +260,22 @@
  "news_scores_24h": {
   "silver": -1.0,
   "silver_miners": 0.0,
-  "oil": 5.5,
+  "oil": 3.5,
   "nbg": -1.0,
   "motor_oil": 0.0,
   "jumbo": -1.0,
   "gold": -1.0,
-  "brent_crude": 5.5,
+  "brent_crude": 3.5,
   "eurusd": -1.0,
   "gbpeur": 0.0,
   "dollar_index": -1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": 1.0,
-  "eth": 13.0,
+  "eth": 14.0,
   "ltc": 3.0,
   "sol": 1.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 11
+ "new_headlines": 5
 }

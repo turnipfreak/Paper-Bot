@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T14:54:12Z",
+ "time": "2026-12-20T15:44:11Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,30 +66,30 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,086.22 is below its 50-day average (59,590.38); 20-day change -22.6%",
+   "note": "price 46,322.84 is below its 50-day average (59,595.11); 20-day change -22.2%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 46086.2188,
+   "price": 46322.8398,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,523.58 is below its 50-day average (1,737.35); 20-day change -8.4%",
-   "news_score_24h": 7.0,
+   "note": "price 1,529.67 is below its 50-day average (1,737.47); 20-day change -8.0%",
+   "news_score_24h": 4.0,
    "market_open": true,
-   "price": 1523.58,
+   "price": 1529.67,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 43.47 is below its 50-day average (43.70); 20-day change -0.9%",
+   "note": "price 43.72 is above its 50-day average (43.71); 20-day change -0.3%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 43.47,
+   "price": 43.721,
    "currency": "USD"
   },
   {
@@ -161,8 +161,8 @@
    "items": 15
   },
   "Predictive History (Substack)": {
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 44
+   "items": 43
   }
  },
  "news_scores_24h": {
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": 0.0,
-  "eth": 7.0,
+  "eth": 4.0,
   "ltc": 1.0,
   "sol": 0.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 12
+ "new_headlines": 10
 }

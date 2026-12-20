@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T01:00:09Z",
+ "time": "2026-12-20T01:51:17Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,955.38 is below its 50-day average (60,215.52); 20-day change -21.7%",
+   "note": "price 46,948.85 is below its 50-day average (60,215.39); 20-day change -21.7%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 46955.3789,
+   "price": 46948.8516,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,562.83 is below its 50-day average (1,751.92); 20-day change -5.5%",
-   "news_score_24h": 14.0,
+   "note": "price 1,562.76 is below its 50-day average (1,751.92); 20-day change -5.6%",
+   "news_score_24h": 13.0,
    "market_open": true,
-   "price": 1562.83,
+   "price": 1562.76,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 43.47 is below its 50-day average (43.94); 20-day change -0.4%",
+   "note": "price 43.15 is below its 50-day average (43.93); 20-day change -1.1%",
    "news_score_24h": 3.0,
    "market_open": true,
-   "price": 43.471,
+   "price": 43.15,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.16 is below its 50-day average (71.78); 20-day change -15.7%",
+   "note": "price 59.99 is below its 50-day average (71.78); 20-day change -15.9%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 60.16,
+   "price": 59.99,
    "currency": "USD"
   }
  ],
@@ -229,8 +229,8 @@
    "items": 37
   },
   "The Block (via Google News)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:theblock.co+bitcoin+OR+ethereum+OR+litecoin+OR+solana&hl=en-GB&"
+   "ok": true,
+   "items": 50
   },
   "Litecoin news": {
    "ok": true,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 43
+   "items": 44
   }
  },
  "news_scores_24h": {
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": 1.0,
-  "eth": 14.0,
+  "eth": 13.0,
   "ltc": 3.0,
   "sol": 1.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 5
+ "new_headlines": 10
 }

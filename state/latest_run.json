@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T21:00:01Z",
+ "time": "2026-12-20T21:53:41Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,566.02 is below its 50-day average (59,599.97); 20-day change -21.8%",
+   "note": "price 46,305.59 is below its 50-day average (59,594.77); 20-day change -22.2%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 46566.0195,
+   "price": 46305.5898,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,544.30 is below its 50-day average (1,737.77); 20-day change -7.1%",
+   "note": "price 1,534.59 is below its 50-day average (1,737.57); 20-day change -7.7%",
    "news_score_24h": 5.0,
    "market_open": true,
-   "price": 1544.3,
+   "price": 1534.59,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
-   "action": "SELL",
-   "note": "price 43.78 is above its 50-day average (43.71); 20-day change -0.2%",
+   "action": "WAIT",
+   "note": "price 43.68 is below its 50-day average (43.71); 20-day change -0.4%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 43.778,
+   "price": 43.681,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.99 is below its 50-day average (71.08); 20-day change -17.2%",
+   "note": "price 59.47 is below its 50-day average (71.07); 20-day change -17.9%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 59.99,
+   "price": 59.47,
    "currency": "USD"
   }
  ],
@@ -233,8 +233,8 @@
    "items": 50
   },
   "Litecoin news": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=litecoin+OR+%22LTC+price%22&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "Ethereum news": {
    "ok": true,
@@ -253,8 +253,8 @@
    "items": 50
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22bitcoin+ETF%22+outflows+OR+inflows+OR+stab"
+   "ok": true,
+   "items": 42
   }
  },
  "news_scores_24h": {
@@ -277,5 +277,5 @@
   "sol": 0.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 10
+ "new_headlines": 15
 }

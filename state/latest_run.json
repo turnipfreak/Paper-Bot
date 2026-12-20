@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T12:55:36Z",
+ "time": "2026-12-20T13:57:55Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,497.90 is below its 50-day average (59,598.61); 20-day change -21.9%",
-   "news_score_24h": 1.0,
+   "note": "price 47,124.41 is below its 50-day average (59,611.14); 20-day change -20.8%",
+   "news_score_24h": 0.0,
    "market_open": true,
-   "price": 46497.8984,
+   "price": 47124.4102,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,556.08 is below its 50-day average (1,738.00); 20-day change -6.4%",
-   "news_score_24h": 8.0,
+   "note": "price 1,565.44 is below its 50-day average (1,738.19); 20-day change -5.9%",
+   "news_score_24h": 7.0,
    "market_open": true,
-   "price": 1556.08,
+   "price": 1565.4399,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.80 is below its 50-day average (43.69); 20-day change -2.4%",
-   "news_score_24h": 2.0,
+   "note": "price 43.75 is above its 50-day average (43.71); 20-day change -0.3%",
+   "news_score_24h": 1.0,
    "market_open": true,
-   "price": 42.798,
+   "price": 43.747,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.93 is below its 50-day average (71.08); 20-day change -17.3%",
-   "news_score_24h": 1.0,
+   "note": "price 61.32 is below its 50-day average (71.11); 20-day change -15.4%",
+   "news_score_24h": 0.0,
    "market_open": true,
-   "price": 59.93,
+   "price": 61.32,
    "currency": "USD"
   }
  ],
@@ -145,8 +145,8 @@
    "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.itmtrading.com', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
    "ok": true,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 44
+   "items": 43
   }
  },
  "news_scores_24h": {
@@ -271,11 +271,11 @@
   "dollar_index": -1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 1.0,
-  "eth": 8.0,
-  "ltc": 2.0,
-  "sol": 1.0
+  "btc": 0.0,
+  "eth": 7.0,
+  "ltc": 1.0,
+  "sol": 0.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 14
+ "new_headlines": 12
 }

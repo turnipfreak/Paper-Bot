@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T05:42:16Z",
+ "time": "2026-12-20T06:57:25Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 4.5,
+   "news_score_24h": 5.5,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,356.45 is below its 50-day average (60,203.54); 20-day change -22.7%",
+   "note": "price 46,492.97 is below its 50-day average (60,206.27); 20-day change -22.5%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 46356.4492,
+   "price": 46492.9688,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,542.74 is below its 50-day average (1,751.52); 20-day change -6.8%",
-   "news_score_24h": 12.0,
+   "note": "price 1,546.55 is below its 50-day average (1,751.60); 20-day change -6.5%",
+   "news_score_24h": 13.0,
    "market_open": true,
-   "price": 1542.74,
+   "price": 1546.55,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.42 is below its 50-day average (43.92); 20-day change -2.8%",
-   "news_score_24h": 3.0,
+   "note": "price 42.70 is below its 50-day average (43.92); 20-day change -2.1%",
+   "news_score_24h": 2.0,
    "market_open": true,
-   "price": 42.419,
+   "price": 42.704,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.21 is below its 50-day average (71.77); 20-day change -17.0%",
+   "note": "price 59.48 is below its 50-day average (71.77); 20-day change -16.6%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 59.21,
+   "price": 59.48,
    "currency": "USD"
   }
  ],
@@ -157,8 +157,8 @@
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -260,22 +260,22 @@
  "news_scores_24h": {
   "silver": -1.0,
   "silver_miners": 0.0,
-  "oil": 4.5,
+  "oil": 5.5,
   "nbg": -1.0,
   "motor_oil": 1.0,
   "jumbo": -1.0,
   "gold": -1.0,
-  "brent_crude": 4.5,
+  "brent_crude": 5.5,
   "eurusd": -1.0,
   "gbpeur": 1.0,
   "dollar_index": -1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": 1.0,
-  "eth": 12.0,
-  "ltc": 3.0,
+  "eth": 13.0,
+  "ltc": 2.0,
   "sol": 1.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 6
+ "new_headlines": 11
 }

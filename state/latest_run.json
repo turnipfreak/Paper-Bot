@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T07:54:36Z",
+ "time": "2026-12-20T08:49:51Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 4.5,
+   "news_score_24h": 5.5,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -37,7 +37,7 @@
    "name": "National Bank of Greece",
    "action": "WAIT",
    "note": "market closed - price 15.58 is below its 50-day average (16.20); 20-day change -5.1%",
-   "news_score_24h": -1.0,
+   "news_score_24h": -0.5,
    "market_open": false,
    "price": 15.58,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 52.65 is below its 50-day average (60.68); 20-day change -9.7%",
-   "news_score_24h": 1.0,
+   "news_score_24h": 1.5,
    "market_open": false,
    "price": 52.65,
    "currency": "EUR"
@@ -57,7 +57,7 @@
    "name": "Jumbo",
    "action": "WAIT",
    "note": "market closed - price 27.00 is above its 50-day average (26.74); 20-day change -0.4%",
-   "news_score_24h": -1.0,
+   "news_score_24h": -0.5,
    "market_open": false,
    "price": 27.0,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,531.18 is below its 50-day average (59,599.28); 20-day change -21.8%",
+   "note": "price 46,539.81 is below its 50-day average (59,599.45); 20-day change -21.8%",
    "news_score_24h": 2.0,
    "market_open": true,
-   "price": 46531.1797,
+   "price": 46539.8086,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,550.81 is below its 50-day average (1,737.90); 20-day change -6.8%",
+   "note": "price 1,552.02 is below its 50-day average (1,737.92); 20-day change -6.7%",
    "news_score_24h": 13.0,
    "market_open": true,
-   "price": 1550.8101,
+   "price": 1552.02,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.78 is below its 50-day average (43.69); 20-day change -2.5%",
+   "note": "price 42.69 is below its 50-day average (43.69); 20-day change -2.7%",
    "news_score_24h": 3.0,
    "market_open": true,
-   "price": 42.775,
+   "price": 42.69,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.69 is below its 50-day average (71.07); 20-day change -17.6%",
+   "note": "price 59.65 is below its 50-day average (71.07); 20-day change -17.7%",
    "news_score_24h": 2.0,
    "market_open": true,
-   "price": 59.69,
+   "price": 59.65,
    "currency": "USD"
   }
  ],
@@ -145,20 +145,20 @@
    "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.itmtrading.com', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
+   "ok": true,
+   "items": 15
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
+   "ok": true,
+   "items": 15
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -260,12 +260,12 @@
  "news_scores_24h": {
   "silver": -1.0,
   "silver_miners": 0.0,
-  "oil": 4.5,
-  "nbg": -1.0,
-  "motor_oil": 1.0,
-  "jumbo": -1.0,
+  "oil": 5.5,
+  "nbg": -0.5,
+  "motor_oil": 1.5,
+  "jumbo": -0.5,
   "gold": -1.0,
-  "brent_crude": 4.5,
+  "brent_crude": 5.5,
   "eurusd": -1.0,
   "gbpeur": 1.0,
   "dollar_index": -1.0,

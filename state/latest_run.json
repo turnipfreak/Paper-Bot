@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T18:54:10Z",
+ "time": "2026-12-20T19:44:14Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,30 +66,30 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,885.01 is below its 50-day average (59,606.35); 20-day change -21.2%",
+   "note": "price 46,867.54 is below its 50-day average (59,606.01); 20-day change -21.3%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 46885.0117,
+   "price": 46867.5391,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,551.53 is below its 50-day average (1,737.91); 20-day change -6.7%",
+   "note": "price 1,552.77 is below its 50-day average (1,737.93); 20-day change -6.6%",
    "news_score_24h": 5.0,
    "market_open": true,
-   "price": 1551.53,
+   "price": 1552.77,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "HOLD",
-   "note": "price 44.23 is above its 50-day average (43.72); 20-day change +0.8%",
+   "note": "price 44.19 is above its 50-day average (43.72); 20-day change +0.8%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 44.226,
+   "price": 44.19,
    "currency": "USD"
   },
   {
@@ -134,7 +134,7 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 50
+   "items": 49
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 43
+   "items": 42
   }
  },
  "news_scores_24h": {
@@ -277,5 +277,5 @@
   "sol": 0.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 9
+ "new_headlines": 11
 }

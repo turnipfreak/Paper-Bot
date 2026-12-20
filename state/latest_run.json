@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T13:57:55Z",
+ "time": "2026-12-20T14:54:12Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 6.5,
+   "news_score_24h": 5.0,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,124.41 is below its 50-day average (59,611.14); 20-day change -20.8%",
+   "note": "price 46,086.22 is below its 50-day average (59,590.38); 20-day change -22.6%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 47124.4102,
+   "price": 46086.2188,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,565.44 is below its 50-day average (1,738.19); 20-day change -5.9%",
+   "note": "price 1,523.58 is below its 50-day average (1,737.35); 20-day change -8.4%",
    "news_score_24h": 7.0,
    "market_open": true,
-   "price": 1565.4399,
+   "price": 1523.58,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 43.75 is above its 50-day average (43.71); 20-day change -0.3%",
+   "note": "price 43.47 is below its 50-day average (43.70); 20-day change -0.9%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 43.747,
+   "price": 43.47,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 61.32 is below its 50-day average (71.11); 20-day change -15.4%",
+   "note": "price 59.79 is below its 50-day average (71.08); 20-day change -17.5%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 61.32,
+   "price": 59.79,
    "currency": "USD"
   }
  ],
@@ -161,8 +161,8 @@
    "items": 15
   },
   "Predictive History (Substack)": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
+   "ok": true,
+   "items": 20
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -254,18 +254,18 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 43
+   "items": 44
   }
  },
  "news_scores_24h": {
   "silver": -2.0,
   "silver_miners": -1.0,
-  "oil": 6.5,
+  "oil": 5.0,
   "nbg": 0.0,
   "motor_oil": 2.0,
   "jumbo": 0.0,
   "gold": -1.0,
-  "brent_crude": 6.5,
+  "brent_crude": 5.0,
   "eurusd": -1.0,
   "gbpeur": 1.0,
   "dollar_index": -1.0,

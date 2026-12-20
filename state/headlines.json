@@ -1,581 +1,5 @@
 [
  {
-  "key": "462e4e2df17e02c3",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T10:05:32Z",
-  "source": "Reuters",
-  "title": "India rupee hits two-week high as inflows blunt upbeat dollar - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "eurusd": 0,
-   "dollar_index": 0
-  },
-  "words": {
-   "eurusd": [],
-   "dollar_index": []
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255,
-   "dollar_index": 105.91400146484375
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788,
-   "dollar_index": 105.80699920654297
-  },
-  "move_pct": {
-   "eurusd": 0.194,
-   "dollar_index": -0.101
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "81713ebb7836322b",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T19:31:56Z",
-  "source": "Bloomberg",
-  "title": "Trump Says US in Talks to Send Oil to China for Refining - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekdoZ0s0MVJjNjJoYzd1cF9SeTl3aWhJd1VhQjBXenJCQlhlVTlCaUVOS1VpbjlHU1BMTWkxM1Etbk9abGlLOVB3TGlLTVRTWnNfZmM2cXZMdUVYdlhDNVJ1ckROMkpyT3lUdWx3a3dWaGxGRzV2SmRzZEdFUEh3S2I3S0lwRS1jZTdnNDR2U2FGb1lKcHdLdmxickJERmp3Y0NGaHZCNzNoWWktWEh2aUpjV05zWXhPbHdKd0ZJaw?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 83.70999908447266,
-   "brent_crude": 84.5199966430664,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 82.01000213623047,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -2.97,
-   "oil": -1.135,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "34f56a34c34e1227",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T14:09:29Z",
-  "source": "Bloomberg",
-  "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": []
-  },
-  "price_at": {
-   "oil": 83.70999908447266,
-   "brent_crude": 84.5199966430664
-  },
-  "price_after": {
-   "brent_crude": 82.01000213623047,
-   "oil": 82.76000213623047
-  },
-  "move_pct": {
-   "brent_crude": -2.97,
-   "oil": -1.135
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "51927807d67ffb04",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T13:00:00Z",
-  "source": "Bloomberg",
-  "title": "Russian Crude Oil Output Resumed Decline in November, OPEC Says - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXhCazAzVmlmUVRsQ0N4b1hya0VMNkNQbGtJMS1KdzZ3ZUo4ZFV1UjcyZUVvM25ISnpQSEJpMVVfVGR3eEx2V2lRR3VDV19HWDdwQS1meUxNOUxFMlMwNTFwcHc1RkJuRWhHUVdrOS1qdnV5WWZyclRzRi15NWF4WU1vT2JFOGc4Rjh5dFIwRFZQWlFMU0FSTHRoa1Y2TXQza19TWHBjMUg5SXNXNnNYTWNqaw?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 83.70999908447266,
-   "brent_crude": 84.5199966430664,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 82.01000213623047,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -2.97,
-   "oil": -1.135,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "f341776ea6bc7d75",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T15:38:58Z",
-  "source": "Bloomberg",
-  "title": "ECB Endorses De Cos to Take Over From Lagarde as President - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONzc5aFVLU1ZkRTV5UDEtUm1SSGhTdVRPTFlnRF9WXzJCR1FVN3RJNXB6LVYzeFRQTTU2b2FlNnpNQlBQcEozeUtjcGFUUGxlQXJvQm94VHNYR3JqT2tGSVFrQm5LSnJIS1ZNaW1iQzRjWUxHcENwZkx3aTEtdVg3NzdaWVd4aWFybFppQnp0M3FkSUx1b2VfZHZmV04xUnhUZ2p2TmVLd3hHUVJ4MFE?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "nbg": 0,
-   "eurusd": 0
-  },
-  "words": {
-   "nbg": [],
-   "eurusd": []
-  },
-  "price_at": {
-   "nbg": 15.84000015258789,
-   "eurusd": 1.0745755434036255
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788,
-   "nbg": 14.994999885559082
-  },
-  "move_pct": {
-   "eurusd": 0.194,
-   "nbg": -5.335
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "20c317b537226ce2",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T17:42:40Z",
-  "source": "Bloomberg",
-  "title": "Venezuela Oil Production Hits a Multi-Year High, Rodr\u00edguez Says - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHVkWDA2bDdlT2JCNU9iSzJKY3hMakltQnZUN0l5clFkNGtVSThFcEpZV2d2OGdteWVKeW5HYy1kMFVweVllQkE3RTdrLVhXbVptX2VQdVpUTFRGbWZKajM3OEx3V2hjMHEtY19US2habHJYZHM4LUlCc0VfVjdIaHVUcjdPUUJ3Q2pGVDZUQ1NIajNfdmtyb0xNeUJjM1pwTnBHS2NTMk9JTlA4amd2aFprUQ?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 83.70999908447266,
-   "brent_crude": 84.5199966430664,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 82.01000213623047,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -2.97,
-   "oil": -1.135,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "7486c871d6216f25",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T15:20:46Z",
-  "source": "Bloomberg",
-  "title": "Oil Tanker Hit for Second Time in Weeks in Latest Iranian Salvo - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUQzamZyUmhrZ0wwc1EyTC1VcU5lYkZsTkdHdEFuQ3pQUURWVVRoeHdKTElBYnZTNUFnSm9PaUJqZlI5S2Q5RW1oMWV6NEdwLXlieFZubjZheFdfXzRwcEFwcmxZYzBqcElycmQ0MDhyMGZTOUhMc3piWXVUU2h2Q2VQY2NEMjNwelhtMGo4V2ZHOW1pSHNJeEF4Vl81QlBXSEl5UUtuMldvRlZ5aEJ4SWJlRFo?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 83.70999908447266,
-   "brent_crude": 84.5199966430664,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 82.01000213623047,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -2.97,
-   "oil": -1.135,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "a84a4f2c57c17218",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T11:39:28Z",
-  "source": "Bloomberg",
-  "title": "India November Trade Deficit Hits Record High, Imports Surge - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTVRCdUdiVUNkVGZ6S1lvRjIzMXNuMmZDMjRGYmdrWUlBWm1ydmUxYmQ1SURqTE9RQVJiRGdOa3lQeWEtQzB0V3ZPS0xnVmRRRWI5d3ZlMGt0V2lrMzJfXzlXbkVQRWFnakYwanFibmtQZW5PU0VCTW1qZ1NwdkpQLU1yNGpuOF9XS0RYRUNnNkpzZXNQbFd6R2Y3SDk1cUVnQ1hIeGkwNHBkay0zT3laR25Paw?oc=5",
-  "trust": 1.5,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "c2cacdeeec9ff50c",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T16:31:07Z",
-  "source": "Bloomberg",
-  "title": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDl4QVhMcVBuMXZHQkdaN01VLWVJQlVLY0hob1Z6TVZ0ZFdNT1ZJU2tKZmtvMDJJTWdmMDJzVjNHV1RwMGx3S1RiLWs1WWJad2xYbkpYT3NEWDVVVFdGT1V6alVpdFRMRU9MOU92Ui1wUVpLWHM4RjV6WHpGTEVmUnNpeGRISHpjV0lWUW5aTFBVS3k3MGNnVGcxOGlyVTNZU2RYcENlU3FzRDFxcWJ5U3NzMkY?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "eurusd": 0,
-   "dollar_index": 0
-  },
-  "words": {
-   "eurusd": [
-    "+rally",
-    "-falls"
-   ],
-   "dollar_index": [
-    "+rally",
-    "-falls"
-   ]
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255,
-   "dollar_index": 105.91400146484375
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788,
-   "dollar_index": 105.80699920654297
-  },
-  "move_pct": {
-   "eurusd": 0.194,
-   "dollar_index": -0.101
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "14d2eee2bb70c50f",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T20:37:40Z",
-  "source": "Bloomberg",
-  "title": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
-  "trust": 1.5,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "385b6dfc4fe0a87f",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T10:45:34Z",
-  "source": "Bloomberg",
-  "title": "The Dollar Is Confounding Bears as Higher Rates Fuel Demand - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmRaVF9hUHhaZk8zZ0VMc3BSNkhkeEtOdHluQ1VScTkyeWhIMHFkd0dOOU5XZnlhTVJzcmxreFN3bHNmejRuQ0JsdEZJQUI1R0p2MjJxaUItWC04Ulg0Njg0Wm9oM0g3Z2VFMi03Z0RfS1JQcDB2Znc3YkVneE9LaWluWExkS2RZMFJMeHJacGtndHJlM3lJS1RxNFo1dEVhMUVNRUlKNFVxRjIwLXFYQ0Znaw?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "eurusd": 0,
-   "dollar_index": 0
-  },
-  "words": {
-   "eurusd": [],
-   "dollar_index": []
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255,
-   "dollar_index": 105.91400146484375
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788,
-   "dollar_index": 105.80699920654297
-  },
-  "move_pct": {
-   "eurusd": 0.194,
-   "dollar_index": -0.101
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "4e09c05ab4277aa9",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T10:41:21Z",
-  "source": "Bloomberg",
-  "title": "Iran Targets US Center at Kuwait Base for Aiding \u2018Oil Smuggling\u2019 - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXN3dl9Mc2tFUXBoNThfLUZ2OHFvbGllNGoxbXlneEdhMklMNjJrQUxYV3NtenJWQ1pJd2Jobl9zQWRnZVk1ZHRRdHhOajA2ZEVLNXpyNXVWbUJhM1VJc2RmWThuNjFKcEMxTVpxWW9ZbUZsYmxPZmZSbVFPSlhTbDRvUlZFb09tbDBZSFBXSVp3UTNDVGdvY01LTU1EaVZiVldTcVA0SVJrX3NzdkY2cExIQQ?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 83.70999908447266,
-   "brent_crude": 84.5199966430664,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 82.01000213623047,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -2.97,
-   "oil": -1.135,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "840a9c2ea0a395b4",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T06:35:00Z",
-  "source": "Bloomberg",
-  "title": "Crete Gets Its Moment in the Mediterranean Sun - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXAtTVE2OEJxOTdURXNvRGxSN0pvaG1VaVIxM1VncTB5XzlpZEZYeGFhWkF1NjUtTVhWMGR3aWNhN0tYcVNVYi1OMlhjeEJLLVJWYkNxTWprdWtFTHZGMUk3N3hjN2xId2hGN1VYT29sWWpMQmN2allpRmp2bXBOaUZzenUxYTJoRG5TeWdZOHFGUjg0c0JwRFhrdlpHcGlfbkxFNkNNbDNGajJmd3pfYnowTjZLa09kbnRxWnBn?oc=5",
-  "trust": 1.5,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "592a700554f094a1",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T08:38:32Z",
-  "source": "Ground News",
-  "title": "European Stocks Edge Higher As Oil Prices Recover And Central Bank Decisions Approach - Ground News",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUhxTzhnRkZkcmNEbVVOX3VqaUVUNXBqNktiQTZDYUU4ZlhPc3lZbWVFQkZjNmVLRTY4UlVtMDBlYTB1QkJvUTY2UmYwNy1CYkNELXF0UmJmREcxcDcxSnk4YmRGN0VPTEYzUGhDNmIyOElYbmstOXdZakh2Sm9ZQkpXSTVGZHlUaXhVd1F5clhVak41MndLVUUzdVFreU1rM1VaakFjdGlCVmtkcFd6bkdkdDdOZnZ3Z1E?oc=5",
-  "trust": 1,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 83.70999908447266,
-   "brent_crude": 84.5199966430664,
-   "motor_oil": 51.95000076293945
-  },
-  "price_after": {
-   "brent_crude": 82.01000213623047,
-   "oil": 82.76000213623047,
-   "motor_oil": 50.54999923706055
-  },
-  "move_pct": {
-   "brent_crude": -2.97,
-   "oil": -1.135,
-   "motor_oil": -2.695
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "d067ede4d3ab8619",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T12:59:56Z",
-  "source": "Ground News",
-  "title": "New Euro Banknotes to Feature Bird, River Designs in Major Revamp - Ground News",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00c0tpdTRodHBUMFh2VUNuSTJ3d3FGYjFxU0hqM3lBaWdLYUEwUXgwWk9OYTFqRVI2NDFLNjFzbDJteUstWEdJQkp2YVBvaVBEc3BhZGtRYy0ybzJmLTVGVXJvMDgwY1lzdUVoV0hHai16QQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eurusd": 0
-  },
-  "words": {
-   "eurusd": []
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788
-  },
-  "move_pct": {
-   "eurusd": 0.194
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "901b4e6160e49965",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T07:47:58Z",
-  "source": "Ground News",
-  "title": "Europe\u2019s Birds Are Featured on Redesigned Euro Banknotes Instead of Beethoven and Cervantes \u2013 WTOP News - Ground News",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1STzEwbGl4VXpJZDl5ZHhCemJhbm5fTGJQR1FVcjU0VkdmeHZEWl9LSW5BclVJT0FTQ2g1bDJtUlN6OEZKMk1VeERHUHY4cUlDU01YWnJ6RS1HSHcyQnhuRjJ4ek9hSkpoVDk1V2M0bnh4dw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eurusd": 0
-  },
-  "words": {
-   "eurusd": []
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788
-  },
-  "move_pct": {
-   "eurusd": 0.194
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "fdafa7c5df76c4e4",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T13:08:50Z",
-  "source": "TradingView (euro & dollar news)",
-  "title": "Stock rebound fades, euro/dollar hits fresh 21-month low, oil up - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOREJ2VXVMY01FY2I4S25FRnl1aVFmYXJTTU1HR3RySWJvaW9VeWNxaWRSblZRM3d5R3FnbF9EUV9kaWFfdGc3RmN3SWtlVUxlODFpV0FIazZKcS0wZHktNEtQY3FpZUoyUDN3WXA0dW9Jc2syNHZSSVFyYlVmQ1hZTUs5V0pjMUg4S2VvVFhkeWdhX2JZNWhfLXNmeG9pQVNZbzFKMk5BTzZLNzdxazdqSWhBYlFUc1l6WTVCOTVQQ2QwTi1URnNpRnZIMFM?oc=5",
-  "trust": 1,
-  "scores": {
-   "eurusd": 1,
-   "dollar_index": 1
-  },
-  "words": {
-   "eurusd": [
-    "+rebound"
-   ],
-   "dollar_index": [
-    "+rebound"
-   ]
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255,
-   "dollar_index": 105.91400146484375
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788,
-   "dollar_index": 105.80699920654297
-  },
-  "move_pct": {
-   "eurusd": 0.194,
-   "dollar_index": -0.101
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "5e97ee89a2585abb",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T17:22:48Z",
-  "source": "TradingView (euro & dollar news)",
-  "title": "REG - T.H.F.C. Sust.Fin(2) - \u00a32,000,000,000 Secured Euro Medium Term Note - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjhrY0x3YlhTazRFemRvN3Q5Y1J4c3plRS1zaFlkRGlURHVXSTlJdUlKWW9tekpuNFNKS1FkUkpmdW1makhXUkpsTXVKa3Fldkw5NU9Lb2hxZ0taNkdNS2pFV1NhaTZURl91SUFxUnFDVXhkcUQ1RmlGNnNNQXlfaGpfNXpxSXk5c3o4Q2tQMWdoYjFsNEN2UXZNdXl0eFhYVVJ1LTRSYzVDWTJTbGRmYXRuaDJKVG5YaWJROE5sUWdtUlRuZVhsYUFFV20yV3pONktFVFh6dmNvdw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eurusd": 0
-  },
-  "words": {
-   "eurusd": []
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788
-  },
-  "move_pct": {
-   "eurusd": 0.194
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "2b64a75151ac4a13",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T17:34:38Z",
-  "source": "TradingView (euro & dollar news)",
-  "title": "REG - T.H.F.C. Sust.Fin(3) - \u00a32,000,000,000 Secured Euro Medium Term Note - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTZKRUo1cHpkZW5TQTBybFVtaDhUNk1mMUZZa0dDejNzRmlKTnJpaFpwV29FN3dXT0JuQjdWbUdqNlZTQ3VYQnhacGJfMFluNmpNRWdCZmM0Qzg0UjBnbm12VWwwYzZrYWZ4NzJoVzNNTmJsUW5ReHBQS2ZfVk9XXzlvdHZnNm5kYWhWNXNDQWlrMGRGQU9tQUJYOXAwbk5JRTlWRUV4cFV6VmdxZURyMEdFVWFzS2RjYW40LVZVMkpQTXJPQkdCcmk0b3YwdVVPY1Q0Snk1aVBxQQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eurusd": 0
-  },
-  "words": {
-   "eurusd": []
-  },
-  "price_at": {
-   "eurusd": 1.0745755434036255
-  },
-  "price_after": {
-   "eurusd": 1.076658010482788
-  },
-  "move_pct": {
-   "eurusd": 0.194
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "2a18de7e295199c8",
-  "seen": "2026-12-14T22:15:57Z",
-  "published": "2026-12-14T17:12:28Z",
-  "source": "CoinDesk (via Google News - the direct feed blocks GitHub)",
-  "title": "In the age of AI, cryptography cannot stand still - CoinDesk",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQS11bW9qT2I3OTFHMXY2QjBZdmxTdF9xM0tKeXNJZldDRHBFRHJhdFQ1QUVIU2FQVFZBRVd5S04xXy1JdHczRHI2WjlCeUhELWswbUNBMnZHdVdhaktEQ0pnblBxalE3N1ZDYVVCQUxzSlZZZWlsalFneC1qclBoVVkydVMxYnlVVUF4eEMtOVFlZ0xweFlB?oc=5",
-  "trust": 1,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
   "key": "107a70d1765fb572",
   "seen": "2026-12-14T22:15:57Z",
   "published": "2026-12-14T18:29:55Z",
@@ -84194,6 +83618,115 @@
   "move_pct": {}
  },
  {
+  "key": "a4f6deadb14a6d73",
+  "seen": "2026-12-19T11:39:37Z",
+  "published": "2026-12-19T11:11:54Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 19, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWZ6ZldkbGpDU3JuNTFFME9yTUVQZTQ4MS1QQmJBZldXcmdaMVZ6X3dkM1AzSFZfY1prSFROVGdSRWRmcjZmeUtCMW5XTXhXR0RkMFJWODViRlByUjdveGJVTUZ1bjRLTjF5NWM3eDlZQ3FRM3BxNDU5akNqT2kyV3FidnhEM3Q0ZHcwZWRPLUt1aWFaQ3NjbDFMb0NnRENYSTB6VmNoVWNBanlwakFGd1pnQmVHQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1568.22998046875
+  },
+  "price_after": {
+   "eth": 1551.030029296875
+  },
+  "move_pct": {
+   "eth": -1.097
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "7d0251c657ebd6f2",
+  "seen": "2026-12-19T11:39:37Z",
+  "published": "2026-12-19T11:07:56Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 7 AM EST on Dec 19, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdU9IS09ic0dwbzFmTDFIRHB5dkV2YjI4emtCS0duZ3AwM1VKUzdfTnhza2t0RTd1Ukk0NGdSU0QxYVdOUVNtam11WEZReVAwb2RUU2w4NndZR1B4M1dsT2w4UVpOVWJOQmhxR1ZVcUMwYjV3TGg1V21xWjhLeEs4M040ODN1UHZRSVYxcEtuS2JLV0RoUkdlcjRNdXdWNFh3X19YSTBKTmFwT3pyYURz?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1568.22998046875
+  },
+  "price_after": {
+   "eth": 1551.030029296875
+  },
+  "move_pct": {
+   "eth": -1.097
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "6b7d6f307440915f",
+  "seen": "2026-12-19T11:39:37Z",
+  "published": "2026-12-19T10:42:20Z",
+  "source": "Ethereum news",
+  "title": "Ethereum Hegot\u00e1 upgrade to let users retire old wallet keys - Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BZDRSY3lZRFdwaGNIN2tOSHJ5XzFGM2tzYm12N01JT2xyZ0VUcEtKTk9YZHJSRlZ0c1NqekxQazRjX1F5QjhCMTIwXzljQWxfaVBrR2QxSkIzblBoZ3lyMmRCbzFySHo4Wk4yS2ozUkMxZlF3WFln?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 1
+  },
+  "words": {
+   "eth": [
+    "+upgrade"
+   ]
+  },
+  "price_at": {
+   "eth": 1568.22998046875
+  },
+  "price_after": {
+   "eth": 1551.030029296875
+  },
+  "move_pct": {
+   "eth": -1.097
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "3d701757d3c6797c",
+  "seen": "2026-12-19T11:39:37Z",
+  "published": "2026-12-19T11:11:43Z",
+  "source": "Ethereum news",
+  "title": "Ethereum jumps 8.68% to above $1,560 as crypto rebounds from selloff - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqY3FGeHk5RjBNckh1cjZ3QjBuR0JMeEE3R1lhbEEwY3dnUUlFcjh3a05yZXlxbnhrRlVteGRVNkhZV3g5dVBsRjJnMVZpcDRTMHJ2ODhWM2JBNmVzZldwTmxHZDg2alNmWlR5OFVPbFFLS0hVb3gw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": [
+    "+jumps",
+    "-selloff"
+   ]
+  },
+  "price_at": {
+   "eth": 1568.22998046875
+  },
+  "price_after": {
+   "eth": 1551.030029296875
+  },
+  "move_pct": {
+   "eth": -1.097
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
   "key": "211f6f39a27b4a44",
   "seen": "2026-12-19T11:39:37Z",
   "published": "2026-12-19T10:52:00Z",
@@ -84268,91 +83801,6 @@
   "price_at": {
    "nbg": 15.579999923706055,
    "eurusd": 1.067121982574463
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "a4f6deadb14a6d73",
-  "seen": "2026-12-19T11:39:37Z",
-  "published": "2026-12-19T11:11:54Z",
-  "source": "Ethereum news",
-  "title": "ETH price range on Dec 19, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVWZ6ZldkbGpDU3JuNTFFME9yTUVQZTQ4MS1QQmJBZldXcmdaMVZ6X3dkM1AzSFZfY1prSFROVGdSRWRmcjZmeUtCMW5XTXhXR0RkMFJWODViRlByUjdveGJVTUZ1bjRLTjF5NWM3eDlZQ3FRM3BxNDU5akNqT2kyV3FidnhEM3Q0ZHcwZWRPLUt1aWFaQ3NjbDFMb0NnRENYSTB6VmNoVWNBanlwakFGd1pnQmVHQQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1568.22998046875
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "7d0251c657ebd6f2",
-  "seen": "2026-12-19T11:39:37Z",
-  "published": "2026-12-19T11:07:56Z",
-  "source": "Ethereum news",
-  "title": "ETH price at 7 AM EST on Dec 19, 2026 - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdU9IS09ic0dwbzFmTDFIRHB5dkV2YjI4emtCS0duZ3AwM1VKUzdfTnhza2t0RTd1Ukk0NGdSU0QxYVdOUVNtam11WEZReVAwb2RUU2w4NndZR1B4M1dsT2w4UVpOVWJOQmhxR1ZVcUMwYjV3TGg1V21xWjhLeEs4M040ODN1UHZRSVYxcEtuS2JLV0RoUkdlcjRNdXdWNFh3X19YSTBKTmFwT3pyYURz?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1568.22998046875
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "6b7d6f307440915f",
-  "seen": "2026-12-19T11:39:37Z",
-  "published": "2026-12-19T10:42:20Z",
-  "source": "Ethereum news",
-  "title": "Ethereum Hegot\u00e1 upgrade to let users retire old wallet keys - Crypto News",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BZDRSY3lZRFdwaGNIN2tOSHJ5XzFGM2tzYm12N01JT2xyZ0VUcEtKTk9YZHJSRlZ0c1NqekxQazRjX1F5QjhCMTIwXzljQWxfaVBrR2QxSkIzblBoZ3lyMmRCbzFySHo4Wk4yS2ozUkMxZlF3WFln?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 1
-  },
-  "words": {
-   "eth": [
-    "+upgrade"
-   ]
-  },
-  "price_at": {
-   "eth": 1568.22998046875
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "3d701757d3c6797c",
-  "seen": "2026-12-19T11:39:37Z",
-  "published": "2026-12-19T11:11:43Z",
-  "source": "Ethereum news",
-  "title": "Ethereum jumps 8.68% to above $1,560 as crypto rebounds from selloff - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqY3FGeHk5RjBNckh1cjZ3QjBuR0JMeEE3R1lhbEEwY3dnUUlFcjh3a05yZXlxbnhrRlVteGRVNkhZV3g5dVBsRjJnMVZpcDRTMHJ2ODhWM2JBNmVzZldwTmxHZDg2alNmWlR5OFVPbFFLS0hVb3gw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": [
-    "+jumps",
-    "-selloff"
-   ]
-  },
-  "price_at": {
-   "eth": 1568.22998046875
   },
   "price_after": {},
   "move_pct": {}
@@ -89522,6 +88970,412 @@
   },
   "price_at": {
    "eth": 1550.550048828125
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "e2a8385b99d9baba",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-19T10:27:34Z",
+  "source": "Predictive History (Substack)",
+  "title": "Black-Out 2027",
+  "link": "https://predictivehistory.substack.com/p/black-out-2027",
+  "trust": 0,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "c28fa35427f05606",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-19T21:47:00Z",
+  "source": "The Block (via Google News)",
+  "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits - The Block",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDd4MmlkcFptQnNzWGpnMmZ1bk96Q0k1UFdKRkxyOEJ5WVdKRWN1OGVpZTI4YmtGZFQxVUVsRFhrSmQ0cnpqWE5tVUY0cGNnYTl1aGdvQ01DWUtZUE9WM1hpSktlS0lVcWw2eUpxQmk2cEg5bjJFemdPSW9PSktWVXA0ZGVwVXR1QXMzVXBCS1duWVlDN2luaFRwbkJVY0Y0Z1otVU11cm4tWS11cThxYVNWazVGRWR4eFZ2cVZ2cXM0OGxfQU4yVDZWTVFCZFg0?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "eee433500f00de9d",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T11:30:00Z",
+  "source": "Jumbo news",
+  "title": "Greece\u2019s \u2018favourite value store\u2019 opens first Canadian location at Vaughan Mills - YorkRegion.com",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ05qVnI0ZEFabHNKbTdFeVRBSXkzeURrWXBwd3JGYXlxN2ZHWWFMQklFb0htaGRVaU1wWEJiWnplendJazJBN3YwWUhXRnY3UHNNT2RFX1ZMUHJXUmJmUDVmQUZlWjFuelV5djNfRE55MkM1dV9SblBoUXkzSjF2VlJ5NzB6Y1RCZ0NQX3Z5YWpWXzYwLXJXRi16TXJyZEd2VFlmWC1IRk90Sl92eUoxRmJ0ZE1PNkFkQkk0d0N1RWRUZ1oxbFFR?oc=5",
+  "trust": 1,
+  "scores": {
+   "jumbo": 0
+  },
+  "words": {
+   "jumbo": []
+  },
+  "price_at": {
+   "jumbo": 27.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "016981e582a0c273",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-19T18:51:30Z",
+  "source": "eKathimerini business (Greek paper, English)",
+  "title": "Athens-bound Swiss Air flight lands safely after fumes reported onboard - eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUp3VTBLaW8wT0U4YnZVa1VGdTkzSEtSeXl3alNtdGYxWm1vWjZScTVuTFRSbUVLWlNWR0dSMzAwQW9MVzNmeU4zUWtyUndUeUN6QWQwWXlNbXBiNWtTZmdLTWg2Q0R2NVRFUzVUSVVRLVMwYTdKT0lydXRCR3RkSjFPTWdsR1JHaXplSXZyZzhvYUk4d3FUcm5jbTNWT2dRMzJmTHBud3pFYnlSRXgweVpBeks?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "motor_oil": 0,
+   "jumbo": 0
+  },
+  "words": {
+   "nbg": [],
+   "motor_oil": [],
+   "jumbo": []
+  },
+  "price_at": {
+   "nbg": 15.579999923706055,
+   "motor_oil": 52.650001525878906,
+   "jumbo": 27.0
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "635a095623e0b69c",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-19T06:14:07Z",
+  "source": "Ground News",
+  "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027? - Ground News",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQek01NTVMeGpPaUt2V0p5aFVkc1J5Ti0wQms1VzBSMkx3WjJrdXNuSFFHWnprMEE5Rnk5UW1aMVhRdTFxcDhIeUUycmhqMDJ5ZEJCYndPZ2ViclZXRjliWjRXeDViMnlLQlYtMEgzNkplX0owa00yV1lzZVBReHktOGZGeUZCZVFicnR2WFZ4aV9YaEZNQlRiUlFubEdrdTNlWkVLdmUxMGR2bktNeXVaUmZjY0g?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0,
+   "gold": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": [],
+   "gold": []
+  },
+  "price_at": {
+   "silver": 38.68000030517578,
+   "silver_miners": 30.030000686645508,
+   "gold": 334.0199890136719
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "51702b6741939ea4",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T11:05:09Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 20, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlI2YjhYa3lKTV81VVpUVU5ua3E1NnAydENRRFg4QU02VHFKWGJiSXdRV1dKcjkwZ1V5LTF6YlFjWE9yMGNqVjhmbEFuMElyOVNpT0QyNmV1N1N4eGoxemI4U29sdklmWkotY1g4UEoySGg4Yjl3SnA0aVluc1hBMkZ1RHl6eURZM1E2V1FlUjgzZ09Cbnp2TVluQl9KNHJVNTdVNEhDLWhRZ1Y1LUhTUHdiQ1BZZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "2b7e92c35103daf7",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:39:11Z",
+  "source": "Ethereum news",
+  "title": "Bitcoin ETFs Lost $902 Million, while Ethereum Funds Returned to Capital Inflows - Incrypted",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0FMM2Jzcm8zU0RyTjNCLVBKRzhqN0hYM05Ca2p5S3h3Qm9JbGp1d1UwWVBXVzdaeUdqamx0VEYxOE0zX01BWmE1T2RCSnNnaGIxZ19tVVgydkJWU1dZbXB2Z2FiVmU0UFhHcTA1VW5UVUktSEEzQ29KZGVNSndkY2p1ZUlTZWRPOUpYejMzTEN3QVRnSjUxOWlsMGR2M21UaXVGOGprMA?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 1
+  },
+  "words": {
+   "eth": [
+    "+inflows"
+   ]
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "66492d1cee056d5c",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:58:27Z",
+  "source": "Ethereum news",
+  "title": "1 ETH to TONY - Ethereum to The Mog-scot Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iT0Q3eGViRW5iY2lMbGNYeVl3blVRTjRBbENpb0VycmtxeGJHTlVRcmM3TEdZdFgwQjdTRDZNVmU5R1VuSGNROHlZUzMwOWd1bkowQkJvYWZ6UTNwZWxILXI1S3JSS3dhY3Baaw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "48d6fef80ed6c613",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T09:07:15Z",
+  "source": "Ethereum news",
+  "title": "Ethereum Plans Two Heg\u00f3t\u00e1 Upgrades for 2027 to Let Wallets Permanently Disable Old Keys Without Moving Funds - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcTFIOXRlS0tOMmFCQXBzYjYwemkwMkN0NGZRWXRqZDQ5QkRkYm5jXy1GRGpSOUdIeDM2NVdJbXhzZFh6Nnp0bkJJV3UzUXo1dGdsM21SaXR2VkNGbDRBcG5JOWx6ZUFzVFhjM082RkNZN1RJNy10ekcwRkl4T05iU3Ezc2Q0cHdBWGwxd0ZoN0M2aHZYbzJmMXhpQ3J3dzNZaEdmMk84OFBuYVJLTm9lNDBIbnc4SlFBelBmeWwtcnpwTDRORS1JMHJxZGRjeUtrSTA0dDhYNHk1bWRuMmtvUjJtbnlfWDRUUEl6dVRSS3N2djFlb1dFOXNnRWY2Q2s?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "4d67d1ba6759a71f",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T06:20:00Z",
+  "source": "Ethereum news",
+  "title": "Tornado Cash Sees $118 Million Net Outflow After Ethereum Foundation BN254 Warning, Funds Fall to $368 Million - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORnBLQ3VIOTJ6Z0pJTF9iRC1kZ1dOUE9xUXB6WTN1cW4xOEVzRk9zemFSd2ZrbkRMcVpkQjZ6X1RkSWJIaldmRUNpc3R1cHJ2X2NVeURjQlp4dVVrN2c4UXdUZVByZTNaUE4zZWc0ZnQ2bTNYdklsQ2x4Q0VXTDBrcFVSUVRPeC1CYWtXWUtKV2NibHJzWktqSGR0WFlWYmlKRkpxdjhWMUM2dkVLYzRVX2JrUGMzRXNVN1NkZXJRZ3Q1TXJsejJUV2V2eFVLS0EtSS1DbHVNSmdRUnBzUnlUNXR0aUI4ZnpoRUV6T3k3R0ZNdWNzNmh3UmozbG9xR2c?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "b51f6f6b3fa6adda",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:58:57Z",
+  "source": "Ethereum news",
+  "title": "1 ETH to SKYLINK - Ethereum to Starlink Aviation Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjSmpNVnZ5dGZGeXVhdTRfQ3Z4RlNyTzY3Wk14SW9YLUg0SkEwdUN1Rm51ckJzNkJFUXkwTWl4cVRvRUYzVDJyZkxTcW1zRk9GeVR3WE5zMkpCZTgtY0Nj?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "7c0c1c73fdabfbc1",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:57:20Z",
+  "source": "Ethereum news",
+  "title": "1 ETH to FINNBAGS - Ethereum to The Bagworker Bull Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaSXRvY0tXUjdYcklnVTg1d0xSanlSSnA5UVlWamhCZFFFeWxORDM3V09rRENZTi1CQVloUWJ6NUVvWkxpQ2c0M0NtOXo5OF9JdmtXYllpcXNzYmtwUC15Q0t0ZFdscVFvUHEwaDV3?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "4028c12de43b05ed",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:59:00Z",
+  "source": "Ethereum news",
+  "title": "1 ETH to USQR - Ethereum to United States Quantum Reserve Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhUk5KVE4wMkNrOE5LU1ZqYlZtc21uNi0tOHFneTVBUjctcWNjS3JjTXJmODJ2Y2tyTHpHNm9veUhSNVE1VU9pQVNCYkJrNWtob0dQTlB0ckRGUU81UGM0ZnI2T21kTkxORWxNYW05MVU?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "f4d27dd7056bc7a0",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T11:14:31Z",
+  "source": "Ethereum news",
+  "title": "1 ETH to ANY - Ethereum to ANY Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tb2RnYV8tUHA0Vl9veWdBRS0xM1ljNlhMN1dKamh3SHctRjdfU25wanBiQ0dGdlk4N3psTkdIdjJ2V3BFbVU1UnczVDlJNzU2MHR6TS1VcVhnM25FMUdJ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "3a802f72ec95bb3d",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T11:02:36Z",
+  "source": "Ethereum news",
+  "title": "Ethereum developers schedule quantum-safe wallet upgrades that keep funds in place - PrimeXBT",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXVGQ2prZlc3VlM0Q0dPVDdqcjVoWjdaWC1pclFfZmFsY1pZVk5ZWjdQSHdfQndVMFBkcURkLUI0a09Pc0NGZndtZEliOHUtdUdzY0hmRzBld0hzVWdaeHhSUGhadEpwR0VicnZtYnRmWnZ5UUVXQTJzdWpoUjNlbHhZQ0sxODNxU1dBMU1URlJvU3BDRDhBSV9NeVZGVDdpa09GNkVtdl9ENWM?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "230be0c1218dbd30",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-18T14:05:00Z",
+  "source": "Ethereum news",
+  "title": "After AI and Quantum Fears, Ethereum Is Now in \"War Mode.\" Here's What That Means for ETH Investors. - Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT1pFbWpOenVOSWZhU05UNGZWT0RNNFhCTmhVWFV4WGM3cU14blBva2hiNzVXWmljZEhsWGxvVldOd09qcm1UcTZjaXBpeGQ5cU9VTDluWDdqSDZydWxhZF94WEhHSDVranhnT1hxYUpRc2RiNlFsQzZiMmdUbnB4eW5pRUFISmxIWnowX3FCdVJzSXYzU1N5eVZabEVyZTJDR21tMFFPakpUWUhEWlBBdQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "378698cf13589a0f",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-19T22:25:20Z",
+  "source": "Ethereum news",
+  "title": "Ethereum Glamsterdam Upgrade Sets Mainnet Activation for January 26, 2027 - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2xzVl9jM0x0aEQ2U1NSVXItWWtHeDNYS29MS0l2RDgyVHF5UUtYbGlLUXhqMXVsN1drRVU0VEgyQW9XLUI0eDBxM1hrRTVnU3JFbW5rN0x4S3VTVHpPZ0VOcGlvUGE5ZmlrUUJJdVlwMHFQY0VsYk9kNU9md3N6ZFh6OHB1VVZacGhIQ0NnNlVwX2RlbUNHS1dOVjhSa2dZeHlaQmZGcXcybTYwZjdFNDd6SVZmdlRPX0ZKRHp4ajBrX0JxVU5tb0l3NzNvbVFr?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 1
+  },
+  "words": {
+   "eth": [
+    "+upgrade"
+   ]
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "41a8200025d1d81d",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:58:28Z",
+  "source": "Ethereum news",
+  "title": "1 ETH to FCR - Ethereum to FCR Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FaDktdGE1Y25XbGpKblRIOTBlMEVQb1BQdkpxanN5Y19KU3BCR2RMX3A2N0hNcllkWGM0bmMzdHo4WFhkTGEwVWlLRUx4Um1KUE0tNktMYUktUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "43b2f23814b02968",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:29:20Z",
+  "source": "Ethereum news",
+  "title": "1 TWO to ETH - TwoStrangers to Ethereum Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByeWVkZkhZOUZFdFZ1Xy1JMllwMGlRcmFyUW1WWm5HWlNsOW9HWmtvbjVkcWI3dDk4M3AxQW5FWktrcHRFSnpxdTh3NmY4b3lNOE5yS1A0cTlROS1EMWlPM3hfNlFYNVFVNUhGXzFncw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "ab82eb7c0cab2c7e",
+  "seen": "2026-12-20T11:40:13Z",
+  "published": "2026-12-20T10:36:02Z",
+  "source": "Ethereum news",
+  "title": "1 XMASCOIN to ETH - Christmas Coin to Ethereum Live Exchange Rate - Bleap",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RYzFjNml2cnNxYzBtT1JsUHY2RGZoZGw4bm1ZOWtMMGhkMTJ5TVlnVnVNSUdrdHF2MTZsYUYwZ0toUWltQ0xNd3VFNER0MzlXWWFwOV9IaDFkOUNvdU1Uag?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1551.030029296875
   },
   "price_after": {},
   "move_pct": {}

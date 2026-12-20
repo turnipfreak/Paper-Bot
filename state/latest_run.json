@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T10:40:20Z",
+ "time": "2026-12-20T11:40:13Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,20 +66,20 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,317.20 is below its 50-day average (59,595.00); 20-day change -22.2%",
+   "note": "price 46,483.50 is below its 50-day average (59,598.32); 20-day change -21.9%",
    "news_score_24h": 2.0,
    "market_open": true,
-   "price": 46317.1992,
+   "price": 46483.5,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,550.55 is below its 50-day average (1,737.89); 20-day change -6.8%",
-   "news_score_24h": 10.0,
+   "note": "price 1,551.03 is below its 50-day average (1,737.90); 20-day change -6.7%",
+   "news_score_24h": 11.0,
    "market_open": true,
-   "price": 1550.55,
+   "price": 1551.03,
    "currency": "USD"
   },
   {
@@ -89,17 +89,17 @@
    "note": "price 42.82 is below its 50-day average (43.69); 20-day change -2.4%",
    "news_score_24h": 3.0,
    "market_open": true,
-   "price": 42.816,
+   "price": 42.819,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.74 is below its 50-day average (71.07); 20-day change -17.6%",
+   "note": "price 59.82 is below its 50-day average (71.08); 20-day change -17.5%",
    "news_score_24h": 2.0,
    "market_open": true,
-   "price": 59.74,
+   "price": 59.82,
    "currency": "USD"
   }
  ],
@@ -161,8 +161,8 @@
    "items": 15
   },
   "Predictive History (Substack)": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
+   "ok": true,
+   "items": 20
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": 2.0,
-  "eth": 10.0,
+  "eth": 11.0,
   "ltc": 3.0,
   "sol": 2.0
  },
  "eurusd": 1.067121982574463,
- "new_headlines": 12
+ "new_headlines": 20
 }

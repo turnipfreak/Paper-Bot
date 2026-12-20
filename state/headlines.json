@@ -1,207 +1,5 @@
 [
  {
-  "key": "68c1119629a21e0b",
-  "seen": "2026-12-14T18:29:53Z",
-  "published": "2026-12-12T01:30:00Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "FATF Opens Quick Review After $6.3 Billion Binance Hack, Cites Fraud Concerns - Briefs Finance",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2t4dWJnX3hKck8zVUVnbkgtaklXaDQ0ZUJWb2Z1SHZIY2JEaXVrQzRpRWtHdVZjdmNnUTE4dWswYWQ4VTRNMUg4cnJuQ3daeG5XV0NFWnRyMHRCUnNnZnhQcFJ1SDRIcG8tZm9qMzdDclNVTnhTSHhXd0NTSW5EYnROX2gxM1RCZXZqSHpHNUd1Zw?oc=5",
-  "trust": 1,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "4d2db81f51e3850e",
-  "seen": "2026-12-14T18:29:53Z",
-  "published": "2026-12-14T16:53:37Z",
-  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
-  "title": "SEC proposes broker-dealer financial responsibility framework for tokenized securities and crypto assets - JD Supra",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGl4RWp0Z1E1clNUVjV3ampPZFFoT0RZY3hJUG9ubjdxY3B3MjlzN2FLdmVPQWZrOUxaVWpfWWxDZDBabGYwWVpJZnByNkItcHBISVVCdTZ1SDM0RWFrZkQ1RlZ6bzFpMWZLd2dzZFczZGJreldWZFBUT2FVcnRUM19nTU13dw?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0,
-   "eth": 0,
-   "ltc": 0,
-   "sol": 0
-  },
-  "words": {
-   "btc": [],
-   "eth": [],
-   "ltc": [],
-   "sol": []
-  },
-  "price_at": {
-   "btc": 46599.96875,
-   "eth": 1441.949951171875,
-   "ltc": 39.70600128173828,
-   "sol": 56.88999938964844
-  },
-  "price_after": {
-   "btc": 45579.55078125,
-   "eth": 1411.8499755859375,
-   "ltc": 40.01100158691406,
-   "sol": 56.34000015258789
-  },
-  "move_pct": {
-   "btc": -2.19,
-   "eth": -2.087,
-   "ltc": 0.768,
-   "sol": -0.967
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "0ebe3b8421904f74",
-  "seen": "2026-12-14T18:29:53Z",
-  "published": "2026-12-14T18:12:39Z",
-  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
-  "title": "Aave founder Stani Kulechov says banks back keeping MiCA\u2019s stablecoin interest ban - Crypto Briefing",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOek9yMVdCcWd1dkhHamxibWp2MzJRSWxvaUE1cU9Va1pUYU9PUHJJWGJUQUxzb1FEMEFLYUlMNDdReUxwV05TS0ZTZVNzcDBTb3E5NEs0YnVwUVFRQXI4Z1ZBYU9mcFFLc3V2TmhMNE52dy1GSnFWUmZLaUxuTnNVRlJR?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1,
-   "eth": -1,
-   "ltc": -1,
-   "sol": -1
-  },
-  "words": {
-   "btc": [
-    "-ban"
-   ],
-   "eth": [
-    "-ban"
-   ],
-   "ltc": [
-    "-ban"
-   ],
-   "sol": [
-    "-ban"
-   ]
-  },
-  "price_at": {
-   "btc": 46599.96875,
-   "eth": 1441.949951171875,
-   "ltc": 39.70600128173828,
-   "sol": 56.88999938964844
-  },
-  "price_after": {
-   "btc": 45579.55078125,
-   "eth": 1411.8499755859375,
-   "ltc": 40.01100158691406,
-   "sol": 56.34000015258789
-  },
-  "move_pct": {
-   "btc": -2.19,
-   "eth": -2.087,
-   "ltc": 0.768,
-   "sol": -0.967
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "4e6cfd453e278b5c",
-  "seen": "2026-12-14T20:30:53Z",
-  "published": "2026-12-14T19:09:00Z",
-  "source": "Silver market headlines",
-  "title": "Silver Price Today: Silver Falls 4.20% on December 14, 2026 - USA Today",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYWdFd2N3QVE4aDJvaU9qZEtiQ3YwSVB1ZkFRZzFpak9zRjdfRENiS0owYndFMXA4LVJVM0dtVF9fUy03YXFtX0dLLW1XTVA5UjA4MGV6OFhLcXhiMzBkY1RqeXpnV0N2Y2kyXy0xQlIzZFd5dy1DTzFqTWhIYlp2Y2c3bmNwNW9CYmxldEVxelc0dDltNjFtTWR1SklYSXRGeC1DU2RR?oc=5",
-  "trust": 1,
-  "scores": {
-   "silver": -1,
-   "silver_miners": -1
-  },
-  "words": {
-   "silver": [
-    "-falls"
-   ],
-   "silver_miners": [
-    "-falls"
-   ]
-  },
-  "price_at": {
-   "silver": 38.29499816894531,
-   "silver_miners": 29.7450008392334
-  },
-  "price_after": {
-   "silver": 38.20000076293945,
-   "silver_miners": 29.295000076293945
-  },
-  "move_pct": {
-   "silver": -0.248,
-   "silver_miners": -1.513
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "66311d6637ee75e3",
-  "seen": "2026-12-14T20:30:53Z",
-  "published": "2026-12-14T19:18:45Z",
-  "source": "Silver market headlines",
-  "title": "Lead dust fears derail Australia\u2019s biggest silver project - Mining.com",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1J0ZXdBNThEME1PSUJGTk11dUI0Nk03SGJvUDJwc2FqTkIzQUVpTnJqQnZWYmtmdmQyZEkzd1VzWXVQTkpBc01BSGNIYmVzWjNmWWJ4RnRFVGxOX3RIYl9FZTZzb3VsMVFvZ3dka1BZYlVhbWI1dC1iRW9wQklXUXZBbkJuMWc?oc=5",
-  "trust": 1,
-  "scores": {
-   "silver": 0,
-   "silver_miners": 0
-  },
-  "words": {
-   "silver": [],
-   "silver_miners": []
-  },
-  "price_at": {
-   "silver": 38.29499816894531,
-   "silver_miners": 29.7450008392334
-  },
-  "price_after": {
-   "silver": 38.20000076293945,
-   "silver_miners": 29.295000076293945
-  },
-  "move_pct": {
-   "silver": -0.248,
-   "silver_miners": -1.513
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "bd81e17cc497d42a",
-  "seen": "2026-12-14T20:30:53Z",
-  "published": "2026-12-14T20:15:02Z",
-  "source": "Silver market headlines",
-  "title": "Lead dust fears derail Australia\u2019s biggest silver project - The Northern Miner",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeEdVeXBmNUhObTRTQUJEbG9FcFp4WEpxMXkxamxhdTF6UmZrcDFua1FJQU1ESXN2OEZHcmtJM1FuZG4wMUZxTE04UEVsbzh3ZmVaSVNIMTJOSnBmQmY5b2hYbWdUVXV4U05LLXBnY0tKVzRvRWRlYWt4dUhfRkMzRHZhUkhBYWJSVXFaQVFUemozYnh1Vm1SS0Vwa1lqU0pDendJYy1B?oc=5",
-  "trust": 1,
-  "scores": {
-   "silver": 0,
-   "silver_miners": 0
-  },
-  "words": {
-   "silver": [],
-   "silver_miners": []
-  },
-  "price_at": {
-   "silver": 38.29499816894531,
-   "silver_miners": 29.7450008392334
-  },
-  "price_after": {
-   "silver": 38.20000076293945,
-   "silver_miners": 29.295000076293945
-  },
-  "move_pct": {
-   "silver": -0.248,
-   "silver_miners": -1.513
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "7f76f4d0c5094685",
   "seen": "2026-12-14T20:30:53Z",
   "published": "2026-12-14T12:49:59Z",
@@ -89963,6 +89761,124 @@
   },
   "price_at": {
    "eth": 1547.4000244140625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "72ea963db9efcaa4",
+  "seen": "2026-12-20T05:42:16Z",
+  "published": "2026-12-18T14:36:38Z",
+  "source": "Bloomberg",
+  "title": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWZGZzlseUpsVXEwQ29HcWlMS3pfa01sTWRrb2hsX0RDNjZoNmk0ZHA0OEpKRnh1dy0zdU8tVFd5Q0t6RlllOEhDY19YNWV0WENYVWJpNTdsTFdJVDU5bFk1aXBtVUNrUnBqeFNGOWhBalRYenlEdW5HR3ozaFN6OGVQc3ZBMHdPaDAyOVVQMFVKTFlRRWV5c0pyUGYtQUplTzhaSGZoTjJtXzFpVmNoRWFB?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "76edb9fd3ab3a8b5",
+  "seen": "2026-12-20T05:42:16Z",
+  "published": "2026-12-18T09:56:15Z",
+  "source": "Bloomberg",
+  "title": "Zambia\u2019s Currency Gives Up 27% Gain in Topsy-Turvy Year - Bloomberg.com",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSDdOZ2VGdV9pRUhXd2pSdGFLWEhaY1hPZ1B4RjAzcGJiVmk5elI3WktlZXZLNDM0WkpRZzdKUjlBXzllYndySTRUbGRuTkE4cDdjRVBTU3p5WlVSWUNFQWZMX3NxUmFvOGdHNGQ4LXcxSlR1R1JHM1ZOR3gzTkxIUEpLMW1VZ05oQTFTODNHM1JXNmRZUmJwU0kyLWNiM2V1LU9zNFpwQUs?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "750ed25e078d4a94",
+  "seen": "2026-12-20T05:42:16Z",
+  "published": "2026-12-17T13:22:29Z",
+  "source": "Kitco (gold & silver)",
+  "title": "FTSE 100 extends gains after BoE holds rates at 4% - Kitco",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHFoMWxHV09mSWhhVGlVTXVPOFRobG92VjYya2l4VkxHMVdsUHFwOTZaVUpFT2M4MDlxRnE5U1ByQ3czbWdYcU9nZUNMVUh5RTZnbWhOYjc1bDZSU05oaTJ0VXQ3WGlMb3JRYVhhbnJLRXQxM2ZYbHI0cTRRdndTeVFOZjJ2Ql9iR3Q5QUU1SGFqMnVSb3VOYmFBOTFKQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0,
+   "gold": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": [],
+   "gold": []
+  },
+  "price_at": {
+   "silver": 38.68000030517578,
+   "silver_miners": 30.030000686645508,
+   "gold": 334.0199890136719
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "489c20973022b44e",
+  "seen": "2026-12-20T05:42:16Z",
+  "published": "2026-12-20T04:14:52Z",
+  "source": "Pound headlines",
+  "title": "Group O Shootout: Davenport West beats Sterling - OurQuadCities",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbjIydl9mY2ZsSVd3U3RZdU9HdHpFUEdBV1VJeTZ3S2V0R1lad3VxcjBubk96a3RTbF9sTThZTExubXZNMWZTMlNabDZRYU9VM0hnZVZhZWVWemRnYkUtUVdaWU9SOVU4WDI0eElJcEZNajRKaWxPZTVwV3RUQkF5ZE91cXZONTh5NVF3UkZMUGF2WXBYVVHSAZsBQVVfeXFMUDhQX2xnMjFUN2hrUktjYlpvSTN5SG5HazFSUmVBTERodVgwT0FMc01EY2ZpNGRpbWNraU5BU0VmcC1rUWJfZFNJVzNEUUhLR2Z2VjJOaW0xQVRST2cyVFRJdFdDTEJ3UkQtcHc2S2YyS3locmJYemtUbnJNLUZ0am95Mkx2OEpGQzg4RFpVWnlkaV8zOWRnd1RSMGc?oc=5",
+  "trust": 1,
+  "scores": {
+   "gbpeur": 1
+  },
+  "words": {
+   "gbpeur": [
+    "+beats"
+   ]
+  },
+  "price_at": {
+   "gbpeur": 1.1967999935150146
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "6e82cdca7fa584cd",
+  "seen": "2026-12-20T05:42:16Z",
+  "published": "2026-12-20T05:03:05Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 20, 2026 at 1am EST Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0lGQkd3Zm5ndG5Ca0pjelhlUmVXT0VlLVEyMUtMSWNwUzBfWkVvcWxTMDNIbVROS2tHcEppTkJkRWRhMEJPSGVMNWhlVmF0SGZuazUwOEZxcGFROGl0VHNWemp6RkVJeTBxeUEyU1FCNTJJY2RNLWdCNEZ0VjMxZHpNVEZJOHdDa1FiSDVlYXVSZF9ucFNYVTh2QTNpYjZzbnNIWjB6ZTFmWnhMZWdhVTBXeW9oQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1542.739990234375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "7ffe579ae365ad04",
+  "seen": "2026-12-20T05:42:16Z",
+  "published": "2026-12-20T05:03:05Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 1 AM EST on Dec 20, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnJDZGZIY0RDQWZ1Q0lVOGtYWG1IM2VTd0lOVFlZRjNfV1BTa0xrOWk3aVZEV1Q1OFZUY0c0Uy1DeFFFcWRvaWlucGRqbGRnMWx5VExrZEdFWXdDeFVib3pNY19FYlE2dnZEZG1kdUxsYkdvaS1VZi13T2xvd3BmZmNvYnlwRlBETFRMQjBhblRlMGJMaURfWHdfSFVCRWF4RUYyRF9STVY2bVhTelVn?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1542.739990234375
   },
   "price_after": {},
   "move_pct": {}

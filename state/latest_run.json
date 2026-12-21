@@ -1,5 +1,5 @@
 {
- "time": "2026-12-21T05:03:53Z",
+ "time": "2026-12-21T06:03:40Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 36.5,
+   "news_score_24h": 39.0,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 45,662.61 is below its 50-day average (59,581.91); 20-day change -23.3%",
+   "note": "price 45,704.91 is below its 50-day average (59,582.75); 20-day change -23.2%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 45662.6094,
+   "price": 45704.9102,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,507.91 is below its 50-day average (1,737.04); 20-day change -9.3%",
+   "note": "price 1,511.11 is below its 50-day average (1,737.10); 20-day change -9.1%",
    "news_score_24h": 1.0,
    "market_open": true,
-   "price": 1507.91,
+   "price": 1511.11,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.81 is below its 50-day average (43.69); 20-day change -2.4%",
+   "note": "price 42.88 is below its 50-day average (43.69); 20-day change -2.2%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 42.806,
+   "price": 42.88,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.27 is below its 50-day average (71.07); 20-day change -18.2%",
+   "note": "price 59.26 is below its 50-day average (71.06); 20-day change -18.2%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 59.27,
+   "price": 59.26,
    "currency": "USD"
   }
  ],
@@ -134,7 +134,7 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 49
+   "items": 50
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
@@ -157,8 +157,8 @@
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
+   "ok": true,
+   "items": 15
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -260,12 +260,12 @@
  "news_scores_24h": {
   "silver": -1.5,
   "silver_miners": -1.5,
-  "oil": 36.5,
+  "oil": 39.0,
   "nbg": 0.0,
   "motor_oil": -1.0,
   "jumbo": 0.0,
   "gold": 0.5,
-  "brent_crude": 36.5,
+  "brent_crude": 39.0,
   "eurusd": 1.5,
   "gbpeur": 0.0,
   "dollar_index": -1.0,
@@ -276,6 +276,6 @@
   "ltc": -1.0,
   "sol": -1.0
  },
- "eurusd": 1.068261981010437,
- "new_headlines": 21
+ "eurusd": 1.0686043500900269,
+ "new_headlines": 18
 }

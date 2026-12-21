@@ -8,7 +8,7 @@
    "cash": 51.890625,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-21T10:00:00Z",
+   "last_bar": "2026-12-21T12:00:00Z",
    "stopped_until": null,
    "round_trips": 4,
    "profit_eur": 2.5156249999999964,
@@ -42,17 +42,17 @@
      "cost": 0.0
     }
    ],
-   "last_price": 38.67300033569336
+   "last_price": 38.74399948120117
   },
   "eth": {
    "id": "eth",
    "name": "Ethereum",
    "ticker": "ETH-EUR",
    "start_cash": 100.0,
-   "cash": 76.412109375,
+   "cash": 50.94140625,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-21T10:00:00Z",
+   "last_bar": "2026-12-21T12:00:00Z",
    "stopped_until": null,
    "round_trips": 3,
    "profit_eur": 1.8828124999999964,
@@ -70,8 +70,8 @@
     {
      "buy": 1391.6009296417235,
      "sell": 1426.3909528827664,
-     "units": 0.0,
-     "cost": 0.0
+     "units": 0.018303166218462927,
+     "cost": 25.470703125
     },
     {
      "buy": 1356.8109064006806,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1398.260009765625
+   "last_price": 1390.1800537109375
   },
   "sol": {
    "id": "sol",
@@ -96,7 +96,7 @@
    "cash": 75.46875,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-21T10:00:00Z",
+   "last_bar": "2026-12-21T12:00:00Z",
    "stopped_until": null,
    "round_trips": 1,
    "profit_eur": 0.625,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 54.099998474121094
+   "last_price": 53.95000076293945
   }
  },
  "trades": [
@@ -384,6 +384,15 @@
    "units": 0.46280327,
    "value_eur": 25.16,
    "note": "rung 1 bought the dip"
+  },
+  {
+   "time": "2026-12-21T11:00:00Z",
+   "coin": "eth",
+   "side": "BUY",
+   "price": 1391.60093,
+   "units": 0.01830317,
+   "value_eur": 25.47,
+   "note": "rung 2 bought the dip"
   }
  ],
  "equity": [
@@ -1178,7 +1187,13 @@
    "value": 303.01,
    "hold_value": 321.91,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-21T13:08:52Z",
+   "value": 302.86,
+   "hold_value": 321.17,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-21T11:54:25Z"
+ "last_run": "2026-12-21T13:08:52Z"
 }

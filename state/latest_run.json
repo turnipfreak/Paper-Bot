@@ -1,105 +1,105 @@
 {
- "time": "2026-12-21T10:05:13Z",
+ "time": "2026-12-21T10:58:27Z",
  "status": "Trading normally.",
  "decisions": [
   {
    "asset": "silver",
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
-   "note": "price 38.77 is below its 50-day average (44.35); 20-day change +3.1%",
+   "note": "price 38.81 is below its 50-day average (44.35); 20-day change +3.2%",
    "news_score_24h": -2.5,
    "market_open": true,
-   "price": 38.77,
+   "price": 38.81,
    "currency": "USD"
   },
   {
    "asset": "silver_miners",
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
-   "note": "price 30.08 is below its 50-day average (31.12); 20-day change +16.2%",
+   "note": "price 30.03 is below its 50-day average (31.12); 20-day change +16.0%",
    "news_score_24h": -0.5,
    "market_open": true,
-   "price": 30.08,
+   "price": 30.035,
    "currency": "EUR"
   },
   {
    "asset": "oil",
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
-   "note": "market closed - price 88.20 is below its 50-day average (90.46); 20-day change +4.4%",
+   "note": "price 88.28 is below its 50-day average (90.46); 20-day change +4.5%",
    "news_score_24h": 52.0,
-   "market_open": false,
-   "price": 88.2,
+   "market_open": true,
+   "price": 88.28,
    "currency": "EUR"
   },
   {
    "asset": "nbg",
    "name": "National Bank of Greece",
    "action": "WAIT",
-   "note": "price 15.50 is below its 50-day average (16.20); 20-day change -5.6%",
+   "note": "price 15.47 is below its 50-day average (16.20); 20-day change -5.8%",
    "news_score_24h": 1.5,
    "market_open": true,
-   "price": 15.5,
+   "price": 15.47,
    "currency": "EUR"
   },
   {
    "asset": "motor_oil",
    "name": "Motor Oil Hellas",
    "action": "WAIT",
-   "note": "price 52.90 is below its 50-day average (60.05); 20-day change -8.3%",
-   "news_score_24h": 0.0,
+   "note": "price 53.20 is below its 50-day average (60.06); 20-day change -7.8%",
+   "news_score_24h": -2.0,
    "market_open": true,
-   "price": 52.9,
+   "price": 53.2,
    "currency": "EUR"
   },
   {
    "asset": "jumbo",
    "name": "Jumbo",
    "action": "HOLD",
-   "note": "price 27.44 is above its 50-day average (26.75); 20-day change +1.3%",
+   "note": "price 27.52 is above its 50-day average (26.75); 20-day change +1.5%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 27.44,
+   "price": 27.52,
    "currency": "EUR"
   },
   {
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 45,286.32 is below its 50-day average (58,937.54); 20-day change -24.0%",
-   "news_score_24h": -6.0,
+   "note": "price 45,109.74 is below its 50-day average (58,934.01); 20-day change -24.3%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 45286.3203,
+   "price": 45109.7383,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,495.14 is below its 50-day average (1,722.12); 20-day change -10.0%",
-   "news_score_24h": 2.0,
+   "note": "price 1,491.50 is below its 50-day average (1,722.05); 20-day change -10.2%",
+   "news_score_24h": 1.0,
    "market_open": true,
-   "price": 1495.14,
+   "price": 1491.5,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.54 is below its 50-day average (43.42); 20-day change -3.0%",
+   "note": "price 41.39 is below its 50-day average (43.42); 20-day change -3.3%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 41.545,
+   "price": 41.392,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 58.01 is below its 50-day average (70.34); 20-day change -19.9%",
+   "note": "price 57.86 is below its 50-day average (70.34); 20-day change -20.1%",
    "news_score_24h": -2.0,
    "market_open": true,
-   "price": 58.01,
+   "price": 57.86,
    "currency": "USD"
   }
  ],
@@ -145,8 +145,8 @@
    "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.itmtrading.com', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
    "ok": true,
@@ -262,7 +262,7 @@
   "silver_miners": -0.5,
   "oil": 52.0,
   "nbg": 1.5,
-  "motor_oil": 0.0,
+  "motor_oil": -2.0,
   "jumbo": 0.0,
   "gold": -1.5,
   "brent_crude": 52.0,
@@ -271,11 +271,11 @@
   "dollar_index": -2.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -6.0,
-  "eth": 2.0,
+  "btc": -7.0,
+  "eth": 1.0,
   "ltc": -1.0,
   "sol": -2.0
  },
- "eurusd": 1.0695186853408813,
- "new_headlines": 29
+ "eurusd": 1.0711225271224976,
+ "new_headlines": 42
 }

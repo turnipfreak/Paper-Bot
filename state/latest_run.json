@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T02:57:44Z",
+ "time": "2026-12-22T03:56:07Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.20 is below its 50-day average (44.34); 20-day change +1.6%",
-   "news_score_24h": -3.0,
+   "news_score_24h": -2.0,
    "market_open": false,
    "price": 38.2,
    "currency": "USD"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 44.0,
+   "news_score_24h": 41.0,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 45,408.17 is below its 50-day average (58,939.98); 20-day change -23.8%",
-   "news_score_24h": -11.0,
+   "note": "price 45,777.83 is below its 50-day average (58,947.37); 20-day change -23.2%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 45408.1719,
+   "price": 45777.8281,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,500.72 is below its 50-day average (1,722.24); 20-day change -9.7%",
-   "news_score_24h": 0.0,
+   "note": "price 1,506.29 is below its 50-day average (1,722.35); 20-day change -9.3%",
+   "news_score_24h": 2.0,
    "market_open": true,
-   "price": 1500.72,
+   "price": 1506.29,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.99 is below its 50-day average (43.43); 20-day change -1.9%",
-   "news_score_24h": -6.0,
+   "note": "price 41.85 is below its 50-day average (43.43); 20-day change -2.3%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 41.988,
+   "price": 41.845,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.79 is below its 50-day average (70.34); 20-day change -20.2%",
-   "news_score_24h": -6.0,
+   "note": "price 58.02 is below its 50-day average (70.34); 20-day change -19.9%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 57.79,
+   "price": 58.02,
    "currency": "USD"
   }
  ],
@@ -149,16 +149,16 @@
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -225,8 +225,8 @@
    "items": 30
   },
   "Decrypt": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
+   "ok": true,
+   "items": 35
   },
   "The Block (via Google News)": {
    "ok": true,
@@ -254,28 +254,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 38
+   "items": 37
   }
  },
  "news_scores_24h": {
-  "silver": -3.0,
+  "silver": -2.0,
   "silver_miners": 0.5,
-  "oil": 44.0,
+  "oil": 41.0,
   "nbg": 3.0,
   "motor_oil": -2.5,
   "jumbo": 0.5,
-  "gold": -2.5,
-  "brent_crude": 44.0,
-  "eurusd": -1.0,
+  "gold": -1.5,
+  "brent_crude": 41.0,
+  "eurusd": 0.0,
   "gbpeur": -1.0,
-  "dollar_index": -5.5,
+  "dollar_index": -4.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -11.0,
-  "eth": 0.0,
-  "ltc": -6.0,
-  "sol": -6.0
+  "btc": -10.0,
+  "eth": 2.0,
+  "ltc": -5.0,
+  "sol": -5.0
  },
  "eurusd": 1.0689470767974854,
- "new_headlines": 10
+ "new_headlines": 11
 }

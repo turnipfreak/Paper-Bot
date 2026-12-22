@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T02:08:22Z",
+ "time": "2026-12-22T02:57:44Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 44,997.53 is below its 50-day average (58,931.76); 20-day change -24.5%",
+   "note": "price 45,408.17 is below its 50-day average (58,939.98); 20-day change -23.8%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 44997.5312,
+   "price": 45408.1719,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,484.85 is below its 50-day average (1,721.92); 20-day change -10.6%",
+   "note": "price 1,500.72 is below its 50-day average (1,722.24); 20-day change -9.7%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 1484.85,
+   "price": 1500.72,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.87 is below its 50-day average (43.43); 20-day change -2.2%",
+   "note": "price 41.99 is below its 50-day average (43.43); 20-day change -1.9%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 41.871,
+   "price": 41.988,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.49 is below its 50-day average (70.33); 20-day change -20.6%",
-   "news_score_24h": -7.0,
+   "note": "price 57.79 is below its 50-day average (70.34); 20-day change -20.2%",
+   "news_score_24h": -6.0,
    "market_open": true,
-   "price": 57.49,
+   "price": 57.79,
    "currency": "USD"
   }
  ],
@@ -225,8 +225,8 @@
    "items": 30
   },
   "Decrypt": {
-   "ok": true,
-   "items": 35
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
   },
   "The Block (via Google News)": {
    "ok": true,
@@ -266,16 +266,16 @@
   "jumbo": 0.5,
   "gold": -2.5,
   "brent_crude": 44.0,
-  "eurusd": 0.5,
+  "eurusd": -1.0,
   "gbpeur": -1.0,
-  "dollar_index": -7.0,
+  "dollar_index": -5.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -11.0,
   "eth": 0.0,
   "ltc": -6.0,
-  "sol": -7.0
+  "sol": -6.0
  },
- "eurusd": 1.0691757202148438,
- "new_headlines": 16
+ "eurusd": 1.0689470767974854,
+ "new_headlines": 10
 }

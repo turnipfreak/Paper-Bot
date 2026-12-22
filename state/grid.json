@@ -5,13 +5,13 @@
    "name": "Litecoin",
    "ticker": "LTC-EUR",
    "start_cash": 100.0,
-   "cash": 51.890625,
+   "cash": 77.8359375,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-22T19:00:00Z",
+   "last_bar": "2026-12-22T20:00:00Z",
    "stopped_until": null,
-   "round_trips": 4,
-   "profit_eur": 2.5156249999999964,
+   "round_trips": 5,
+   "profit_eur": 3.148437499999993,
    "stops": 0,
    "fees_eur": 0.0,
    "centre": 41.292999267578125,
@@ -26,8 +26,8 @@
     {
      "buy": 39.25415742874145,
      "sell": 40.23551136445998,
-     "units": 0.6448361564236881,
-     "cost": 25.3125
+     "units": 0.0,
+     "cost": 0.0
     },
     {
      "buy": 38.27280349302291,
@@ -42,20 +42,20 @@
      "cost": 0.0
     }
    ],
-   "last_price": 40.38199996948242
+   "last_price": 40.53200149536133
   },
   "eth": {
    "id": "eth",
    "name": "Ethereum",
    "ticker": "ETH-EUR",
    "start_cash": 100.0,
-   "cash": 25.470703125,
+   "cash": 51.578173828125,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-22T19:00:00Z",
+   "last_bar": "2026-12-22T20:00:00Z",
    "stopped_until": null,
-   "round_trips": 3,
-   "profit_eur": 1.8828124999999964,
+   "round_trips": 4,
+   "profit_eur": 2.5195800781249957,
    "stops": 0,
    "fees_eur": 0.0,
    "centre": 1463.8800048828125,
@@ -76,8 +76,8 @@
     {
      "buy": 1356.8109064006806,
      "sell": 1390.7311790606975,
-     "units": 0.01877247817278249,
-     "cost": 25.470703125
+     "units": 0.0,
+     "cost": 0.0
     },
     {
      "buy": 1322.8906337406634,
@@ -86,20 +86,20 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1418.1300048828125
+   "last_price": 1441.4599609375
   },
   "sol": {
    "id": "sol",
    "name": "Solana",
    "ticker": "SOL-EUR",
    "start_cash": 100.0,
-   "cash": 50.3125,
+   "cash": 101.8828125,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-22T19:00:00Z",
+   "last_bar": "2026-12-22T20:00:00Z",
    "stopped_until": null,
-   "round_trips": 1,
-   "profit_eur": 0.625,
+   "round_trips": 3,
+   "profit_eur": 1.882812499999993,
    "stops": 0,
    "fees_eur": 0.0,
    "centre": 55.75,
@@ -108,14 +108,14 @@
     {
      "buy": 54.356249999999996,
      "sell": 55.71515624999999,
-     "units": 0.4628032654938485,
-     "cost": 25.15625
+     "units": 0.0,
+     "cost": 0.0
     },
     {
      "buy": 52.99734375,
      "sell": 54.322277343749995,
-     "units": 0.4746700158911266,
-     "cost": 25.15625
+     "units": 0.0,
+     "cost": 0.0
     },
     {
      "buy": 51.672410156249995,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 55.7400016784668
+   "last_price": 56.779998779296875
   }
  },
  "trades": [
@@ -411,6 +411,46 @@
    "units": 0.47467002,
    "value_eur": 25.16,
    "note": "rung 2 bought the dip"
+  },
+  {
+   "time": "2026-12-22T20:00:00Z",
+   "coin": "ltc",
+   "side": "SELL",
+   "price": 40.235511,
+   "units": 0.64483616,
+   "value_eur": 25.95,
+   "pnl_eur": 0.63,
+   "note": "rung 2 sold one step up"
+  },
+  {
+   "time": "2026-12-22T20:00:00Z",
+   "coin": "eth",
+   "side": "SELL",
+   "price": 1390.731179,
+   "units": 0.01877248,
+   "value_eur": 26.11,
+   "pnl_eur": 0.64,
+   "note": "rung 3 sold one step up"
+  },
+  {
+   "time": "2026-12-22T20:00:00Z",
+   "coin": "sol",
+   "side": "SELL",
+   "price": 55.715156,
+   "units": 0.46280327,
+   "value_eur": 25.79,
+   "pnl_eur": 0.63,
+   "note": "rung 1 sold one step up"
+  },
+  {
+   "time": "2026-12-22T20:00:00Z",
+   "coin": "sol",
+   "side": "SELL",
+   "price": 54.322277,
+   "units": 0.47467002,
+   "value_eur": 25.79,
+   "pnl_eur": 0.63,
+   "note": "rung 2 sold one step up"
   }
  ],
  "equity": [
@@ -1403,7 +1443,13 @@
    "value": 309.24,
    "hold_value": 331.39,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-22T21:45:59Z",
+   "value": 308.89,
+   "hold_value": 335.68,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-22T20:53:19Z"
+ "last_run": "2026-12-22T21:45:59Z"
 }

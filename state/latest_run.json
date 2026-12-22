@@ -1,5 +1,5 @@
 {
- "time": "2026-12-21T23:43:11Z",
+ "time": "2026-12-22T01:06:26Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.48 is below its 50-day average (90.47); 20-day change +4.8%",
-   "news_score_24h": 59.0,
+   "news_score_24h": 51.0,
    "market_open": false,
    "price": 88.48,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 52.85 is below its 50-day average (60.05); 20-day change -8.4%",
-   "news_score_24h": -3.5,
+   "news_score_24h": -1.5,
    "market_open": false,
    "price": 52.85,
    "currency": "EUR"
@@ -66,51 +66,51 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 44,926.95 is below its 50-day average (58,930.35); 20-day change -24.6%",
-   "news_score_24h": -10.0,
+   "note": "price 44,802.00 is below its 50-day average (58,927.85); 20-day change -24.9%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 44926.9492,
+   "price": 44802.0,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,483.09 is below its 50-day average (1,721.88); 20-day change -10.7%",
-   "news_score_24h": 1.0,
+   "note": "price 1,478.40 is below its 50-day average (1,721.79); 20-day change -11.0%",
+   "news_score_24h": 0.0,
    "market_open": true,
-   "price": 1483.09,
+   "price": 1478.4,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.64 is below its 50-day average (43.42); 20-day change -2.7%",
+   "note": "price 41.55 is below its 50-day average (43.42); 20-day change -2.9%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 41.64,
+   "price": 41.55,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.87 is below its 50-day average (70.34); 20-day change -20.1%",
-   "news_score_24h": -6.0,
+   "note": "price 57.62 is below its 50-day average (70.33); 20-day change -20.4%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 57.87,
+   "price": 57.62,
    "currency": "USD"
   }
  ],
  "feeds": {
   "Kitco (gold & silver)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:kitco.com+silver+OR+gold&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "Silver market headlines": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=silver+price&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -121,28 +121,28 @@
    "items": 15
   },
   "Oil & Hormuz headlines": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=brent+crude+OR+hormuz+OR+opec&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "National Bank of Greece news": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22National+Bank+of+Greece%22&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "Motor Oil Hellas news": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Motor+Oil+Hellas%22&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "Jumbo news": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Jumbo+Greece+retailer+OR+%22Jumbo+SA%22&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "Greek economy (Athens stock exchange)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Athens+stock+exchange%22+OR+%22Greek+banks%22&hl=en-GB&gl=GB&ce"
+   "ok": true,
+   "items": 50
   },
   "Trends Journal (site, via Google News)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:trendsjournal.com&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
    "ok": true,
@@ -153,72 +153,72 @@
    "items": 15
   },
   "Francis Hunt interviews (via Google News)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Francis+Hunt%22+gold+OR+silver+OR+%22market+sniper%22&hl=en-GB&"
+   "ok": true,
+   "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": true,
    "items": 15
   },
   "Predictive History (Substack)": {
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
   },
   "Shipping attacks & UKMTO alerts": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=UKMTO+OR+JMIC+OR+%22tanker+attacked%22+OR+%22vessel+struck%22&hl=e"
+   "ok": true,
+   "items": 50
   },
   "US oil stockpile reports (EIA)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=EIA+crude+inventories+OR+%22crude+stocks%22&hl=en-GB&gl=GB&ceid=GB"
+   "ok": true,
+   "items": 50
   },
   "European Central Bank (official)": {
    "ok": true,
    "items": 15
   },
   "eKathimerini business (Greek paper, English)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ekathimerini.com+economy+OR+banks+OR+business&hl=en-GB&gl=GB&"
+   "ok": true,
+   "items": 50
   },
   "Greek News Agenda (economy)": {
    "ok": true,
    "items": 10
   },
   "Dollar & euro headlines": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22dollar+index%22+OR+%22euro+dollar%22+OR+EUR%2FUSD+OR+forex&hl=e"
+   "ok": true,
+   "items": 50
   },
   "Pound headlines": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=sterling+OR+%22pound+euro%22+OR+GBP%2FEUR&hl=en-GB&gl=GB&ceid=GB:e"
+   "ok": true,
+   "items": 50
   },
   "Reuters": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:reuters.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+"
+   "ok": true,
+   "items": 50
   },
   "Bloomberg": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:bloomberg.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greec"
+   "ok": true,
+   "items": 50
   },
   "Financial Times": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ft.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+OR+gr"
+   "ok": true,
+   "items": 50
   },
   "World Bank": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:worldbank.org+commodity+OR+commodities+OR+oil+OR+metals+OR+go"
+   "ok": true,
+   "items": 50
   },
   "Ground News": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:ground.news+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+greece+"
+   "ok": true,
+   "items": 50
   },
   "TradingView (euro & dollar news)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:tradingview.com/news+EUR%2FUSD+OR+EURUSD+OR+%22euro%22+OR+%22"
+   "ok": true,
+   "items": 50
   },
   "CoinDesk (via Google News - the direct feed blocks GitHub)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:coindesk.com+bitcoin+OR+ethereum+OR+litecoin+OR+solana+OR+cry"
+   "ok": true,
+   "items": 50
   },
   "Cointelegraph": {
    "ok": true,
@@ -229,53 +229,53 @@
    "items": 35
   },
   "The Block (via Google News)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:theblock.co+bitcoin+OR+ethereum+OR+litecoin+OR+solana&hl=en-G"
+   "ok": true,
+   "items": 50
   },
   "Litecoin news": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=litecoin+OR+%22LTC+price%22&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "Ethereum news": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ethereum+OR+%22ETH+price%22+OR+%22ether+price%22&hl=en-GB&gl=GB&ce"
+   "ok": true,
+   "items": 50
   },
   "RISK - crypto hacks & exploits": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=crypto+hack+OR+exploit+OR+%22exchange+hacked%22+OR+%22rug+pull%22+"
+   "ok": true,
+   "items": 50
   },
   "RISK - Rekt News (hack reports, via Google News)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site:rekt.news&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=crypto+SEC+OR+MiCA+OR+ESMA+OR+FCA+OR+%22crypto+ban%22+OR+%22crypto"
+   "ok": true,
+   "items": 50
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22bitcoin+ETF%22+outflows+OR+inflows+OR+st"
+   "ok": true,
+   "items": 38
   }
  },
  "news_scores_24h": {
   "silver": -3.0,
   "silver_miners": 0.5,
-  "oil": 59.0,
+  "oil": 51.0,
   "nbg": 2.0,
-  "motor_oil": -3.5,
+  "motor_oil": -1.5,
   "jumbo": 0.5,
   "gold": -2.5,
-  "brent_crude": 59.0,
+  "brent_crude": 51.0,
   "eurusd": -0.5,
   "gbpeur": -1.0,
   "dollar_index": -7.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -10.0,
-  "eth": 1.0,
+  "btc": -11.0,
+  "eth": 0.0,
   "ltc": -6.0,
-  "sol": -6.0
+  "sol": -7.0
  },
- "eurusd": 1.0706638097763062,
- "new_headlines": 2
+ "eurusd": 1.0698620080947876,
+ "new_headlines": 27
 }

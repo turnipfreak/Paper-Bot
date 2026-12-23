@@ -121,5 +121,21 @@
    "Oil prices rise as Middle East shipping risks dent supply optimism - Reuters",
    "LNG tanker struck by unknown projectile off UAE\u2019s Khor Fakkan, UKMTO says - Arab News"
   ]
+ },
+ {
+  "time": "2026-12-23T09:56:19Z",
+  "asset": "oil",
+  "side": "SELL",
+  "units": 17.308171,
+  "price_eur": 89.44,
+  "value_eur": 1548.04,
+  "fee_eur": 3.1,
+  "pnl_eur": -57.01,
+  "reason": "trend turned down: price 89.44 is below its 50-day average (90.42); 20-day change +7.3%",
+  "headlines": [
+   "Malaysia\u2019s Palm Oil Glut Squeezes Growers as Mills Cut Buying - Bloomberg",
+   "Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast - Bloomberg",
+   "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks - Bloomberg"
+  ]
  }
 ]

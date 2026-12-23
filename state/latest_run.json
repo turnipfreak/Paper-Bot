@@ -1,105 +1,105 @@
 {
- "time": "2026-12-23T11:50:11Z",
+ "time": "2026-12-23T13:03:42Z",
  "status": "Trading normally.",
  "decisions": [
   {
    "asset": "silver",
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
-   "note": "price 37.63 is below its 50-day average (43.98); 20-day change -5.4%",
-   "news_score_24h": -4.0,
+   "note": "price 37.52 is below its 50-day average (43.98); 20-day change -5.7%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 37.63,
+   "price": 37.52,
    "currency": "USD"
   },
   {
    "asset": "silver_miners",
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
-   "note": "price 30.03 is below its 50-day average (30.99); 20-day change +9.0%",
-   "news_score_24h": -4.0,
+   "note": "price 30.06 is below its 50-day average (30.99); 20-day change +9.1%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 30.03,
+   "price": 30.055,
    "currency": "EUR"
   },
   {
    "asset": "oil",
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
-   "note": "market closed - price 89.16 is below its 50-day average (90.42); 20-day change +7.0%",
+   "note": "price 89.80 is below its 50-day average (90.43); 20-day change +7.7%",
    "news_score_24h": 54.5,
-   "market_open": false,
-   "price": 89.16,
+   "market_open": true,
+   "price": 89.8,
    "currency": "EUR"
   },
   {
    "asset": "nbg",
    "name": "National Bank of Greece",
    "action": "WAIT",
-   "note": "price 15.21 is below its 50-day average (16.18); 20-day change -2.0%",
+   "note": "price 15.31 is below its 50-day average (16.18); 20-day change -1.3%",
    "news_score_24h": -1.5,
    "market_open": true,
-   "price": 15.21,
+   "price": 15.31,
    "currency": "EUR"
   },
   {
    "asset": "motor_oil",
    "name": "Motor Oil Hellas",
    "action": "WAIT",
-   "note": "price 51.80 is below its 50-day average (59.48); 20-day change -6.5%",
+   "note": "price 51.00 is below its 50-day average (59.46); 20-day change -7.9%",
    "news_score_24h": 16.0,
    "market_open": true,
-   "price": 51.8,
+   "price": 51.0,
    "currency": "EUR"
   },
   {
    "asset": "jumbo",
    "name": "Jumbo",
    "action": "HOLD",
-   "note": "price 27.82 is above its 50-day average (26.91); 20-day change +6.3%",
+   "note": "price 27.90 is above its 50-day average (26.91); 20-day change +6.6%",
    "news_score_24h": -0.5,
    "market_open": true,
-   "price": 27.82,
+   "price": 27.9,
    "currency": "EUR"
   },
   {
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,165.94 is below its 50-day average (57,754.04); 20-day change -10.6%",
+   "note": "price 47,215.70 is below its 50-day average (57,755.04); 20-day change -10.5%",
    "news_score_24h": -5.5,
    "market_open": true,
-   "price": 47165.9414,
+   "price": 47215.6992,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,516.63 is below its 50-day average (1,692.74); 20-day change -5.9%",
-   "news_score_24h": 3.0,
+   "note": "price 1,521.60 is below its 50-day average (1,692.84); 20-day change -5.5%",
+   "news_score_24h": 0.0,
    "market_open": true,
-   "price": 1516.63,
+   "price": 1521.6,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.86 is below its 50-day average (42.95); 20-day change +4.2%",
+   "note": "price 41.83 is below its 50-day average (42.95); 20-day change +4.1%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 41.86,
+   "price": 41.832,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.03 is below its 50-day average (69.03); 20-day change -14.2%",
+   "note": "price 59.07 is below its 50-day average (69.03); 20-day change -14.1%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 59.03,
+   "price": 59.07,
    "currency": "USD"
   }
  ],
@@ -154,7 +154,7 @@
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 10
+   "items": 9
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": true,
@@ -258,8 +258,8 @@
   }
  },
  "news_scores_24h": {
-  "silver": -4.0,
-  "silver_miners": -4.0,
+  "silver": -5.0,
+  "silver_miners": -5.0,
   "oil": 54.5,
   "nbg": -1.5,
   "motor_oil": 16.0,
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -5.5,
-  "eth": 3.0,
+  "eth": 0.0,
   "ltc": -7.0,
   "sol": -7.0
  },
- "eurusd": 1.068376064300537,
- "new_headlines": 28
+ "eurusd": 1.0681477785110474,
+ "new_headlines": 43
 }

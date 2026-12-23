@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T23:43:43Z",
+ "time": "2026-12-23T01:09:37Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "HOLD",
    "note": "market closed - price 91.59 is above its 50-day average (90.53); 20-day change +8.4%",
-   "news_score_24h": 52.5,
+   "news_score_24h": 58.0,
    "market_open": false,
    "price": 91.59,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 53.55 is below its 50-day average (59.80); 20-day change -4.5%",
-   "news_score_24h": 13.5,
+   "news_score_24h": 17.0,
    "market_open": false,
    "price": 53.55,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,890.08 is below its 50-day average (58,355.75); 20-day change -18.6%",
-   "news_score_24h": -6.0,
+   "note": "price 47,364.89 is below its 50-day average (58,345.25); 20-day change -19.5%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 47890.0781,
+   "price": 47364.8906,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,544.79 is below its 50-day average (1,707.85); 20-day change -6.1%",
-   "news_score_24h": 7.0,
+   "note": "price 1,523.15 is below its 50-day average (1,707.42); 20-day change -7.4%",
+   "news_score_24h": 6.0,
    "market_open": true,
-   "price": 1544.79,
+   "price": 1523.15,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.89 is below its 50-day average (43.21); 20-day change +3.0%",
-   "news_score_24h": -6.0,
+   "note": "price 41.88 is below its 50-day average (43.19); 20-day change +0.6%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 42.89,
+   "price": 41.883,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.41 is below its 50-day average (69.71); 20-day change -14.2%",
-   "news_score_24h": -6.0,
+   "note": "price 59.13 is below its 50-day average (69.69); 20-day change -16.1%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 60.41,
+   "price": 59.13,
    "currency": "USD"
   }
  ],
@@ -260,22 +260,22 @@
  "news_scores_24h": {
   "silver": -4.0,
   "silver_miners": -6.0,
-  "oil": 52.5,
+  "oil": 58.0,
   "nbg": -1.0,
-  "motor_oil": 13.5,
+  "motor_oil": 17.0,
   "jumbo": 0.0,
   "gold": 1.0,
-  "brent_crude": 52.5,
+  "brent_crude": 58.0,
   "eurusd": 2.0,
   "gbpeur": -3.0,
   "dollar_index": 6.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -6.0,
-  "eth": 7.0,
-  "ltc": -6.0,
-  "sol": -6.0
+  "btc": -7.0,
+  "eth": 6.0,
+  "ltc": -7.0,
+  "sol": -7.0
  },
- "eurusd": 1.0706638097763062,
- "new_headlines": 10
+ "eurusd": 1.0700910091400146,
+ "new_headlines": 29
 }

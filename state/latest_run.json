@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T02:55:47Z",
+ "time": "2026-12-23T03:56:46Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "HOLD",
    "note": "market closed - price 91.59 is above its 50-day average (90.53); 20-day change +8.4%",
-   "news_score_24h": 56.0,
+   "news_score_24h": 59.5,
    "market_open": false,
    "price": 91.59,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,122.48 is below its 50-day average (58,340.40); 20-day change -20.0%",
+   "note": "price 46,970.65 is below its 50-day average (58,337.37); 20-day change -20.2%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 47122.4805,
+   "price": 46970.6484,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,519.71 is below its 50-day average (1,707.35); 20-day change -7.6%",
-   "news_score_24h": 6.0,
+   "note": "price 1,515.90 is below its 50-day average (1,707.28); 20-day change -7.8%",
+   "news_score_24h": 7.0,
    "market_open": true,
-   "price": 1519.71,
+   "price": 1515.9,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.73 is below its 50-day average (43.19); 20-day change +0.2%",
+   "note": "price 41.38 is below its 50-day average (43.18); 20-day change -0.6%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 41.728,
+   "price": 41.382,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 58.66 is below its 50-day average (69.68); 20-day change -16.7%",
+   "note": "price 58.30 is below its 50-day average (69.67); 20-day change -17.2%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 58.66,
+   "price": 58.3,
    "currency": "USD"
   }
  ],
@@ -149,16 +149,16 @@
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -225,8 +225,8 @@
    "items": 30
   },
   "Decrypt": {
-   "ok": true,
-   "items": 35
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
   },
   "The Block (via Google News)": {
    "ok": true,
@@ -260,22 +260,22 @@
  "news_scores_24h": {
   "silver": -4.0,
   "silver_miners": -6.0,
-  "oil": 56.0,
+  "oil": 59.5,
   "nbg": -1.0,
   "motor_oil": 17.0,
   "jumbo": 0.0,
   "gold": 1.0,
-  "brent_crude": 56.0,
+  "brent_crude": 59.5,
   "eurusd": 2.0,
   "gbpeur": -3.0,
   "dollar_index": 6.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -7.0,
-  "eth": 6.0,
+  "eth": 7.0,
   "ltc": -7.0,
   "sol": -7.0
  },
  "eurusd": 1.069290041923523,
- "new_headlines": 11
+ "new_headlines": 12
 }

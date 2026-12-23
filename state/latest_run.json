@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T17:52:22Z",
+ "time": "2026-12-23T18:57:38Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 89.26 is below its 50-day average (90.42); 20-day change +7.1%",
-   "news_score_24h": 42.5,
+   "news_score_24h": 40.5,
    "market_open": false,
    "price": 89.26,
    "currency": "EUR"
@@ -37,7 +37,7 @@
    "name": "National Bank of Greece",
    "action": "WAIT",
    "note": "market closed - price 15.39 is below its 50-day average (16.18); 20-day change -0.8%",
-   "news_score_24h": 0.5,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 15.385,
    "currency": "EUR"
@@ -57,7 +57,7 @@
    "name": "Jumbo",
    "action": "HOLD",
    "note": "market closed - price 27.96 is above its 50-day average (26.91); 20-day change +6.8%",
-   "news_score_24h": 0.5,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 27.96,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,022.79 is below its 50-day average (57,751.18); 20-day change -10.9%",
-   "news_score_24h": -4.5,
+   "note": "price 46,882.31 is below its 50-day average (57,748.37); 20-day change -11.1%",
+   "news_score_24h": -5.5,
    "market_open": true,
-   "price": 47022.7891,
+   "price": 46882.3086,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,513.89 is below its 50-day average (1,692.68); 20-day change -6.0%",
-   "news_score_24h": 0.0,
+   "note": "price 1,510.59 is below its 50-day average (1,692.61); 20-day change -6.2%",
+   "news_score_24h": -1.0,
    "market_open": true,
-   "price": 1513.89,
+   "price": 1510.59,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.37 is below its 50-day average (42.96); 20-day change +5.5%",
-   "news_score_24h": -6.0,
+   "note": "price 42.78 is below its 50-day average (42.97); 20-day change +6.5%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 42.366,
+   "price": 42.783,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.06 is below its 50-day average (69.03); 20-day change -14.2%",
-   "news_score_24h": -6.0,
+   "note": "price 59.51 is below its 50-day average (69.04); 20-day change -13.5%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 59.06,
+   "price": 59.51,
    "currency": "USD"
   }
  ],
@@ -154,15 +154,15 @@
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 10
+   "items": 9
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": true,
    "items": 15
   },
   "Predictive History (Substack)": {
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -260,22 +260,22 @@
  "news_scores_24h": {
   "silver": -6.0,
   "silver_miners": -6.0,
-  "oil": 42.5,
-  "nbg": 0.5,
+  "oil": 40.5,
+  "nbg": 0.0,
   "motor_oil": 10.0,
-  "jumbo": 0.5,
-  "gold": 0.0,
-  "brent_crude": 42.5,
+  "jumbo": 0.0,
+  "gold": -1.5,
+  "brent_crude": 40.5,
   "eurusd": -1.0,
   "gbpeur": -1.0,
   "dollar_index": 3.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -4.5,
-  "eth": 0.0,
-  "ltc": -6.0,
-  "sol": -6.0
+  "btc": -5.5,
+  "eth": -1.0,
+  "ltc": -7.0,
+  "sol": -7.0
  },
- "eurusd": 1.0680338144302368,
- "new_headlines": 35
+ "eurusd": 1.0678056478500366,
+ "new_headlines": 27
 }

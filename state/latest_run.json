@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T01:09:37Z",
+ "time": "2026-12-23T02:07:21Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "HOLD",
    "note": "market closed - price 91.59 is above its 50-day average (90.53); 20-day change +8.4%",
-   "news_score_24h": 58.0,
+   "news_score_24h": 56.0,
    "market_open": false,
    "price": 91.59,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,364.89 is below its 50-day average (58,345.25); 20-day change -19.5%",
+   "note": "price 46,815.35 is below its 50-day average (58,334.26); 20-day change -20.5%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 47364.8906,
+   "price": 46815.3516,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,523.15 is below its 50-day average (1,707.42); 20-day change -7.4%",
+   "note": "price 1,508.91 is below its 50-day average (1,707.14); 20-day change -8.3%",
    "news_score_24h": 6.0,
    "market_open": true,
-   "price": 1523.15,
+   "price": 1508.91,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.88 is below its 50-day average (43.19); 20-day change +0.6%",
+   "note": "price 41.37 is below its 50-day average (43.18); 20-day change -0.6%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 41.883,
+   "price": 41.368,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.13 is below its 50-day average (69.69); 20-day change -16.1%",
+   "note": "price 58.27 is below its 50-day average (69.67); 20-day change -17.3%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 59.13,
+   "price": 58.27,
    "currency": "USD"
   }
  ],
@@ -260,12 +260,12 @@
  "news_scores_24h": {
   "silver": -4.0,
   "silver_miners": -6.0,
-  "oil": 58.0,
+  "oil": 56.0,
   "nbg": -1.0,
   "motor_oil": 17.0,
   "jumbo": 0.0,
   "gold": 1.0,
-  "brent_crude": 58.0,
+  "brent_crude": 56.0,
   "eurusd": 2.0,
   "gbpeur": -3.0,
   "dollar_index": 6.0,
@@ -276,6 +276,6 @@
   "ltc": -7.0,
   "sol": -7.0
  },
- "eurusd": 1.0700910091400146,
- "new_headlines": 29
+ "eurusd": 1.06963312625885,
+ "new_headlines": 14
 }

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T21:44:46Z",
+ "time": "2026-12-24T22:49:45Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.49 is below its 50-day average (43.67); 20-day change +3.5%",
-   "news_score_24h": 3.0,
+   "news_score_24h": 2.0,
    "market_open": false,
    "price": 38.495,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 29.94 is below its 50-day average (30.88); 20-day change +13.5%",
-   "news_score_24h": 3.0,
+   "news_score_24h": 2.0,
    "market_open": false,
    "price": 29.94,
    "currency": "EUR"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 89.26 is below its 50-day average (90.32); 20-day change +7.2%",
-   "news_score_24h": 1.0,
+   "news_score_24h": 3.0,
    "market_open": false,
    "price": 89.26,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.25 is below its 50-day average (59.11); 20-day change -4.1%",
-   "news_score_24h": -10.0,
+   "news_score_24h": -8.0,
    "market_open": false,
    "price": 51.25,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 48,458.85 is below its 50-day average (57,111.77); 20-day change +6.8%",
-   "news_score_24h": -6.0,
+   "note": "price 48,860.50 is below its 50-day average (57,119.80); 20-day change +7.7%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 48458.8516,
+   "price": 48860.5,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,546.23 is below its 50-day average (1,675.36); 20-day change +9.5%",
-   "news_score_24h": -2.0,
+   "note": "price 1,551.31 is below its 50-day average (1,675.47); 20-day change +9.8%",
+   "news_score_24h": -1.0,
    "market_open": true,
-   "price": 1546.23,
+   "price": 1551.3101,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.23 is below its 50-day average (42.68); 20-day change +25.7%",
-   "news_score_24h": -7.0,
+   "note": "price 42.16 is below its 50-day average (42.68); 20-day change +25.5%",
+   "news_score_24h": -6.0,
    "market_open": true,
-   "price": 42.228,
+   "price": 42.163,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.26 is below its 50-day average (68.33); 20-day change +4.6%",
-   "news_score_24h": -8.0,
+   "note": "price 60.75 is below its 50-day average (68.34); 20-day change +5.5%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 60.26,
+   "price": 60.75,
    "currency": "USD"
   }
  ],
@@ -145,8 +145,8 @@
    "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.itmtrading.com', port=443): Read timed out. (read timeout=20)"
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
    "ok": true,
@@ -254,28 +254,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 33
+   "items": 34
   }
  },
  "news_scores_24h": {
-  "silver": 3.0,
-  "silver_miners": 3.0,
-  "oil": 1.0,
+  "silver": 2.0,
+  "silver_miners": 2.0,
+  "oil": 3.0,
   "nbg": 1.5,
-  "motor_oil": -10.0,
+  "motor_oil": -8.0,
   "jumbo": 0.0,
-  "gold": -1.5,
-  "brent_crude": 1.0,
+  "gold": -2.5,
+  "brent_crude": 3.0,
   "eurusd": -1.5,
   "gbpeur": 0.0,
   "dollar_index": 4.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -6.0,
-  "eth": -2.0,
-  "ltc": -7.0,
-  "sol": -8.0
+  "btc": -5.0,
+  "eth": -1.0,
+  "ltc": -6.0,
+  "sol": -7.0
  },
- "eurusd": 1.070778489112854,
- "new_headlines": 10
+ "eurusd": 1.0699764490127563,
+ "new_headlines": 11
 }

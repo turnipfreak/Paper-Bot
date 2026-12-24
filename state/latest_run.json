@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T18:54:24Z",
+ "time": "2026-12-24T19:49:58Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.25 is below its 50-day average (59.11); 20-day change -4.1%",
-   "news_score_24h": -10.0,
+   "news_score_24h": -11.0,
    "market_open": false,
    "price": 51.25,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 48,583.50 is below its 50-day average (57,114.26); 20-day change +7.1%",
+   "note": "price 48,282.40 is below its 50-day average (57,108.24); 20-day change +6.4%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 48583.5,
+   "price": 48282.3984,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,543.09 is below its 50-day average (1,675.30); 20-day change +9.3%",
-   "news_score_24h": 3.0,
+   "note": "price 1,531.58 is below its 50-day average (1,675.07); 20-day change +8.4%",
+   "news_score_24h": 0.0,
    "market_open": true,
-   "price": 1543.09,
+   "price": 1531.58,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.04 is below its 50-day average (42.68); 20-day change +25.1%",
+   "note": "price 41.76 is below its 50-day average (42.67); 20-day change +24.3%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 42.037,
+   "price": 41.76,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.97 is below its 50-day average (68.33); 20-day change +4.1%",
+   "note": "price 59.75 is below its 50-day average (68.32); 20-day change +3.8%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 59.97,
+   "price": 59.75,
    "currency": "USD"
   }
  ],
@@ -145,8 +145,8 @@
    "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.itmtrading.com', port=443): Read timed out. (read timeout=20)"
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
    "ok": true,
@@ -262,7 +262,7 @@
   "silver_miners": 5.0,
   "oil": -2.0,
   "nbg": 1.5,
-  "motor_oil": -10.0,
+  "motor_oil": -11.0,
   "jumbo": 0.0,
   "gold": -0.5,
   "brent_crude": -2.0,
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -7.0,
-  "eth": 3.0,
+  "eth": 0.0,
   "ltc": -6.0,
   "sol": -7.0
  },
  "eurusd": 1.0710078477859497,
- "new_headlines": 23
+ "new_headlines": 14
 }

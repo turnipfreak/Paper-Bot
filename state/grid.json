@@ -8,7 +8,7 @@
    "cash": 53.15625,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-24T21:00:00Z",
+   "last_bar": "2026-12-24T22:00:00Z",
    "stopped_until": null,
    "round_trips": 6,
    "profit_eur": 3.7812499999999893,
@@ -42,20 +42,20 @@
      "cost": 0.0
     }
    ],
-   "last_price": 39.354000091552734
+   "last_price": 39.66699981689453
   },
   "eth": {
    "id": "eth",
    "name": "Ethereum",
    "ticker": "ETH-EUR",
    "start_cash": 100.0,
-   "cash": 79.59594726562501,
+   "cash": 105.70341796875002,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-24T21:00:00Z",
+   "last_bar": "2026-12-24T22:00:00Z",
    "stopped_until": null,
-   "round_trips": 8,
-   "profit_eur": 5.066650390624986,
+   "round_trips": 9,
+   "profit_eur": 5.703417968749985,
    "stops": 0,
    "fees_eur": 0.0,
    "centre": 1463.8800048828125,
@@ -64,8 +64,8 @@
     {
      "buy": 1427.2830047607422,
      "sell": 1462.9650798797607,
-     "units": 0.017845587063001354,
-     "cost": 25.470703125
+     "units": 0.0,
+     "cost": 0.0
     },
     {
      "buy": 1391.6009296417235,
@@ -86,7 +86,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1456.719970703125
+   "last_price": 1460.3699951171875
   },
   "sol": {
    "id": "sol",
@@ -96,7 +96,7 @@
    "cash": 102.51171875,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-24T21:00:00Z",
+   "last_bar": "2026-12-24T22:00:00Z",
    "stopped_until": null,
    "round_trips": 4,
    "profit_eur": 2.5117187499999893,
@@ -130,7 +130,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 57.06999969482422
+   "last_price": 57.290000915527344
   }
  },
  "trades": [
@@ -565,6 +565,16 @@
    "units": 0.01784559,
    "value_eur": 25.47,
    "note": "rung 1 bought the dip"
+  },
+  {
+   "time": "2026-12-24T22:00:00Z",
+   "coin": "eth",
+   "side": "SELL",
+   "price": 1462.96508,
+   "units": 0.01784559,
+   "value_eur": 26.11,
+   "pnl_eur": 0.64,
+   "note": "rung 1 sold one step up"
   }
  ],
  "equity": [
@@ -1851,7 +1861,13 @@
    "value": 311.38,
    "hold_value": 334.22,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-24T23:46:43Z",
+   "value": 311.89,
+   "hold_value": 335.79,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-24T22:51:38Z"
+ "last_run": "2026-12-24T23:46:43Z"
 }

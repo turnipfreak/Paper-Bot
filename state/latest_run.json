@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T17:47:46Z",
+ "time": "2026-12-24T18:54:24Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 89.26 is below its 50-day average (90.32); 20-day change +7.2%",
-   "news_score_24h": -7.0,
+   "news_score_24h": -2.0,
    "market_open": false,
    "price": 89.26,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,706.41 is below its 50-day average (57,136.72); 20-day change +9.6%",
+   "note": "price 48,583.50 is below its 50-day average (57,114.26); 20-day change +7.1%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 49706.4102,
+   "price": 48583.5,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,576.98 is below its 50-day average (1,675.98); 20-day change +11.7%",
-   "news_score_24h": 2.0,
+   "note": "price 1,543.09 is below its 50-day average (1,675.30); 20-day change +9.3%",
+   "news_score_24h": 3.0,
    "market_open": true,
-   "price": 1576.98,
+   "price": 1543.09,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.33 is below its 50-day average (42.68); 20-day change +26.0%",
+   "note": "price 42.04 is below its 50-day average (42.68); 20-day change +25.1%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 42.332,
+   "price": 42.037,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 61.19 is below its 50-day average (68.35); 20-day change +6.3%",
+   "note": "price 59.97 is below its 50-day average (68.33); 20-day change +4.1%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 61.19,
+   "price": 59.97,
    "currency": "USD"
   }
  ],
@@ -254,28 +254,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 34
+   "items": 33
   }
  },
  "news_scores_24h": {
   "silver": 6.0,
   "silver_miners": 5.0,
-  "oil": -7.0,
+  "oil": -2.0,
   "nbg": 1.5,
   "motor_oil": -10.0,
   "jumbo": 0.0,
   "gold": -0.5,
-  "brent_crude": -7.0,
+  "brent_crude": -2.0,
   "eurusd": -0.5,
   "gbpeur": -1.0,
   "dollar_index": 5.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -7.0,
-  "eth": 2.0,
+  "eth": 3.0,
   "ltc": -6.0,
   "sol": -7.0
  },
- "eurusd": 1.0714668035507202,
- "new_headlines": 27
+ "eurusd": 1.0710078477859497,
+ "new_headlines": 23
 }

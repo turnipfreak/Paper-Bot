@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T02:56:45Z",
+ "time": "2026-12-24T03:56:30Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 89.26 is below its 50-day average (90.42); 20-day change +7.1%",
-   "news_score_24h": 13.0,
+   "news_score_24h": 11.0,
    "market_open": false,
    "price": 89.26,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,123.70 is below its 50-day average (57,753.20); 20-day change -10.7%",
+   "note": "price 47,049.67 is below its 50-day average (57,751.72); 20-day change -10.8%",
    "news_score_24h": -12.5,
    "market_open": true,
-   "price": 47123.6992,
+   "price": 47049.6719,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,532.08 is below its 50-day average (1,693.04); 20-day change -4.9%",
-   "news_score_24h": -1.0,
+   "note": "price 1,526.08 is below its 50-day average (1,692.92); 20-day change -5.3%",
+   "news_score_24h": 0.0,
    "market_open": true,
-   "price": 1532.08,
+   "price": 1526.08,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.14 is below its 50-day average (42.96); 20-day change +4.9%",
+   "note": "price 42.17 is below its 50-day average (42.96); 20-day change +5.0%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 42.144,
+   "price": 42.167,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.07 is below its 50-day average (69.03); 20-day change -14.1%",
+   "note": "price 58.97 is below its 50-day average (69.03); 20-day change -14.3%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 59.07,
+   "price": 58.97,
    "currency": "USD"
   }
  ],
@@ -254,28 +254,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 34
+   "items": 33
   }
  },
  "news_scores_24h": {
   "silver": -3.0,
   "silver_miners": -3.0,
-  "oil": 13.0,
+  "oil": 11.0,
   "nbg": 0.0,
   "motor_oil": -1.0,
   "jumbo": 0.0,
   "gold": -2.0,
-  "brent_crude": 13.0,
+  "brent_crude": 11.0,
   "eurusd": -1.0,
   "gbpeur": -2.0,
   "dollar_index": 3.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -12.5,
-  "eth": -1.0,
+  "eth": 0.0,
   "ltc": -11.0,
   "sol": -11.0
  },
- "eurusd": 1.0690613985061646,
- "new_headlines": 17
+ "eurusd": 1.0689470767974854,
+ "new_headlines": 15
 }

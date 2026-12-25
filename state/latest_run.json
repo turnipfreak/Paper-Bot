@@ -1,5 +1,5 @@
 {
- "time": "2026-12-25T05:00:21Z",
+ "time": "2026-12-25T05:58:09Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.49 is below its 50-day average (43.67); 20-day change +3.5%",
-   "news_score_24h": 2.0,
+   "news_score_24h": 1.0,
    "market_open": false,
    "price": 38.495,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 29.94 is below its 50-day average (30.88); 20-day change +13.5%",
-   "news_score_24h": 1.0,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 29.94,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,313.07 is below its 50-day average (57,128.85); 20-day change +8.7%",
+   "note": "price 49,631.52 is below its 50-day average (57,135.22); 20-day change +9.4%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 49313.0703,
+   "price": 49631.5195,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,562.86 is below its 50-day average (1,675.70); 20-day change +10.7%",
-   "news_score_24h": 0.0,
+   "note": "price 1,572.52 is below its 50-day average (1,675.89); 20-day change +11.3%",
+   "news_score_24h": 1.0,
    "market_open": true,
-   "price": 1562.86,
+   "price": 1572.52,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.36 is below its 50-day average (42.68); 20-day change +26.1%",
+   "note": "price 42.58 is below its 50-day average (42.69); 20-day change +26.7%",
    "news_score_24h": -5.0,
    "market_open": true,
-   "price": 42.364,
+   "price": 42.577,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 61.28 is below its 50-day average (68.35); 20-day change +6.4%",
+   "note": "price 61.66 is below its 50-day average (68.36); 20-day change +7.1%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 61.28,
+   "price": 61.66,
    "currency": "USD"
   }
  ],
@@ -177,16 +177,16 @@
    "items": 15
   },
   "eKathimerini business (Greek paper, English)": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:ekathimerini.com+economy+OR+banks+OR+business&hl=en-GB&gl=GB&ce"
+   "ok": true,
+   "items": 50
   },
   "Greek News Agenda (economy)": {
    "ok": true,
    "items": 10
   },
   "Dollar & euro headlines": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22dollar+index%22+OR+%22euro+dollar%22+OR+EUR%2FUSD+OR+forex&hl=en-"
+   "ok": true,
+   "items": 50
   },
   "Pound headlines": {
    "ok": true,
@@ -258,8 +258,8 @@
   }
  },
  "news_scores_24h": {
-  "silver": 2.0,
-  "silver_miners": 1.0,
+  "silver": 1.0,
+  "silver_miners": 0.0,
   "oil": 5.0,
   "nbg": 1.5,
   "motor_oil": -4.5,
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -4.0,
-  "eth": 0.0,
+  "eth": 1.0,
   "ltc": -5.0,
   "sol": -6.0
  },
- "eurusd": 1.0704345703125,
- "new_headlines": 5
+ "eurusd": 1.0711225271224976,
+ "new_headlines": 4
 }

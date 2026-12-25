@@ -1,5 +1,5 @@
 {
- "time": "2026-12-25T02:56:32Z",
+ "time": "2026-12-25T03:57:32Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,379.04 is below its 50-day average (57,130.17); 20-day change +8.9%",
+   "note": "price 49,351.78 is below its 50-day average (57,129.63); 20-day change +8.8%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 49379.0391,
+   "price": 49351.7812,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,563.02 is below its 50-day average (1,675.70); 20-day change +10.7%",
-   "news_score_24h": 0.0,
+   "note": "price 1,564.41 is below its 50-day average (1,675.73); 20-day change +10.8%",
+   "news_score_24h": 1.0,
    "market_open": true,
-   "price": 1563.02,
+   "price": 1564.41,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.24 is below its 50-day average (42.68); 20-day change +25.7%",
+   "note": "price 42.31 is below its 50-day average (42.68); 20-day change +26.0%",
    "news_score_24h": -5.0,
    "market_open": true,
-   "price": 42.235,
+   "price": 42.315,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 61.39 is below its 50-day average (68.35); 20-day change +6.6%",
+   "note": "price 61.46 is below its 50-day average (68.35); 20-day change +6.7%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 61.39,
+   "price": 61.46,
    "currency": "USD"
   }
  ],
@@ -134,7 +134,7 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 50
+   "items": 49
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
@@ -157,12 +157,12 @@
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
   },
   "Predictive History (Substack)": {
-   "ok": true,
-   "items": 20
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -4.0,
-  "eth": 0.0,
+  "eth": 1.0,
   "ltc": -5.0,
   "sol": -6.0
  },
- "eurusd": 1.0705492496490479,
- "new_headlines": 5
+ "eurusd": 1.070778489112854,
+ "new_headlines": 9
 }

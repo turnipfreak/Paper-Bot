@@ -1,5 +1,5 @@
 {
- "time": "2026-12-25T02:08:37Z",
+ "time": "2026-12-25T02:56:32Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.49 is below its 50-day average (43.67); 20-day change +3.5%",
-   "news_score_24h": 3.0,
+   "news_score_24h": 4.0,
    "market_open": false,
    "price": 38.495,
    "currency": "USD"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,573.64 is below its 50-day average (57,134.06); 20-day change +9.3%",
+   "note": "price 49,379.04 is below its 50-day average (57,130.17); 20-day change +8.9%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 49573.6406,
+   "price": 49379.0391,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,570.50 is below its 50-day average (1,675.85); 20-day change +11.2%",
-   "news_score_24h": -1.0,
+   "note": "price 1,563.02 is below its 50-day average (1,675.70); 20-day change +10.7%",
+   "news_score_24h": 0.0,
    "market_open": true,
-   "price": 1570.5,
+   "price": 1563.02,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.63 is below its 50-day average (42.69); 20-day change +26.9%",
+   "note": "price 42.24 is below its 50-day average (42.68); 20-day change +25.7%",
    "news_score_24h": -5.0,
    "market_open": true,
-   "price": 42.63,
+   "price": 42.235,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 61.58 is below its 50-day average (68.36); 20-day change +6.9%",
+   "note": "price 61.39 is below its 50-day average (68.35); 20-day change +6.6%",
    "news_score_24h": -6.0,
    "market_open": true,
-   "price": 61.58,
+   "price": 61.39,
    "currency": "USD"
   }
  ],
@@ -161,8 +161,8 @@
    "items": 15
   },
   "Predictive History (Substack)": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
+   "ok": true,
+   "items": 20
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -258,24 +258,24 @@
   }
  },
  "news_scores_24h": {
-  "silver": 3.0,
+  "silver": 4.0,
   "silver_miners": 3.0,
   "oil": 1.5,
   "nbg": 1.5,
   "motor_oil": -7.0,
   "jumbo": 0.0,
-  "gold": -2.5,
+  "gold": -1.5,
   "brent_crude": 1.5,
-  "eurusd": -1.5,
+  "eurusd": -0.5,
   "gbpeur": 0.0,
-  "dollar_index": 4.5,
+  "dollar_index": 5.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -4.0,
-  "eth": -1.0,
+  "eth": 0.0,
   "ltc": -5.0,
   "sol": -6.0
  },
  "eurusd": 1.0705492496490479,
- "new_headlines": 10
+ "new_headlines": 5
 }

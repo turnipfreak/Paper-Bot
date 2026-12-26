@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T08:50:21Z",
+ "time": "2026-12-26T09:44:34Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,084.55 is below its 50-day average (56,071.37); 20-day change +5.8%",
-   "news_score_24h": -10.0,
+   "note": "price 48,943.46 is below its 50-day average (56,068.55); 20-day change +5.5%",
+   "news_score_24h": -15.0,
    "market_open": true,
-   "price": 49084.5508,
+   "price": 48943.4609,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,566.04 is below its 50-day average (1,649.33); 20-day change +9.4%",
-   "news_score_24h": -15.0,
+   "note": "price 1,563.73 is below its 50-day average (1,649.28); 20-day change +9.3%",
+   "news_score_24h": -21.0,
    "market_open": true,
-   "price": 1566.04,
+   "price": 1563.73,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.70 is below its 50-day average (42.29); 20-day change +20.4%",
-   "news_score_24h": -11.0,
+   "note": "price 41.85 is below its 50-day average (42.29); 20-day change +20.8%",
+   "news_score_24h": -14.0,
    "market_open": true,
-   "price": 41.704,
+   "price": 41.851,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.90 is below its 50-day average (67.19); 20-day change -2.2%",
-   "news_score_24h": -11.0,
+   "note": "price 59.91 is below its 50-day average (67.19); 20-day change -2.2%",
+   "news_score_24h": -14.0,
    "market_open": true,
-   "price": 59.9,
+   "price": 59.91,
    "currency": "USD"
   }
  ],
@@ -134,7 +134,7 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 47
+   "items": 46
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
@@ -154,7 +154,7 @@
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 10
+   "items": 9
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": true,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 33
+   "items": 34
   }
  },
  "news_scores_24h": {
@@ -271,10 +271,10 @@
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -10.0,
-  "eth": -15.0,
-  "ltc": -11.0,
-  "sol": -11.0
+  "btc": -15.0,
+  "eth": -21.0,
+  "ltc": -14.0,
+  "sol": -14.0
  },
  "eurusd": 1.0704345703125,
  "new_headlines": 7

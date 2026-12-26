@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T10:40:37Z",
+ "time": "2026-12-26T11:39:58Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.49 is below its 50-day average (43.42); 20-day change +9.4%",
-   "news_score_24h": 1.0,
+   "news_score_24h": 2.0,
    "market_open": false,
    "price": 38.495,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 29.94 is below its 50-day average (30.88); 20-day change +13.5%",
-   "news_score_24h": 1.0,
+   "news_score_24h": 2.0,
    "market_open": false,
    "price": 29.94,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,015.00 is below its 50-day average (56,069.98); 20-day change +5.6%",
+   "note": "price 49,228.16 is below its 50-day average (56,074.25); 20-day change +6.1%",
    "news_score_24h": -15.0,
    "market_open": true,
-   "price": 49015.0,
+   "price": 49228.1602,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,565.82 is below its 50-day average (1,649.32); 20-day change +9.4%",
+   "note": "price 1,571.29 is below its 50-day average (1,649.43); 20-day change +9.8%",
    "news_score_24h": -21.0,
    "market_open": true,
-   "price": 1565.8199,
+   "price": 1571.29,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.95 is below its 50-day average (42.29); 20-day change +21.1%",
+   "note": "price 42.00 is below its 50-day average (42.29); 20-day change +21.2%",
    "news_score_24h": -14.0,
    "market_open": true,
-   "price": 41.951,
+   "price": 41.997,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.76 is below its 50-day average (67.19); 20-day change -2.4%",
+   "note": "price 59.89 is below its 50-day average (67.19); 20-day change -2.2%",
    "news_score_24h": -14.0,
    "market_open": true,
-   "price": 59.76,
+   "price": 59.89,
    "currency": "USD"
   }
  ],
@@ -134,7 +134,7 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 46
+   "items": 47
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
@@ -154,7 +154,7 @@
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 10
+   "items": 9
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": true,
@@ -258,8 +258,8 @@
   }
  },
  "news_scores_24h": {
-  "silver": 1.0,
-  "silver_miners": 1.0,
+  "silver": 2.0,
+  "silver_miners": 2.0,
   "oil": 3.0,
   "nbg": 0.0,
   "motor_oil": 0.0,
@@ -277,5 +277,5 @@
   "sol": -14.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 12
+ "new_headlines": 7
 }

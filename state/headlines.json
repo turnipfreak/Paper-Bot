@@ -1,253 +1,5 @@
 [
  {
-  "key": "e2b290b0427ecfff",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-19T15:58:51Z",
-  "source": "Ethereum news",
-  "title": "ETH price on Dec 19, 2026 at 11am EST? - Coinbase",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2s1czlVSndqS3pYMGZKanBuUW83SFdvdW14MTJNTXlTOUtmdHZLRUFPVl9mSXhrejktTWluWkxVY0hZcDFvbmxwU0VzYmZLWklseWFWNlRrejcxOFJVUnF0XzdyMFd5V0x2dS02N2ltRnBrSExfTWZ3eUZhUDRxTEZvVmpkNHN3LVRZazIxeXRuZ0JjdkI3Q1ZRd09Ob0pLc1BCZ01rTl8?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1561.1400146484375
-  },
-  "price_after": {
-   "eth": 1544.0799560546875
-  },
-  "move_pct": {
-   "eth": -1.093
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "b4d943863ae00c70",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-19T16:05:00Z",
-  "source": "Ethereum news",
-  "title": "Ethereum Developers Add Two Account-Migration Proposals to Hegot\u00e1, Opening a One-Way Exit from ECDSA - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjc1BHMk8zbTliaUExbnpmZXJxVTc2VlBSSjE2QVJnZDcwdWNocmUtQWo5T1ZQV2QtOWZQYksxanpZUjJzS2lQTHpDNlJCaUd0YVZOSHA0MnBrcE5MUkRrT1VSTWRiVHRFMTczYkR1Z1p1djg3NFE?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1561.1400146484375
-  },
-  "price_after": {
-   "eth": 1544.0799560546875
-  },
-  "move_pct": {
-   "eth": -1.093
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "cbc827a31ebb8669",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-19T16:09:41Z",
-  "source": "Ethereum news",
-  "title": "Ethereum Price Prediction: Could ETH Fall Below $1,000 in 2027? - Coinpaper",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeEg1NXA0N3d6cGhmajRfcHlnTHppOWlubzI4QjJoamhhN2Z2RTF3LXk1REdkT0RucFhRcmNSdjBPVVJPS2hJR1l2NnptV2g0V2tTdGNJLS0zY2cyeWpteVN3YUtySlhvQkw1dEQ0cnhsNXcwSXR4VXZyM2ZOWHNFN2IzQlRjZFNndWhObVFVMG9wdw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1561.1400146484375
-  },
-  "price_after": {
-   "eth": 1544.0799560546875
-  },
-  "move_pct": {
-   "eth": -1.093
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "74001c1cd2fec891",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-19T16:00:00Z",
-  "source": "OilPrice.com",
-  "title": "Australia\u2019s Largest Untapped Gas Resource Faces a Funding Crunch",
-  "link": "https://oilprice.com/Energy/Energy-General/Australias-Largest-Untapped-Gas-Resource-Faces-a-Funding-Crunch.html",
-  "trust": 1,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 88.4800033569336,
-   "brent_crude": 87.80000305175781,
-   "motor_oil": 52.650001525878906
-  },
-  "price_after": {
-   "brent_crude": 88.23999786376953,
-   "oil": 88.19999694824219,
-   "motor_oil": 51.900001525878906
-  },
-  "move_pct": {
-   "brent_crude": 0.501,
-   "oil": -0.316,
-   "motor_oil": -1.425
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "6c5194c3cff3da98",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-18T21:53:59Z",
-  "source": "Jumbo news",
-  "title": "Jumbo Opens First Canadian Store at Vaughan Mills - Retail Insider",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDlVTzYzWFAzRGFMU1dTUkpzU0VLb0FqZ2ZyUkJmMnlDbWtTanZBeFM0THkzRUpFbVJzZk5ocXRGMnZuZG5tNnRtQ0lkeGprYXdNMWRFM0pmV3d4WmhxcDl6TVZiYnQtb0RxaTVpWmJ6azd5S3hZQVVPbnQ3Nl9yMXlWZWlhRENYZmZOdGFlTWpjODFCRzNTYnh2eGpJYkdCN2c?oc=5",
-  "trust": 1,
-  "scores": {
-   "jumbo": 0
-  },
-  "words": {
-   "jumbo": []
-  },
-  "price_at": {
-   "jumbo": 27.0
-  },
-  "price_after": {
-   "jumbo": 27.18000030517578
-  },
-  "move_pct": {
-   "jumbo": 0.667
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "787ff8cd7301d51e",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-19T07:52:53Z",
-  "source": "eKathimerini business (Greek paper, English)",
-  "title": "Changes to ENFIA from 2027 - eKathimerini.com",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50THFhT3hlVC02MmZwOTNYVXFxOUhGQ3JLa0dYOURtZ0NmR2FSTFMteFp3a2dEcWdJZUFlbk5ybENDLTJHV0l4YWNOX3FXemtjbUFtbG45SU1TTXk2c21XX2dmcEw5RHp0V18yVkFnMUcyODAxQlM2am8xeUU?oc=5",
-  "trust": 1,
-  "scores": {
-   "nbg": 0,
-   "motor_oil": 0,
-   "jumbo": 0
-  },
-  "words": {
-   "nbg": [],
-   "motor_oil": [],
-   "jumbo": []
-  },
-  "price_at": {
-   "nbg": 15.579999923706055,
-   "motor_oil": 52.650001525878906,
-   "jumbo": 27.0
-  },
-  "price_after": {
-   "nbg": 15.524999618530273,
-   "motor_oil": 51.900001525878906,
-   "jumbo": 27.18000030517578
-  },
-  "move_pct": {
-   "nbg": -0.353,
-   "motor_oil": -1.425,
-   "jumbo": 0.667
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "53d6cb58ad0de1ac",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-17T18:28:00Z",
-  "source": "eKathimerini business (Greek paper, English)",
-  "title": "PM hails new frigate as boost to Greece\u2019s defense capabilities - eKathimerini.com",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYjB5NWJVYXQ0a1QxekxiQl9XcEJ4OTNjSDZLdVRpbDNtQmxKMTJrQ3hTbGFPU3NjWkxVZV9ON2VwWVpOUzNZaFlTSy1WRGJGNzRxLWhMRGZETUdtbVRESmVoaV9uT19HRmZaeWRYZEpDX1oxQWM1UUxQaEh2TzVwQkxzZ0JNUklYOFA2OVlWQ1UteWdLYk4tcHhqYmNuUUZWTHRkNV83dUxGTTdCTWVRa05CTnBHOGlrVy05SHRtTnE?oc=5",
-  "trust": 1,
-  "scores": {
-   "nbg": 0,
-   "motor_oil": 0,
-   "jumbo": 0
-  },
-  "words": {
-   "nbg": [],
-   "motor_oil": [],
-   "jumbo": []
-  },
-  "price_at": {
-   "nbg": 15.579999923706055,
-   "motor_oil": 52.650001525878906,
-   "jumbo": 27.0
-  },
-  "price_after": {
-   "nbg": 15.524999618530273,
-   "motor_oil": 51.900001525878906,
-   "jumbo": 27.18000030517578
-  },
-  "move_pct": {
-   "nbg": -0.353,
-   "motor_oil": -1.425,
-   "jumbo": 0.667
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "cc42debd11cb8e4e",
-  "seen": "2026-12-19T16:44:25Z",
-  "published": "2026-12-19T10:01:07Z",
-  "source": "eKathimerini business (Greek paper, English)",
-  "title": "Body found in search for missing hunter in central Greece - eKathimerini.com",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTC1UM2l1dEFEQkhITXNEVkNNUFExRmljcWRSTmpEMUlxeHl0M1RZMkw5SjA0RjJab0ItSTdsUnhUWFM4bnVSNk5MRUI1clNSOHI2ZFpHUnZaMy0tMm03U2xyN1FOZVFBSll1VnlPZDZpaEd2Y25IaUQwaGlmREtOTWZ1Q1RQM21UM2JCTjJvY3BSOUl2S0VHODdyQ0FYU3ZEaWc?oc=5",
-  "trust": 1,
-  "scores": {
-   "nbg": 0,
-   "motor_oil": 0,
-   "jumbo": 0
-  },
-  "words": {
-   "nbg": [],
-   "motor_oil": [],
-   "jumbo": []
-  },
-  "price_at": {
-   "nbg": 15.579999923706055,
-   "motor_oil": 52.650001525878906,
-   "jumbo": 27.0
-  },
-  "price_after": {
-   "nbg": 15.524999618530273,
-   "motor_oil": 51.900001525878906,
-   "jumbo": 27.18000030517578
-  },
-  "move_pct": {
-   "nbg": -0.353,
-   "motor_oil": -1.425,
-   "jumbo": 0.667
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "373576afae573819",
   "seen": "2026-12-19T16:44:25Z",
   "published": "2026-12-17T11:39:06Z",
@@ -78515,6 +78267,165 @@
   "archived": true
  },
  {
+  "key": "71f98216a34b4870",
+  "seen": "2026-12-25T16:49:30Z",
+  "published": "2026-12-25T16:04:58Z",
+  "source": "Cointelegraph",
+  "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+  "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 49370.98828125
+  },
+  "price_after": {
+   "btc": 49367.828125
+  },
+  "move_pct": {
+   "btc": -0.006
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "8c0fc57e74f663ea",
+  "seen": "2026-12-25T16:49:30Z",
+  "published": "2026-12-25T16:05:23Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOUIwOERjLWhyU2lNbnl4OUx6ek9sVVpUTnJKSFF1c2pNS3B1cm1fZVNYYVBJRERTTF9HemVCZUMtbmJFX1dXSDJGR1FGNXdNaURMYTRNUDN1cmx4SEpDU01KX3lQSmc5Y2pkT01IUU4yc3pIN1E4WXhyU2JUNmlyYnhMYWVMbjhjb29DY2I0MnhxdnAwYzBINFBVMEpvNlFjUHBMVE9nMUpBYXc3MzhIYmRIY05GM0U?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1574.550048828125
+  },
+  "price_after": {
+   "eth": 1576.8900146484375
+  },
+  "move_pct": {
+   "eth": 0.149
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "d75b0a36d2e97fea",
+  "seen": "2026-12-25T16:49:30Z",
+  "published": "2026-12-25T16:04:07Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 12 PM EST on Dec 25, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlp6ZldEVUJFRWlhWFlTR2NNeW05UF9SVzhFNjcwWkVjRzdVMUNnd2JQcUFmVUdkUkx2WDRNMWxCLVJHdm11VWZEUFJUUVhXaENsSGlKQTdpNUE3NDFEQjYtU3lIS2l2Q0JfSU44TVJHVDdRdGVnVEFUUzA0TWQ2ZHB0eWJBMlVJNE1kN05CVExSTTNVZXZBellnRXhrLTJHcko0N0JvbUxueVdaYUhIeg?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1574.550048828125
+  },
+  "price_after": {
+   "eth": 1576.8900146484375
+  },
+  "move_pct": {
+   "eth": 0.149
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "ccffd4eac380cfe0",
+  "seen": "2026-12-25T16:49:30Z",
+  "published": "2026-12-25T16:41:00Z",
+  "source": "Ethereum news",
+  "title": "Bitcoin vs. Ethereum vs. XRP: Which Crypto Performed Best in 2026? - Cryptonews.net",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcHVWZ1U0dWVYY3Fpa2x0M1ZJbjljQjhsWW11SDBWc1czZjY0SV84T0dxNXJWeHJFZnV5Y0FoUmViTGdaX2JLMVpuNERQdzdYOUVPdXBkWjVPRTQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1574.550048828125
+  },
+  "price_after": {
+   "eth": 1576.8900146484375
+  },
+  "move_pct": {
+   "eth": 0.149
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "5206412fcfdab471",
+  "seen": "2026-12-25T16:49:30Z",
+  "published": "2026-12-25T16:41:08Z",
+  "source": "Ethereum news",
+  "title": "Launchnodes exits all Ethereum validators from Lido as a precaution after infrastructure compromise - Cryptonews.net",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYbnA0dUJ0MEdUR0dfbG5wRk5PbUhEb281RGdLV3MyTHRYYVUtODFtaXY1YVl5NFRLOGUyR1dVQjN1ODBzb0xNVHktdDZOYkk5Z3Njd2tPWFlxUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1574.550048828125
+  },
+  "price_after": {
+   "eth": 1576.8900146484375
+  },
+  "move_pct": {
+   "eth": 0.149
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "6f50fe8699f04265",
+  "seen": "2026-12-25T16:49:30Z",
+  "published": "2026-12-25T15:58:35Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Coinbase Hit by Reported $80M Exploit Weeks Before Bitcoin Security Upgrade - Coinpaper",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDlGb3ZwLTIybE5GaEw5dlhBNHREaEhWUG1lWUhtVkhxRzdtMC1VaU5jcnVoTURlWngzNG9sY1ZkVmFWUndISFIyMWt6WlhxSElnREFzMk8tZ09rNnItN1kzbW80aGpBWFI0cWtsaWlvVTN6aW9lTi05by1aZWp5bVlUTXR6RzZSRmZTRVBRM0NLblZoeU1RYWwyMXZVUWtxd2RsYXpB?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": [
+    "+upgrade",
+    "-exploit"
+   ]
+  },
+  "price_at": {
+   "btc": 49370.98828125
+  },
+  "price_after": {
+   "btc": 49367.828125
+  },
+  "move_pct": {
+   "btc": -0.006
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
   "key": "01addea2a31f8a7a",
   "seen": "2026-12-25T16:49:30Z",
   "published": "2026-12-25T16:33:03Z",
@@ -78592,129 +78503,6 @@
    "oil": 89.26000213623047,
    "brent_crude": 87.7300033569336,
    "motor_oil": 51.25
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "71f98216a34b4870",
-  "seen": "2026-12-25T16:49:30Z",
-  "published": "2026-12-25T16:04:58Z",
-  "source": "Cointelegraph",
-  "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-  "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 49370.98828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "8c0fc57e74f663ea",
-  "seen": "2026-12-25T16:49:30Z",
-  "published": "2026-12-25T16:05:23Z",
-  "source": "Ethereum news",
-  "title": "ETH price range on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOUIwOERjLWhyU2lNbnl4OUx6ek9sVVpUTnJKSFF1c2pNS3B1cm1fZVNYYVBJRERTTF9HemVCZUMtbmJFX1dXSDJGR1FGNXdNaURMYTRNUDN1cmx4SEpDU01KX3lQSmc5Y2pkT01IUU4yc3pIN1E4WXhyU2JUNmlyYnhMYWVMbjhjb29DY2I0MnhxdnAwYzBINFBVMEpvNlFjUHBMVE9nMUpBYXc3MzhIYmRIY05GM0U?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1574.550048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "d75b0a36d2e97fea",
-  "seen": "2026-12-25T16:49:30Z",
-  "published": "2026-12-25T16:04:07Z",
-  "source": "Ethereum news",
-  "title": "ETH price at 12 PM EST on Dec 25, 2026 - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlp6ZldEVUJFRWlhWFlTR2NNeW05UF9SVzhFNjcwWkVjRzdVMUNnd2JQcUFmVUdkUkx2WDRNMWxCLVJHdm11VWZEUFJUUVhXaENsSGlKQTdpNUE3NDFEQjYtU3lIS2l2Q0JfSU44TVJHVDdRdGVnVEFUUzA0TWQ2ZHB0eWJBMlVJNE1kN05CVExSTTNVZXZBellnRXhrLTJHcko0N0JvbUxueVdaYUhIeg?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1574.550048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "ccffd4eac380cfe0",
-  "seen": "2026-12-25T16:49:30Z",
-  "published": "2026-12-25T16:41:00Z",
-  "source": "Ethereum news",
-  "title": "Bitcoin vs. Ethereum vs. XRP: Which Crypto Performed Best in 2026? - Cryptonews.net",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcHVWZ1U0dWVYY3Fpa2x0M1ZJbjljQjhsWW11SDBWc1czZjY0SV84T0dxNXJWeHJFZnV5Y0FoUmViTGdaX2JLMVpuNERQdzdYOUVPdXBkWjVPRTQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1574.550048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "5206412fcfdab471",
-  "seen": "2026-12-25T16:49:30Z",
-  "published": "2026-12-25T16:41:08Z",
-  "source": "Ethereum news",
-  "title": "Launchnodes exits all Ethereum validators from Lido as a precaution after infrastructure compromise - Cryptonews.net",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYbnA0dUJ0MEdUR0dfbG5wRk5PbUhEb281RGdLV3MyTHRYYVUtODFtaXY1YVl5NFRLOGUyR1dVQjN1ODBzb0xNVHktdDZOYkk5Z3Njd2tPWFlxUQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1574.550048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "6f50fe8699f04265",
-  "seen": "2026-12-25T16:49:30Z",
-  "published": "2026-12-25T15:58:35Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "Coinbase Hit by Reported $80M Exploit Weeks Before Bitcoin Security Upgrade - Coinpaper",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDlGb3ZwLTIybE5GaEw5dlhBNHREaEhWUG1lWUhtVkhxRzdtMC1VaU5jcnVoTURlWngzNG9sY1ZkVmFWUndISFIyMWt6WlhxSElnREFzMk8tZ09rNnItN1kzbW80aGpBWFI0cWtsaWlvVTN6aW9lTi05by1aZWp5bVlUTXR6RzZSRmZTRVBRM0NLblZoeU1RYWwyMXZVUWtxd2RsYXpB?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": [
-    "+upgrade",
-    "-exploit"
-   ]
-  },
-  "price_at": {
-   "btc": 49370.98828125
   },
   "price_after": {},
   "move_pct": {}
@@ -84568,6 +84356,153 @@
   },
   "price_at": {
    "eth": 1574.699951171875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "76087ce45c0bd807",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T16:02:46Z",
+  "source": "Predictive History (Substack)",
+  "title": "Zoom Discussion: Will the United States Invade Cuba?",
+  "link": "https://predictivehistory.substack.com/p/zoom-discussion-will-the-united-states",
+  "trust": 0,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "9fa48e6fb06b1aad",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T17:01:03Z",
+  "source": "Decrypt",
+  "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+  "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+  "trust": 0.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "79053c3560afaed3",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T08:16:00Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGxDTEtMMldiSFlrQWxkTnNNelB5U2dxcG9WUTg1Y3RtQ05zTHJDd21mOXNCb2ZiSzYyVXI5bzlWMk9JSDFLWDVVQXNtQnlXV1pwVmp3VWJuSHdoc3hpUV9UcUtKVUZvYm5wWjk0cGNkX1Z2dGdLYzFIdzZMM2ZpQlg1QW50ZDZqcFZkdTlIQjZmajVJR0g3dVNvcw?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "7c01c2cad6f01f89",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T17:20:29Z",
+  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+  "title": "Almost one in 10 MiCA white papers has faulty links, tracker finds - Cryptopolitan",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYjJPNFlzY0NPZWRyYllXMlZONWJyOU9UVmJKemxqX25kVk9NekozZF9mclNKcVktNVZzM2pQaVV0YWhmYm5JT3FCSFBxX041Qzh3cl81T3FOT0x0aEhrSFAwQkNUNU8zZjBsZmx4MEVRVGxvbS03bk9maUhnMHM4Qg?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "c63b01aab08150ae",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T11:31:01Z",
+  "source": "Silver market headlines",
+  "title": "AI Data Centers Could Drive a Silver Demand Surge and Precious Metals Shortages - Medium",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcWlESUUxQVljOVBlMFpsRHlDRjNLVWdlaFdlTTR0UVh0R1hMbWtFUThUY0Fhd24zVHVGM1ZzVGRDVHVpUGFTeUllVFY3el90akRuek03RzFVRmwyQnFXNm1wQVpsaEM0WDJaY1FlMWJrWmFHZVZfQWZtNWtsdEJhV1hacGVLZ2lsbm1hSzFZeWQxV19UOXlvYnlqd2NmQk5OaUxpWTVRLV9FT25UUmNxUXQwUk82NEQ5bS1JVm5IZUw4OGtHdElzSDU2SQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 1,
+   "silver_miners": 1
+  },
+  "words": {
+   "silver": [
+    "+surge"
+   ],
+   "silver_miners": [
+    "+surge"
+   ]
+  },
+  "price_at": {
+   "silver": 38.494998931884766,
+   "silver_miners": 29.940000534057617
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "61a70cbd5f3b9eef",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T09:23:00Z",
+  "source": "Litecoin news",
+  "title": "Convert 10 DKK (Danish Krone) to LTC (Litecoin) - Bybit",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIRzU2SWJqM2pYVU93RTB1R05HR29PcWVlUWZWbC1oU19aa2xtR1pEU1RpMEJDbVM1bkx5UnZnS3QxcU90eFFmS3JlbDVhOXNOTUNvYzhGZnc0MnM?oc=5",
+  "trust": 1,
+  "scores": {
+   "ltc": 0
+  },
+  "words": {
+   "ltc": []
+  },
+  "price_at": {
+   "ltc": 41.90999984741211
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "a07e7bdd5971cdda",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T17:04:34Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 1 PM EST on Dec 26, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM2xIRFBjRGRuU00tMjc1Y2dBTEszSXQtY2F0TnphZGZrT0hGNFByN0JRT1FYUjE3M3VkNFJlT0FNTUpqbS1GYmx2bDJYbW8xT1pFZWQ3dkdKbW9UNGlQQmdIYUxPOVBkMmlsRWk1SmZha29QeElicFZBaHYxcFV0cFdrVlNnUE51aXhLdjlVWEY1TnMyVDFoaDlBZ1NuSi1YOWpTeDJsMUZnY0dZbnBj?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1576.8900146484375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "69f32f11aafe72fe",
+  "seen": "2026-12-26T17:39:26Z",
+  "published": "2026-12-26T17:06:41Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 26, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTY1SXktbW9jOTdtREY4TjFyczFMcWtuV0doV3lMZmR1bGR6RERZRGs0ZTdoelBxdFFpVE1QeUNUWnBJS2VrYjlfU1Z2aUE1Y3lGVkxtSlJWcjBJeDM2YUNXTEN1MEpBcUZkeE1RbzJLc0ZOc3ltRThvZjg3emFWdGwxM3NvdVhFY0RKTDJfX29lSThDWERUeHNocHh4OXdlc1RxMjBWRC1mZnpmMkNZb3NEZjJGUQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1576.8900146484375
   },
   "price_after": {},
   "move_pct": {}

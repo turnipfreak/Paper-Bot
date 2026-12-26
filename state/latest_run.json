@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T02:52:53Z",
+ "time": "2026-12-26T03:52:08Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,535.32 is below its 50-day average (56,598.21); 20-day change +15.1%",
+   "note": "price 49,278.70 is below its 50-day average (56,593.07); 20-day change +14.6%",
    "news_score_24h": -9.0,
    "market_open": true,
-   "price": 49535.3203,
+   "price": 49278.6992,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,577.83 is below its 50-day average (1,662.51); 20-day change +18.8%",
-   "news_score_24h": -11.0,
+   "note": "price 1,570.05 is below its 50-day average (1,662.35); 20-day change +18.2%",
+   "news_score_24h": -12.0,
    "market_open": true,
-   "price": 1577.83,
+   "price": 1570.05,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.03 is below its 50-day average (42.50); 20-day change +30.5%",
+   "note": "price 41.71 is below its 50-day average (42.49); 20-day change +29.6%",
    "news_score_24h": -9.0,
    "market_open": true,
-   "price": 42.027,
+   "price": 41.713,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.55 is below its 50-day average (67.78); 20-day change +7.1%",
+   "note": "price 60.34 is below its 50-day average (67.77); 20-day change +6.7%",
    "news_score_24h": -9.0,
    "market_open": true,
-   "price": 60.55,
+   "price": 60.34,
    "currency": "USD"
   }
  ],
@@ -149,16 +149,16 @@
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 10
+   "items": 9
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 35
+   "items": 34
   }
  },
  "news_scores_24h": {
@@ -272,10 +272,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": -9.0,
-  "eth": -11.0,
+  "eth": -12.0,
   "ltc": -9.0,
   "sol": -9.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 14
+ "new_headlines": 20
 }

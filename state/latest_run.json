@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T21:40:00Z",
+ "time": "2026-12-26T22:40:50Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,152.93 is below its 50-day average (56,072.74); 20-day change +5.9%",
+   "note": "price 49,122.85 is below its 50-day average (56,072.14); 20-day change +5.8%",
    "news_score_24h": -9.0,
    "market_open": true,
-   "price": 49152.9297,
+   "price": 49122.8516,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,569.98 is below its 50-day average (1,649.40); 20-day change +9.7%",
+   "note": "price 1,570.93 is below its 50-day average (1,649.42); 20-day change +9.8%",
    "news_score_24h": -13.0,
    "market_open": true,
-   "price": 1569.98,
+   "price": 1570.9301,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.03 is below its 50-day average (42.29); 20-day change +21.3%",
+   "note": "price 41.85 is below its 50-day average (42.29); 20-day change +20.8%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 42.033,
+   "price": 41.847,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.85 is below its 50-day average (67.19); 20-day change -2.3%",
+   "note": "price 59.80 is below its 50-day average (67.19); 20-day change -2.4%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 59.85,
+   "price": 59.8,
    "currency": "USD"
   }
  ],
@@ -277,5 +277,5 @@
   "sol": -10.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 14
+ "new_headlines": 13
 }

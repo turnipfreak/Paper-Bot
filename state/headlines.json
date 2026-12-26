@@ -1,303 +1,5 @@
 [
  {
-  "key": "c0f1d7f13fdbb81a",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-18T23:34:00Z",
-  "source": "Pound headlines",
-  "title": "Sterling Real Estate Trust amends advisory agreement and announces share price increase - Investing.com UK",
-  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUVNmMjJ3eXdSTTM1X0I4dlk4WW5pdTZOR05TM0o4VXRjTFNkUWN0d0JFem5aUTNFRFIweWQ3R0phTHVlV1dYZzdibDdVb1lxQngtOEhMUTRwbE9mdlBvWDM1ZklNUXhGZi1fczhhZFZvRm9VNGxwZ0JyOHc3YUVvYlZCVFJHdk03djZySlBwb1gwSEN0cnc0YVh1LTVRclgyRVZHVjgwS2Rra09TMDFQSXJrZVBOS0JLeEdPcEhXQlZrcnZPT2hLM0F0elhZMXBDT3ZmYjc5Q01GcWVKbVJpYnJ3?oc=5",
-  "trust": 1,
-  "scores": {
-   "gbpeur": 0
-  },
-  "words": {
-   "gbpeur": []
-  },
-  "price_at": {
-   "gbpeur": 1.1967999935150146
-  },
-  "price_after": {
-   "gbpeur": 1.1957999467849731
-  },
-  "move_pct": {
-   "gbpeur": -0.084
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "1692ccbf8330778e",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-19T07:06:44Z",
-  "source": "Oil & Hormuz headlines",
-  "title": "Oil Prices Rise as Iran Targets Ship-to-Ship Transfer Operations in Hormuz - WANA News Agency",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdUF4Q1RkaWlvSXZnU2FiZ3lKcmU4OXJiZE9XMllvSFJzTGo1MEt0NDhXUFhUSzZpUHRNY2ZiTmlvaU03LTBreGVJeWdNVzZZQXFWaThqc0ZmTGxveFVXd1ZsbmhqQ21HeTdxRVoyUElMb0E4SHVZZWt2Z3JrNURlX0RWNEpKTEJLaUNYYnl2T2hpenNRQUh5Y2pR?oc=5",
-  "trust": 1,
-  "scores": {
-   "oil": 1,
-   "brent_crude": 1,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [
-    "+hormuz"
-   ],
-   "brent_crude": [
-    "+hormuz"
-   ],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 88.4800033569336,
-   "brent_crude": 88.2300033569336,
-   "motor_oil": 52.650001525878906
-  },
-  "price_after": {
-   "brent_crude": 88.23999786376953,
-   "oil": 88.19999694824219,
-   "motor_oil": 51.900001525878906
-  },
-  "move_pct": {
-   "brent_crude": 0.011,
-   "oil": -0.316,
-   "motor_oil": -1.425
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "630b2bd7099a1ac1",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-19T07:00:00Z",
-  "source": "National Bank of Greece news",
-  "title": "Cyprus Business Now: CBC governor, economy, gaming, BoC, National Bank, Lidl - Cyprus Mail",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkxoWjgzbU5NREFQYzJBUmljalUzaG1MQWxmOGNZZEhvZjlaQWVRd1BSSzFrS0VVRUxBN2JOWWRDdVVCdzlHdk1DOXNsSURiZ3p1c1ZmSDNEcVUyaWRCekJLZG03ajVkaFYxRHdpVTVrb0l3d2hKV1B3UEljTnM2NzFPZnE1aU80WWE0MUQybHgzMEZ3dU5vTWJHZUJBV0J5VEg2UUhpQ1Y?oc=5",
-  "trust": 1,
-  "scores": {
-   "nbg": 0
-  },
-  "words": {
-   "nbg": []
-  },
-  "price_at": {
-   "nbg": 15.579999923706055
-  },
-  "price_after": {
-   "nbg": 15.524999618530273
-  },
-  "move_pct": {
-   "nbg": -0.353
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "8532570fe898a069",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-17T06:48:46Z",
-  "source": "US oil stockpile reports (EIA)",
-  "title": "EIA reports a decline in US crude oil stocks - https://www.engine.online/",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEx1V2FIVEtGOVhaaXVVTE1NeWxBYThjcUEzSFFEdGhfMzJtemFxczIyUjNtUzd2UGZGN1pmOWpuMzlRVm5ONEtacnFSam53V1BWLXVqLTM4WjFNQ1h6WW9wc0twcFAtRkF1OHFMcGFRZEN2UDV6SlJ6T3ZlajRRSVFBRnBCSUU?oc=5",
-  "trust": 1,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 88.4800033569336,
-   "brent_crude": 88.2300033569336,
-   "motor_oil": 52.650001525878906
-  },
-  "price_after": {
-   "brent_crude": 88.23999786376953,
-   "oil": 88.19999694824219,
-   "motor_oil": 51.900001525878906
-  },
-  "move_pct": {
-   "brent_crude": 0.011,
-   "oil": -0.316,
-   "motor_oil": -1.425
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "55b0d3ce188706f6",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-16T16:35:00Z",
-  "source": "US oil stockpile reports (EIA)",
-  "title": "U.S. Crude Oil Stockpiles Post Weekly Decline - WSJ",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5",
-  "trust": 1,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 88.4800033569336,
-   "brent_crude": 88.2300033569336,
-   "motor_oil": 52.650001525878906
-  },
-  "price_after": {
-   "brent_crude": 88.23999786376953,
-   "oil": 88.19999694824219,
-   "motor_oil": 51.900001525878906
-  },
-  "move_pct": {
-   "brent_crude": 0.011,
-   "oil": -0.316,
-   "motor_oil": -1.425
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "5d15e99e21cdb50c",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-16T14:45:24Z",
-  "source": "Dollar & euro headlines",
-  "title": "EUR/USD, FTSE 100 Forecast: Two trades to watch - www.stonex.com",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa3F0UFdESms4b0l0TWtycERjeFFaSnRSa1J0ZUZFRFlkZG51NS1iTF9LY001Y21GZ3ZQbTV4eDVacHhTWTAxZURrd3hTSE0tR3RBSkt0Y29ON1QzMXpheUhTZVNOWDhTUngwX0FVal9BSDYyd0NXcy1QX2w4YmZZYlM3WDViVGVWcVVERWtaVjdVbnBra1lwRzdVYndIZGs?oc=5",
-  "trust": 1,
-  "scores": {
-   "dollar_index": 0,
-   "eurusd": 0,
-   "silver": 0,
-   "gold": 0
-  },
-  "words": {
-   "dollar_index": [],
-   "eurusd": [],
-   "silver": [],
-   "gold": []
-  },
-  "price_at": {
-   "dollar_index": 106.44100189208984,
-   "eurusd": 1.067121982574463,
-   "silver": 38.68000030517578,
-   "gold": 334.0199890136719
-  },
-  "price_after": {
-   "dollar_index": 106.44100189208984,
-   "eurusd": 1.0691757202148438,
-   "silver": 38.7599983215332,
-   "gold": 332.135009765625
-  },
-  "move_pct": {
-   "dollar_index": 0.0,
-   "eurusd": 0.192,
-   "silver": 0.207,
-   "gold": -0.564
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "d5bf04f166737c88",
-  "seen": "2026-12-19T08:46:08Z",
-  "published": "2026-12-17T19:08:00Z",
-  "source": "The Block (via Google News)",
-  "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding - The Block",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTXZzb3JYV1dCV1Y1U1VPdHMxdkRNdXZyU2VoWmt0NXNMY0xNOTkwb1NfcTctOVdIdVFKXy0zeUZwOHFtS2RUbXdMV2xOTGJGdHdsbzlMT0haa05kNTMtRFZGRldrazZieXBvUUJWYVk0b25LU2RRREdUOGI0YVFqWEJmXzZHSlRKS1lOVkFpMTlnVVozYlRIQjBJVURVNUxXbjFuX1UzUHYtdmZIdDdZMmdxYllYVW0tV0hoc1lNcXFzX1ZuVXRjbXRFOVMtQlU?oc=5",
-  "trust": 1,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "22183baaedb78ce4",
-  "seen": "2026-12-19T08:46:08Z",
-  "published": "2026-12-19T08:43:30Z",
-  "source": "Litecoin news",
-  "title": "Litecoin extends upward move as buyers maintain control despite short-term overheating - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2xROUE4SGZNaGVLaDRLa3NJMHp0NGI2czF3RUZnUFJ0WTRYcTEwdHB6Q2pJa2dXTnhOREx3VXpudW9xdVpsOHFqVUJocmRZVnk5N3NpMDF4WVpkam0yZklhTG9XS2l1NzNlNkQyM0JGLTFFZUtLb3ZHeHFtMEMxZm5sb0FoLW9rNndfQkZYQzl1Mk1ZeXU1a2FuejJrVFo0cXFiVQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 43.6349983215332
-  },
-  "price_after": {
-   "ltc": 42.689998626708984
-  },
-  "move_pct": {
-   "ltc": -2.166
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "b72bd61451e05191",
-  "seen": "2026-12-19T08:46:08Z",
-  "published": "2026-12-19T08:04:35Z",
-  "source": "Ethereum news",
-  "title": "ETH price range on Dec 19, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNS0yNWNORjhncWRVZ3hDeDZkZkZvQm91dDlyTHA3M3lNLVVhUHFCMlViRVRXbDBONmJOb2o4WHJvQ2N0clo2TmYtLTN5SDA5TTdlWWstcDhEbzhhT2hVc1diQzhLd0k3ZXNtM2l5M2ZDY18xYVU4R1pUcjBaQ3VCOUJuclFNckNzNEpyWWhqWlV0UGpXa3ZBQjIyRWZOb3pLalFoaHhLTGJHbUpkN0FyR3JvVGdpUQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1575.56005859375
-  },
-  "price_after": {
-   "eth": 1552.02001953125
-  },
-  "move_pct": {
-   "eth": -1.494
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "77d2c529148ef3bd",
-  "seen": "2026-12-19T08:46:08Z",
-  "published": "2026-12-19T07:58:06Z",
-  "source": "Ethereum news",
-  "title": "Are investors starting to shift from Bitcoin to Ethereum? - Latest news from Azerbaijan",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbnh2S2F5NHdnOU1hMldIWnRTSUt4cTZScTV4WUtkbnhNZVd6LW9PVHB6ZVlyeHBsZjcyZUFwYUh2TXkwQU1QSndRWW5ZeDE2dk5hOEVwZV9zUDR2V0pteDQ1RTRwOHQwdEN3TEM0a0ZiWTdveHJOVUNjRldIOXdVSWRpYw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1575.56005859375
-  },
-  "price_after": {
-   "eth": 1552.02001953125
-  },
-  "move_pct": {
-   "eth": -1.494
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "7d69ee29ee470683",
   "seen": "2026-12-19T08:46:08Z",
   "published": "2026-12-19T08:06:35Z",
@@ -85205,6 +84907,232 @@
   },
   "price_at": {
    "eth": 1559.8499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "448dc56daee4ad54",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-23T13:29:43Z",
+  "source": "Reuters",
+  "title": "Ex-Dutch international Promes gets jail term extended after unsuccessful appeal - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzliWlBIcUFXOFFmZ0Jxa2ZDYllIT2wtYkk1c2FHSU1jaGdqS0JVeE1mSlVzTW5NRGRoWENfWmtYTnB3TGdDNGlIOWtzcmNBX2x5YVZuMGVxWVd3Y0FuVEVtLU1sZ1Nyc0JHODM5WXpwcHc2SnF4bjVPUENKbG1TRm83WW0waVFvM3FUM05pdjJ1TTVrRm5JckFWamVQaWtRdjZ4WHRxM19KdHNmbFVrNXpwc1FZTjFjZUp1eUlLQ3BpRjV6NjVQXw?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "550655fcc27dc4b9",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-24T05:01:33Z",
+  "source": "Financial Times",
+  "title": "US eyes $45bn windfall from EU ban on Russian LNG - Financial Times",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2RHM0ppeWctTU5JdHZ6dndDU2s1ZTB0YnhsS29DZ0lKNUNaRy03cnBjZkV3Ulhmc2xhaldrZmxxWHVlMTZQbWF1R0RpY2lYVjgxVTJac2NmRHBhNldHY0RmakgzckZCZEZSTnlaS3JSci04VWV5M0loSHNtaXZ4eGFmb0s?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "8b5c0d17fb7fe485",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-26T02:38:10Z",
+  "source": "The Block (via Google News)",
+  "title": "Topics - The Block",
+  "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5VUGtreVd4amgyQ1YxYVEyVmxta213eGF5SEFaQktiMWhQSGZsRGRHRE1RM3J3Y0pZOF90bkxKWGI?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "9be17196ab539417",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-26T06:23:13Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Bybit Freezes $600,000 Linked to Coinbase Hack - bloomingbit",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BZGhQUlZxM25zdS1HSXFMM3JfdERxbkdmMnVWWFpUQzJqRVpvcEtZVEtJUzFnNlpZYUZIcHlqbXQxQnZ5bFpQek1ZbWdnX1pjUVp0Zg?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "4dd0aaa1b431e2af",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-25T10:19:51Z",
+  "source": "eKathimerini business (Greek paper, English)",
+  "title": "Lesvos shepherd arrested for breaching epidemic rules - eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFR6T0pKLTBZVVJ5R2xnYl80UXFtdmhGVDZpdHNuWWFIWW9tSmlxUU13ODZxSzBURlRGdDNObUMwbGIzelNQaFl6S3ZMemFlSldOWkJvSHA5dGFiNHFiN0kza2RuNENuQURPUjhwQm1GZHdFTjRWVzBpa2RKYzdHb2s5TTdoNDdsZlhyXzd5NkJmWnF3TXBCSzI5MU4?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "motor_oil": 0,
+   "jumbo": 0
+  },
+  "words": {
+   "nbg": [],
+   "motor_oil": [],
+   "jumbo": []
+  },
+  "price_at": {
+   "nbg": 15.385000228881836,
+   "motor_oil": 51.25,
+   "jumbo": 27.959999084472656
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "138ba82a42492f14",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-24T04:57:00Z",
+  "source": "eKathimerini business (Greek paper, English)",
+  "title": "Recycling license revoked in fraud case - eKathimerini.com",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMldPQnltMTg3SkF0N2xWNHE0RHdWYjJyZ1JCY0VrTGY5UkdwaEtPTFlHMFR0dDFwcjVDenhYdm5CZG5tY2JiNmhwR2hKYzdhUHJNZVlpTEU3dDlBTE02THBXOHdtdmw5OFBDcnBoa3NKR2ZTWnN4ZlBkRXA0b01jc0J5RTM0eVU?oc=5",
+  "trust": 1,
+  "scores": {
+   "nbg": 0,
+   "motor_oil": 0,
+   "jumbo": 0
+  },
+  "words": {
+   "nbg": [],
+   "motor_oil": [],
+   "jumbo": []
+  },
+  "price_at": {
+   "nbg": 15.385000228881836,
+   "motor_oil": 51.25,
+   "jumbo": 27.959999084472656
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "1fea0b94cdc460f8",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-26T06:06:22Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 26, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLTd2UGJxQVNyZklqLVBMbzJITGdFRjMwdkFmZHpDSlJVSFRtQlNkNDVlMFk2ME9BOGRURUo2Sm1vdVRFT0RGMEFydzNPb3BqcndjUGlHcXBUTlp0NTB2b1g3czFYMmo0WkwyUnYwbVJIMTlTSG01ZjVwMDlWWVNxRTRuSzhWZXIycnN4Ul9ZUHkxRmJ0Z3VjN01sVTA0cU5DTmUyRWtCZmhTNlgwMTExR3NUbVJkZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1558.3599853515625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "1eff21d7a6768e0a",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-26T06:06:21Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 2 AM EST on Dec 26, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRjFBbWIzY0tPcFFVaGdQc2h6TEdkYnFabmlpak1hajZyREZmUDFOUjRRUlZYT09tMjN3RFBjR1pEVkpOYnJJUml3ZU9HSGl6Zk9KWmF2UlpEV1FHOHoySW1jb1lSSWxSVERoa0M3Q2FXNlpMQjZDNlNwWnh4M0x1cW9Ib2pkRUhCZXBhYVJRYXhBRm40MGVnMWFtNlJzMEN4THJucnZZR3o1M3VCX3Iw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1558.3599853515625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "503131dff513958a",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-26T06:54:00Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Boss Token exploit drains 11,125 shares in one transaction - Crypto News",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JdzV1X0lyV0w1QldXZl9IWGhmYUxMUU9qQ0F0eEJIYmctanpzRTZIV2Z0clk5MldpOGxYNzZBV0ZrMThPTy1hSlFtUHhkWWVJX24zUjc1cFhjbVNpeTVsQ04ycjQ4aEE0VUFlQWRn?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": -1,
+   "eth": -1,
+   "ltc": -1,
+   "sol": -1
+  },
+  "words": {
+   "btc": [
+    "-exploit"
+   ],
+   "eth": [
+    "-exploit"
+   ],
+   "ltc": [
+    "-exploit"
+   ],
+   "sol": [
+    "-exploit"
+   ]
+  },
+  "price_at": {
+   "btc": 48954.390625,
+   "eth": 1558.3599853515625,
+   "ltc": 41.61600112915039,
+   "sol": 59.79999923706055
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "9d7fa6d7c4b396aa",
+  "seen": "2026-12-26T07:00:33Z",
+  "published": "2026-12-26T06:13:28Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Bybit freezes about 604,000 USDC tied to Coinbase exploit, investigator says - Crypto Briefing",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ScFluYi11NUp5cDZtVHpCRVhibkZoMFE1Y3k3aDhBeUxLUjMtNF9ObW94NE1DaEg4MFlRbkZ3cVNtUlFobnNReVZWdmYtQWs5ZTkwVEVXQi1YSU1kMEE2eUs0OTZ6YVZ2MmhaejdLZVE?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": -1,
+   "eth": -1,
+   "ltc": -1,
+   "sol": -1
+  },
+  "words": {
+   "btc": [
+    "-exploit"
+   ],
+   "eth": [
+    "-exploit"
+   ],
+   "ltc": [
+    "-exploit"
+   ],
+   "sol": [
+    "-exploit"
+   ]
+  },
+  "price_at": {
+   "btc": 48954.390625,
+   "eth": 1558.3599853515625,
+   "ltc": 41.61600112915039,
+   "sol": 59.79999923706055
   },
   "price_after": {},
   "move_pct": {}

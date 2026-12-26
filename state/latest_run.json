@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T05:48:02Z",
+ "time": "2026-12-26T07:00:33Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,005.84 is below its 50-day average (56,587.62); 20-day change +13.9%",
-   "news_score_24h": -9.0,
+   "note": "price 48,954.39 is below its 50-day average (56,586.59); 20-day change +13.8%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 49005.8398,
+   "price": 48954.3906,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,559.85 is below its 50-day average (1,662.15); 20-day change +17.5%",
-   "news_score_24h": -12.0,
+   "note": "price 1,558.36 is below its 50-day average (1,662.12); 20-day change +17.4%",
+   "news_score_24h": -14.0,
    "market_open": true,
-   "price": 1559.85,
+   "price": 1558.36,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.63 is below its 50-day average (42.49); 20-day change +29.3%",
-   "news_score_24h": -9.0,
+   "note": "price 41.62 is below its 50-day average (42.49); 20-day change +29.3%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 41.627,
+   "price": 41.616,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.88 is below its 50-day average (67.77); 20-day change +5.9%",
-   "news_score_24h": -9.0,
+   "note": "price 59.80 is below its 50-day average (67.76); 20-day change +5.8%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 59.88,
+   "price": 59.8,
    "currency": "USD"
   }
  ],
@@ -154,7 +154,7 @@
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 9
+   "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": false,
@@ -271,11 +271,11 @@
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -9.0,
-  "eth": -12.0,
-  "ltc": -9.0,
-  "sol": -9.0
+  "btc": -10.0,
+  "eth": -14.0,
+  "ltc": -11.0,
+  "sol": -11.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 5
+ "new_headlines": 10
 }

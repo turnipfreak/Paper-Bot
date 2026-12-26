@@ -78336,8 +78336,14 @@
   "price_at": {
    "ltc": 42.459999084472656
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "ltc": 42.00699996948242
+  },
+  "move_pct": {
+   "ltc": -1.067
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "2bd863eaf0d1a5c4",
@@ -78358,8 +78364,14 @@
   "price_at": {
    "eth": 1607.8599853515625
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eth": 1575.22998046875
+  },
+  "move_pct": {
+   "eth": -2.029
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "0a311e4b59107d14",
@@ -78378,8 +78390,14 @@
   "price_at": {
    "eth": 1607.8599853515625
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eth": 1575.22998046875
+  },
+  "move_pct": {
+   "eth": -2.029
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "1da675c55ce37f2d",
@@ -78398,8 +78416,14 @@
   "price_at": {
    "eth": 1607.8599853515625
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eth": 1575.22998046875
+  },
+  "move_pct": {
+   "eth": -2.029
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "fa44bc7d7f454ea8",
@@ -78418,8 +78442,14 @@
   "price_at": {
    "eth": 1607.8599853515625
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eth": 1575.22998046875
+  },
+  "move_pct": {
+   "eth": -2.029
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "284f507689b477b4",
@@ -78438,8 +78468,14 @@
   "price_at": {
    "eth": 1607.8599853515625
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eth": 1575.22998046875
+  },
+  "move_pct": {
+   "eth": -2.029
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "29910238ffe3c2ae",
@@ -78458,8 +78494,14 @@
   "price_at": {
    "eth": 1607.8599853515625
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eth": 1575.22998046875
+  },
+  "move_pct": {
+   "eth": -2.029
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "969dd28e814d23b2",
@@ -78478,8 +78520,14 @@
   "price_at": {
    "eth": 1607.8599853515625
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "eth": 1575.22998046875
+  },
+  "move_pct": {
+   "eth": -2.029
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "45c58f9843ebdcbe",
@@ -78515,8 +78563,20 @@
    "ltc": 42.459999084472656,
    "sol": 62.2400016784668
   },
-  "price_after": {},
-  "move_pct": {}
+  "price_after": {
+   "btc": 49318.140625,
+   "eth": 1575.22998046875,
+   "ltc": 42.00699996948242,
+   "sol": 60.15999984741211
+  },
+  "move_pct": {
+   "btc": -1.886,
+   "eth": -2.029,
+   "ltc": -1.067,
+   "sol": -3.342
+  },
+  "followed": true,
+  "archived": true
  },
  {
   "key": "77df1beb114889a5",

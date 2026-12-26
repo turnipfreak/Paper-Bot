@@ -1,175 +1,5 @@
 [
  {
-  "key": "9d4794c1a886e057",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-19T07:04:29Z",
-  "source": "Ethereum news",
-  "title": "ETH price at 3 AM EST on Dec 19, 2026 - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbER0Y2hlT2Fhc0NIZlVhLTZJZlF5TjJxZ05LZnlKOGMyTkdWcVdYaXFDbnloYmFwVlJDWG5NbU54Q2RWOXpUdG9EdFVqbTBveHBaNmJqUWxCNFZwZEtadlMzZEtXYkh0UVZkcGRYdlVjaFZORG9RSjMyM01Qa0Y2N3hJeURQZHA0Z1czUXZjTmMwZGowNTRNYVBOT3R5MHYzbjBiYVpLWWljMk9FUlgw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1575.1300048828125
-  },
-  "price_after": {
-   "eth": 1550.81005859375
-  },
-  "move_pct": {
-   "eth": -1.544
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "516871b0048148c3",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-19T07:05:00Z",
-  "source": "Ethereum news",
-  "title": "Crypto: Ethereum Refocuses its Upgrade on Quantum Security - Cointribune",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUnJwZE0zaEU3a0FiOTI1NWNoVVBQc3p6clUxZ1poRUlKanR1Y3VEQzcxTE1QQXFCNXNPQVVrQVRUUWJZSnFHWGtGRXN2UmNIT0ZOTG5PZEFrYmRCcG91dWlzYXJNT0hmWjhFXzQyb21hUE5ZRXVPaDRRZjltY1FXQTFDYWRoX2MzamFUVy1Xcks1WlU?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 1
-  },
-  "words": {
-   "eth": [
-    "+upgrade"
-   ]
-  },
-  "price_at": {
-   "eth": 1575.1300048828125
-  },
-  "price_after": {
-   "eth": 1550.81005859375
-  },
-  "move_pct": {
-   "eth": -1.544
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "9ad85d58ee7453a5",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-19T07:21:56Z",
-  "source": "Ethereum news",
-  "title": "1 ETH to RATTLESNAK - Ethereum to Rattlesnake Live Exchange Rate - Bleap",
-  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwTncxckdTNVlkVGh1OVkwaHNrNmZqT3BNUE93NE9iTnZBa2ZHM2ZUVjc2VDhVeUx5c2R5LWN4Q1dheWtQQ3NqdlZ5QTJaaEhlaFYwLWJ1a2pnWG1qMEw4VzB3NA?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1575.1300048828125
-  },
-  "price_after": {
-   "eth": 1550.81005859375
-  },
-  "move_pct": {
-   "eth": -1.544
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "d051a0d18714b62c",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-19T07:00:47Z",
-  "source": "RISK - crypto hacks & exploits",
-  "title": "The price of a hack: Five crypto projects that failed to survive cyberattacks - Traders Union",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQejhjdkIwRjVCODRKZlo5M1BkMERfUmJkWFRMNlJZbmlLM29jQlItVGZDMG1WQWtNT1pJa0lqOUpTemJpbnhDY0d5RDVtMEdPdWNqdDE0RXlFSlFUblB4bUlJcmZTVjl0bkFRekJBd29rSmtMYlBuUnpMZE1XSWxDRlNsSEdob2VnbE1B?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1,
-   "eth": -1,
-   "ltc": -1,
-   "sol": -1
-  },
-  "words": {
-   "btc": [
-    "-hack"
-   ],
-   "eth": [
-    "-hack"
-   ],
-   "ltc": [
-    "-hack"
-   ],
-   "sol": [
-    "-hack"
-   ]
-  },
-  "price_at": {
-   "btc": 47211.7890625,
-   "eth": 1575.1300048828125,
-   "ltc": 43.257999420166016,
-   "sol": 60.369998931884766
-  },
-  "price_after": {
-   "btc": 46531.1796875,
-   "eth": 1550.81005859375,
-   "ltc": 42.775001525878906,
-   "sol": 59.689998626708984
-  },
-  "move_pct": {
-   "btc": -1.442,
-   "eth": -1.544,
-   "ltc": -1.117,
-   "sol": -1.126
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "bddd0cd7ae602196",
-  "seen": "2026-12-19T07:52:03Z",
-  "published": "2026-12-19T00:31:04Z",
-  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
-  "title": "Keeping Up With Kim Kardashian's Crypto \u2013 SEC Fines Kardashian $1.26 Million For Undisclosed Crypto Promotion - Legal 500",
-  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRS15NTZ0MkJ5V3BFbUQwaWVkUkV2VGh3OUw0M2RsT3VtdDZsOXhadDIzaGxkdlplZ3hKZUFNVy1tQ1pZbHZtOGU0VEJvWXBrSkRoejlUdVJ6ZXB3eWVLLWxHVFlXR2tlVl9mS1B5WWltVE56YktfNTJUdTdabjRONTlZNlR2TGswVEtDRTcxd05jRHNRUW1ja2lHS2UwbEhVRXViTkphdWJhNnViVDM4UFFMR0hYb3BrVkZNcUN2YUNTdHB5XzdkV3JxbzNtSzY3S1NuaXVNaGJoX0JIVksyQjMyYnh6bjR5Y3dBeXRyQ1NEbzZIYmZTampMb0txaVpQQ2tKVVRpY0pIOE0?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0,
-   "eth": 0,
-   "ltc": 0,
-   "sol": 0
-  },
-  "words": {
-   "btc": [],
-   "eth": [],
-   "ltc": [],
-   "sol": []
-  },
-  "price_at": {
-   "btc": 47211.7890625,
-   "eth": 1575.1300048828125,
-   "ltc": 43.257999420166016,
-   "sol": 60.369998931884766
-  },
-  "price_after": {
-   "btc": 46531.1796875,
-   "eth": 1550.81005859375,
-   "ltc": 42.775001525878906,
-   "sol": 59.689998626708984
-  },
-  "move_pct": {
-   "btc": -1.442,
-   "eth": -1.544,
-   "ltc": -1.117,
-   "sol": -1.126
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "c0f1d7f13fdbb81a",
   "seen": "2026-12-19T07:52:03Z",
   "published": "2026-12-18T23:34:00Z",
@@ -78285,6 +78115,86 @@
   "move_pct": {}
  },
  {
+  "key": "d732525fb8d7a19c",
+  "seen": "2026-12-25T05:00:21Z",
+  "published": "2026-12-25T04:06:11Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 12 AM EST on Dec 25, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcnY3bGNGbjZBY2kwX19OZWFVS3NfdmJBd0Z4Uk5JSXJneFJUTzRYVEdTTmFlWV9oX2syY09ETVhaVl9CZzUxWEg2clRIOHlSQVJXaU9VcUlnbW14MVJ3ZE1hTjhzZ2NjUHZtV2FzV2QzemVCdnNxNVFtVzVYYmVUN1d2Zk5WSkFfMUZGZWZfbmNpNEhjYzBfZ2pveW1RUmpjeUlZV2Y1LXMxT0dWQ2xhVA?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1562.8599853515625
+  },
+  "price_after": {
+   "eth": 1559.8499755859375
+  },
+  "move_pct": {
+   "eth": -0.193
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "dcb23de5d0b4328f",
+  "seen": "2026-12-25T05:00:21Z",
+  "published": "2026-12-25T04:06:10Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 25, 2026 at 12am EST Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHI3RFBWX1plY3FGZkNESGNoTlNCMFlrS0VnM1BpNGVYRU0tR2o1SG1jNTlUUGVVaXZGTFlTUld3blhGRUVEZzNDUGd0R1pERnJWMzFIZjNoN3B0NHdVTHY3ZWlITVl6NzBxVVV4Z0tIbld2X3JGQW9ORVJrOGp1OUFXb19VZTk3Vnh2REt4clRKbUpIaUZhVFYyc3NhcERla1hPMEItakdfaUFpdGsyZlV2S3lNbzQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1562.8599853515625
+  },
+  "price_after": {
+   "eth": 1559.8499755859375
+  },
+  "move_pct": {
+   "eth": -0.193
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "0b94c237b0705a7c",
+  "seen": "2026-12-25T05:00:21Z",
+  "published": "2026-12-24T19:05:37Z",
+  "source": "Ethereum news",
+  "title": "Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life - CryptoRank",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmJadVpkUzJoTThPM3FybHVLSm9Qb3BhWTdxQnBVZVVKeElLVkpCVFRrODVYNXpaTFlUU3VaRmFGZS1jRGdRMWFYMlBLZlo0eGNnYmNLWFJOM2planlVa2NyWFZIMzlvX2dtZGN5a0M0WVVaRE1YWWZxbHFjZ3N6ZWExWG9uRmVMdjBYR2V3?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": -1
+  },
+  "words": {
+   "eth": [
+    "-outflows"
+   ]
+  },
+  "price_at": {
+   "eth": 1562.8599853515625
+  },
+  "price_after": {
+   "eth": 1559.8499755859375
+  },
+  "move_pct": {
+   "eth": -0.193
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
   "key": "3bc4c856ab06ef6d",
   "seen": "2026-12-25T05:00:21Z",
   "published": "2026-12-24T20:37:01Z",
@@ -78338,68 +78248,6 @@
    "nbg": 15.385000228881836,
    "motor_oil": 51.25,
    "jumbo": 27.959999084472656
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "d732525fb8d7a19c",
-  "seen": "2026-12-25T05:00:21Z",
-  "published": "2026-12-25T04:06:11Z",
-  "source": "Ethereum news",
-  "title": "ETH price at 12 AM EST on Dec 25, 2026 - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcnY3bGNGbjZBY2kwX19OZWFVS3NfdmJBd0Z4Uk5JSXJneFJUTzRYVEdTTmFlWV9oX2syY09ETVhaVl9CZzUxWEg2clRIOHlSQVJXaU9VcUlnbW14MVJ3ZE1hTjhzZ2NjUHZtV2FzV2QzemVCdnNxNVFtVzVYYmVUN1d2Zk5WSkFfMUZGZWZfbmNpNEhjYzBfZ2pveW1RUmpjeUlZV2Y1LXMxT0dWQ2xhVA?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1562.8599853515625
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "dcb23de5d0b4328f",
-  "seen": "2026-12-25T05:00:21Z",
-  "published": "2026-12-25T04:06:10Z",
-  "source": "Ethereum news",
-  "title": "ETH price range on Dec 25, 2026 at 12am EST Prediction Market - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHI3RFBWX1plY3FGZkNESGNoTlNCMFlrS0VnM1BpNGVYRU0tR2o1SG1jNTlUUGVVaXZGTFlTUld3blhGRUVEZzNDUGd0R1pERnJWMzFIZjNoN3B0NHdVTHY3ZWlITVl6NzBxVVV4Z0tIbld2X3JGQW9ORVJrOGp1OUFXb19VZTk3Vnh2REt4clRKbUpIaUZhVFYyc3NhcERla1hPMEItakdfaUFpdGsyZlV2S3lNbzQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1562.8599853515625
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "0b94c237b0705a7c",
-  "seen": "2026-12-25T05:00:21Z",
-  "published": "2026-12-24T19:05:37Z",
-  "source": "Ethereum news",
-  "title": "Ethereum ETFs Finally Flip Green After $3.4 Billion in Outflows as Institutional Demand Shows Signs of Life - CryptoRank",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmJadVpkUzJoTThPM3FybHVLSm9Qb3BhWTdxQnBVZVVKeElLVkpCVFRrODVYNXpaTFlUU3VaRmFGZS1jRGdRMWFYMlBLZlo0eGNnYmNLWFJOM2planlVa2NyWFZIMzlvX2dtZGN5a0M0WVVaRE1YWWZxbHFjZ3N6ZWExWG9uRmVMdjBYR2V3?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": -1
-  },
-  "words": {
-   "eth": [
-    "-outflows"
-   ]
-  },
-  "price_at": {
-   "eth": 1562.8599853515625
   },
   "price_after": {},
   "move_pct": {}
@@ -85247,6 +85095,116 @@
   },
   "price_at": {
    "eth": 1556.3199462890625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "d741625b23611323",
+  "seen": "2026-12-26T05:48:02Z",
+  "published": "2026-12-24T10:40:13Z",
+  "source": "TradingView (euro & dollar news)",
+  "title": "Should prop traders carry positions into the new year? - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjluc1NMOGFEdFN1Q0RuOEtUQTZ1allIOVB5dzNIeENmaWhfUGZPWWR1RVdXYW9oRVZzRGNkYTlLcVFJODJZbldBeGx6RWFjMzFEYXdBOVRyREI4QmRBS0JsM2lldnBQVmt0Y0RDaXFocXdEdGllU01CYV9MZEx3R0pvbGxwMXpod212Y240QWtYWUxTSWJWWFVsU0lhQXV2dzlCYTB0elNMd01veG84M19R?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "16d89f6140debc52",
+  "seen": "2026-12-26T05:48:02Z",
+  "published": "2026-12-25T07:57:00Z",
+  "source": "Silver market headlines",
+  "title": "Silver Price Drop Leads Miners to Lower High-Silver Lead Concentrate Pricing Coefficients - Shanghai Metals Market",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQX3pzYmhhZHFWNFlkNWg2R2tXTTVHZExlSlJVcUduWlo3UUw0WnJDN0Fzc0lRX3Rjb3B5WmtLbWM4Rm12LVAzOGJmdnRXOHVMb2R0ckU5NHpwY2gyZEhsdElGN1NqalFYMnNwSnpfUE9MX2FjZVJuVzV3TWRVZ3ZtbGI4WloteE9rUFZBUkZrbEpySURQMUJmelN4RldBaWVSMDRzaHJ1UFBMM1JyLWtvSEhnRlA5YW0xLWd5d0Z4N09xWWdiOGxCZF80V24xdXdmZ1E0aWtQYXJSdG9iVWtMNWk4VWYxLVNEa2pSR0pjX1lCbV9pc1BF?oc=5",
+  "trust": 1,
+  "scores": {
+   "silver": 0,
+   "silver_miners": 0
+  },
+  "words": {
+   "silver": [],
+   "silver_miners": []
+  },
+  "price_at": {
+   "silver": 38.494998931884766,
+   "silver_miners": 29.940000534057617
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "4852deecdd91b135",
+  "seen": "2026-12-26T05:48:02Z",
+  "published": "2026-12-26T04:50:13Z",
+  "source": "Oil & Hormuz headlines",
+  "title": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027? - The Economic Times",
+  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 1,
+   "brent_crude": 1,
+   "motor_oil": 1
+  },
+  "words": {
+   "oil": [
+    "+rally"
+   ],
+   "brent_crude": [
+    "+rally"
+   ],
+   "motor_oil": [
+    "+rally"
+   ]
+  },
+  "price_at": {
+   "oil": 89.26000213623047,
+   "brent_crude": 87.7300033569336,
+   "motor_oil": 51.25
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "37852141f454187c",
+  "seen": "2026-12-26T05:48:02Z",
+  "published": "2026-12-26T05:04:12Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM3JqWlRFOS1mNUFJaERoRGUyQlhhSVVLR3RQTFBtYWFVeHR6cm9tbnZIdUI1OWF2QVJyMUFndFd4R1hzeVdabDNsWDhKUVI5VDJ4TUtqV3d2TmhjN09ZNkZzM2tiaXFFUzJ0elRaSW1ZdVF6clhDdXZRODk2MWxhLVVaNXVDb1pCX3pZV2JVLTE4aDRDV3RiTW1MRC1GWVdlYXNTZ3pMSmtSd2prUGVLZGYzblQyQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1559.8499755859375
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "8fd21ea519c51656",
+  "seen": "2026-12-26T05:48:02Z",
+  "published": "2026-12-26T05:04:11Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 1 AM EST on Dec 26, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX05FOF9JekxTcjNfbzlkbUJ3ZE9OYXIzTnhMMmJnNk9QaEJ5U1R6ZkJvMUl6WkN6eG9UQlp3bzd6SEtsVWVlcmNHQjk3SGRncjR1dFF0UG5rTG95cURUNFJuNE9vYmdoaXNzQl9XZjFUVmc3TWRBa1d5czR0dFF6c00xVW1DdUJWVEs3YW92N3REcGpGeUVTYlR0Z3djU0dlSnFZVjVNUUhhTE81X0lZ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1559.8499755859375
   },
   "price_after": {},
   "move_pct": {}

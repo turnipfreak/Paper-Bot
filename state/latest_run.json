@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T18:50:08Z",
+ "time": "2026-12-26T19:42:01Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,594.27 is below its 50-day average (56,081.57); 20-day change +6.9%",
-   "news_score_24h": -14.0,
+   "note": "price 49,413.24 is below its 50-day average (56,077.95); 20-day change +6.5%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 49594.2695,
+   "price": 49413.2383,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,580.25 is below its 50-day average (1,649.61); 20-day change +10.4%",
-   "news_score_24h": -16.0,
+   "note": "price 1,577.70 is below its 50-day average (1,649.56); 20-day change +10.2%",
+   "news_score_24h": -14.0,
    "market_open": true,
-   "price": 1580.25,
+   "price": 1577.7,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.99 is below its 50-day average (42.29); 20-day change +21.2%",
-   "news_score_24h": -13.0,
+   "note": "price 42.04 is below its 50-day average (42.29); 20-day change +21.3%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 41.989,
+   "price": 42.042,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.31 is below its 50-day average (67.20); 20-day change -1.5%",
-   "news_score_24h": -13.0,
+   "note": "price 60.20 is below its 50-day average (67.20); 20-day change -1.7%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 60.31,
+   "price": 60.2,
    "currency": "USD"
   }
  ],
@@ -154,7 +154,7 @@
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 10
+   "items": 9
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": true,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 33
+   "items": 34
   }
  },
  "news_scores_24h": {
@@ -271,11 +271,11 @@
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -14.0,
-  "eth": -16.0,
-  "ltc": -13.0,
-  "sol": -13.0
+  "btc": -11.0,
+  "eth": -14.0,
+  "ltc": -11.0,
+  "sol": -11.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 7
+ "new_headlines": 9
 }

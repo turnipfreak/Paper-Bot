@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T09:44:34Z",
+ "time": "2026-12-26T10:40:37Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 48,943.46 is below its 50-day average (56,068.55); 20-day change +5.5%",
+   "note": "price 49,015.00 is below its 50-day average (56,069.98); 20-day change +5.6%",
    "news_score_24h": -15.0,
    "market_open": true,
-   "price": 48943.4609,
+   "price": 49015.0,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,563.73 is below its 50-day average (1,649.28); 20-day change +9.3%",
+   "note": "price 1,565.82 is below its 50-day average (1,649.32); 20-day change +9.4%",
    "news_score_24h": -21.0,
    "market_open": true,
-   "price": 1563.73,
+   "price": 1565.8199,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.85 is below its 50-day average (42.29); 20-day change +20.8%",
+   "note": "price 41.95 is below its 50-day average (42.29); 20-day change +21.1%",
    "news_score_24h": -14.0,
    "market_open": true,
-   "price": 41.851,
+   "price": 41.951,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.91 is below its 50-day average (67.19); 20-day change -2.2%",
+   "note": "price 59.76 is below its 50-day average (67.19); 20-day change -2.4%",
    "news_score_24h": -14.0,
    "market_open": true,
-   "price": 59.91,
+   "price": 59.76,
    "currency": "USD"
   }
  ],
@@ -154,7 +154,7 @@
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 9
+   "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
    "ok": true,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 34
+   "items": 33
   }
  },
  "news_scores_24h": {
@@ -277,5 +277,5 @@
   "sol": -14.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 7
+ "new_headlines": 12
 }

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-26T19:42:01Z",
+ "time": "2026-12-26T20:42:46Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,413.24 is below its 50-day average (56,077.95); 20-day change +6.5%",
-   "news_score_24h": -11.0,
+   "note": "price 49,407.88 is below its 50-day average (56,077.84); 20-day change +6.5%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 49413.2383,
+   "price": 49407.8789,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,577.70 is below its 50-day average (1,649.56); 20-day change +10.2%",
-   "news_score_24h": -14.0,
+   "note": "price 1,578.61 is below its 50-day average (1,649.58); 20-day change +10.3%",
+   "news_score_24h": -13.0,
    "market_open": true,
-   "price": 1577.7,
+   "price": 1578.61,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 42.04 is below its 50-day average (42.29); 20-day change +21.3%",
-   "news_score_24h": -11.0,
+   "note": "price 42.23 is below its 50-day average (42.30); 20-day change +21.9%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 42.042,
+   "price": 42.228,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.20 is below its 50-day average (67.20); 20-day change -1.7%",
-   "news_score_24h": -11.0,
+   "note": "price 60.24 is below its 50-day average (67.20); 20-day change -1.6%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 60.2,
+   "price": 60.24,
    "currency": "USD"
   }
  ],
@@ -271,11 +271,11 @@
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -11.0,
-  "eth": -14.0,
-  "ltc": -11.0,
-  "sol": -11.0
+  "btc": -10.0,
+  "eth": -13.0,
+  "ltc": -10.0,
+  "sol": -10.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 9
+ "new_headlines": 11
 }

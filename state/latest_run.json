@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T19:43:22Z",
+ "time": "2026-12-27T20:42:20Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.49 is below its 50-day average (43.42); 20-day change +9.4%",
-   "news_score_24h": -1.0,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 38.495,
    "currency": "USD"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 50,135.67 is below its 50-day average (55,563.40); 20-day change +5.8%",
-   "news_score_24h": 10.0,
+   "note": "price 50,081.67 is below its 50-day average (55,562.32); 20-day change +5.6%",
+   "news_score_24h": 12.0,
    "market_open": true,
-   "price": 50135.6719,
+   "price": 50081.6719,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,606.76 is below its 50-day average (1,636.98); 20-day change +11.4%",
-   "news_score_24h": 0.0,
+   "note": "price 1,603.57 is below its 50-day average (1,636.91); 20-day change +11.2%",
+   "news_score_24h": -1.0,
    "market_open": true,
-   "price": 1606.76,
+   "price": 1603.5699,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "HOLD",
-   "note": "price 42.62 is above its 50-day average (42.10); 20-day change +21.5%",
+   "note": "price 42.42 is above its 50-day average (42.10); 20-day change +20.9%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 42.623,
+   "price": 42.417,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 61.09 is below its 50-day average (66.62); 20-day change +3.1%",
+   "note": "price 60.80 is below its 50-day average (66.62); 20-day change +2.6%",
    "news_score_24h": -5.0,
    "market_open": true,
-   "price": 61.09,
+   "price": 60.8,
    "currency": "USD"
   }
  ],
@@ -138,7 +138,7 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 47
+   "items": 48
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
@@ -250,28 +250,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 45
+   "items": 46
   }
  },
  "news_scores_24h": {
-  "silver": -1.0,
+  "silver": 0.0,
   "silver_miners": -1.0,
   "oil": 2.0,
   "nbg": -1.0,
   "motor_oil": -1.0,
   "jumbo": -1.0,
-  "gold": 0.0,
+  "gold": 1.0,
   "brent_crude": 2.0,
-  "eurusd": 0.0,
+  "eurusd": 1.0,
   "gbpeur": 0.0,
-  "dollar_index": 0.0,
+  "dollar_index": 1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 10.0,
-  "eth": 0.0,
+  "btc": 12.0,
+  "eth": -1.0,
   "ltc": -1.0,
   "sol": -5.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 15
+ "new_headlines": 19
 }

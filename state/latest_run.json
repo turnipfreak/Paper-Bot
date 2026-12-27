@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T07:57:43Z",
+ "time": "2026-12-27T08:50:01Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,581.97 is below its 50-day average (55,552.32); 20-day change +4.6%",
-   "news_score_24h": -9.0,
+   "note": "price 49,782.85 is below its 50-day average (55,556.34); 20-day change +5.0%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 49581.9688,
+   "price": 49782.8516,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,590.17 is below its 50-day average (1,636.64); 20-day change +10.3%",
-   "news_score_24h": -7.0,
+   "note": "price 1,599.25 is below its 50-day average (1,636.83); 20-day change +10.9%",
+   "news_score_24h": -4.0,
    "market_open": true,
-   "price": 1590.17,
+   "price": 1599.25,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
-   "action": "WAIT",
-   "note": "price 41.94 is below its 50-day average (42.09); 20-day change +19.6%",
-   "news_score_24h": -10.0,
+   "action": "BRAKE",
+   "note": "news brake on (score -6.0) - price 42.19 is above its 50-day average (42.10); 20-day change +20.3%",
+   "news_score_24h": -6.0,
    "market_open": true,
-   "price": 41.94,
+   "price": 42.194,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.21 is below its 50-day average (66.60); 20-day change +1.6%",
-   "news_score_24h": -10.0,
+   "note": "price 60.49 is below its 50-day average (66.61); 20-day change +2.1%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 60.21,
+   "price": 60.49,
    "currency": "USD"
   }
  ],
@@ -111,6 +111,10 @@
   "Silver market headlines": {
    "ok": true,
    "items": 50
+  },
+  "Silver miners news": {
+   "ok": true,
+   "items": 12
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -134,35 +138,23 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 47
+   "items": 46
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
    "items": 50
-  },
-  "Trends Journal (site, via Google News)": {
-   "ok": true,
-   "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
    "ok": true,
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
-  },
-  "Francis Hunt interviews (via Google News)": {
    "ok": true,
-   "items": 10
+   "items": 15
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
-  },
-  "Predictive History (Substack)": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://predictivehistory.substack.com/feed"
+   "ok": true,
+   "items": 15
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -179,10 +171,6 @@
   "eKathimerini business (Greek paper, English)": {
    "ok": true,
    "items": 50
-  },
-  "Greek News Agenda (economy)": {
-   "ok": true,
-   "items": 10
   },
   "Dollar & euro headlines": {
    "ok": true,
@@ -240,6 +228,14 @@
    "ok": true,
    "items": 50
   },
+  "Bitcoin news": {
+   "ok": true,
+   "items": 50
+  },
+  "Solana news": {
+   "ok": true,
+   "items": 50
+  },
   "RISK - crypto hacks & exploits": {
    "ok": true,
    "items": 50
@@ -254,7 +250,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 33
+   "items": 38
   }
  },
  "news_scores_24h": {
@@ -271,11 +267,11 @@
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -9.0,
-  "eth": -7.0,
-  "ltc": -10.0,
-  "sol": -10.0
+  "btc": -5.0,
+  "eth": -4.0,
+  "ltc": -6.0,
+  "sol": -11.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 15
+ "new_headlines": 161
 }

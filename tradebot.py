@@ -421,7 +421,7 @@ def portfolio_value(portfolio, prices_eur):
 # ------------------------------------------------------------- demo mode
 # Made-up data so the bot can be tested without internet. Never used on GitHub.
 def _demo_daily(tickers, period):
-    days = 520 if period in ("2y", "18mo") else 260
+    days = 520 if period == "18mo" else 260 * int(period[:-1]) if period.endswith("y") else 260
     idx = pd.bdate_range(end=pd.Timestamp.today().normalize(), periods=days)
     out = {}
     for t in tickers:

@@ -1,0 +1,43 @@
+name: 10-year replay (test branch)
+
+# Runs the long replay on this branch only, and saves the results back to this
+# branch - main and the hourly bot are not touched.
+on:
+  push:
+    branches: [replay-10y]
+    paths: [run_backtest.py, config.yaml, .github/workflows/backtest-10y.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: replay-10y
+  cancel-in-progress: true
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: replay-10y
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 10 years, rules checked every day (like now)
+        run: python run_backtest.py --years 10
+      - name: 10 years, rules checked once a week
+        run: python run_backtest.py --years 10 --weekly
+      - name: 1 year, rules checked once a week
+        run: python run_backtest.py --years 1 --weekly
+      - name: Save results to this branch
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add state/backtest_*y*.json
+          git diff --cached --quiet || git commit -m "10-year replay $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push origin HEAD:replay-10y

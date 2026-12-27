@@ -235,6 +235,12 @@ feeds:
     assets: [silver, silver_miners]
     trust: 1
 
+  # added 27 Dec: news on the big silver mining companies (silver miners had no feed of their own)
+  - name: Silver miners news
+    url: https://news.google.com/rss/search?q=%22silver+miners%22+OR+%22Pan+American+Silver%22+OR+%22First+Majestic%22+OR+Hecla+OR+Fresnillo+when:2d&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver_miners]
+    trust: 1
+
   - name: US Federal Reserve (official)
     url: https://www.federalreserve.gov/feeds/press_all.xml
     assets: [silver, silver_miners, gold, nbg]
@@ -273,11 +279,6 @@ feeds:
   # ---------------- added 13 Dec: your picks ----------------
   # Opinion sources with a strong, steady point of view. Trust 0.5 until
   # the "News vs price" scorecard shows whether they actually call moves.
-  - name: Trends Journal (site, via Google News)
-    url: https://news.google.com/rss/search?q=site:trendsjournal.com&hl=en-GB&gl=GB&ceid=GB:en
-    assets: [silver, silver_miners, gold, oil, nbg]
-    trust: 0.5
-
   - name: ITM Trading (gold & silver dealer)
     url: https://www.itmtrading.com/blog/feed/
     assets: [silver, silver_miners, gold]
@@ -288,23 +289,12 @@ feeds:
     assets: [silver, silver_miners, gold, dollar_index]
     trust: 0.5
 
-  - name: Francis Hunt interviews (via Google News)
-    url: https://news.google.com/rss/search?q=%22Francis+Hunt%22+gold+OR+silver+OR+%22market+sniper%22&hl=en-GB&gl=GB&ceid=GB:en
-    assets: [silver, silver_miners, gold, dollar_index]
-    trust: 0.5
-
   # ---------------- added 15 Dec: watch only ----------------
   # Professor Jiang Xueqin. Big-picture geopolitics, not price calls.
   # trust: 0 = headlines are logged and graded on the "News vs price"
   # scorecard, but never move a trade. Raise to 0.5 if the scorecard earns it.
   - name: Predictive History (Prof. Jiang, YouTube)
     url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg
-    assets: [oil, gold, silver]
-    trust: 0
-    match_topic: true
-
-  - name: Predictive History (Substack)
-    url: https://predictivehistory.substack.com/feed
     assets: [oil, gold, silver]
     trust: 0
     match_topic: true
@@ -329,11 +319,6 @@ feeds:
     url: https://news.google.com/rss/search?q=site:ekathimerini.com+economy+OR+banks+OR+business&hl=en-GB&gl=GB&ceid=GB:en
     assets: [nbg, motor_oil, jumbo]
     trust: 1
-
-  - name: Greek News Agenda (economy)
-    url: https://www.greeknewsagenda.gr/tag/economy-development/feed/
-    assets: [nbg, motor_oil, jumbo]
-    trust: 0.5
 
   # ---------------- added 13 Dec: currencies ----------------
   - name: Dollar & euro headlines
@@ -423,12 +408,26 @@ feeds:
     assets: [eth]
     trust: 1
 
+  # ---------------- added 27 Dec: own feeds for the two coins that had none ----------------
+  - name: Bitcoin news
+    url: https://news.google.com/rss/search?q=bitcoin+OR+%22BTC+price%22+when:2d&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [btc]
+    trust: 1
+
+  - name: Solana news
+    url: https://news.google.com/rss/search?q=solana+OR+%22SOL+price%22+when:2d&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [sol]
+    trust: 1
+
   # Risk-warning feeds: hacks, exchange trouble, regulators, forced selling.
   # These mostly produce bad-news scores, which trip the news brake.
+  # 27 Dec: trust 1 -> 0. Scorecard: 43% right direction over 455 headlines (noise), and its
+  # stories about small unrelated projects kept every coin below the news sell level.
+  # Still logged and graded, so it can earn trust back.
   - name: RISK - crypto hacks & exploits
     url: https://news.google.com/rss/search?q=crypto+hack+OR+exploit+OR+%22exchange+hacked%22+OR+%22rug+pull%22+OR+drained&hl=en-GB&gl=GB&ceid=GB:en
     assets: [btc, eth, ltc, sol]
-    trust: 1
+    trust: 0
     match_topic: true
 
   - name: RISK - Rekt News (hack reports, via Google News)
@@ -442,8 +441,9 @@ feeds:
     trust: 1
     match_topic: true
 
+  # 27 Dec: "when:2d" added - Google was returning mostly old stories, which the bot skips
   - name: RISK - liquidations, ETF flows & stablecoin depegs
-    url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22bitcoin+ETF%22+outflows+OR+inflows+OR+stablecoin+depeg&hl=en-GB&gl=GB&ceid=GB:en
+    url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22ETF+outflows%22+OR+%22ETF+inflows%22+OR+%22stablecoin+depeg%22+when:2d&hl=en-GB&gl=GB&ceid=GB:en
     assets: [btc, eth, ltc, sol]
     trust: 1
     match_topic: true

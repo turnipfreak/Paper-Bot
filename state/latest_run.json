@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T12:55:51Z",
+ "time": "2026-12-27T13:51:24Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,771.01 is below its 50-day average (55,556.10); 20-day change +5.0%",
-   "news_score_24h": 0.0,
+   "note": "price 49,487.48 is below its 50-day average (55,550.43); 20-day change +4.4%",
+   "news_score_24h": -1.0,
    "market_open": true,
-   "price": 49771.0117,
+   "price": 49487.4805,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,591.50 is below its 50-day average (1,636.67); 20-day change +10.4%",
-   "news_score_24h": 0.0,
+   "note": "price 1,578.76 is below its 50-day average (1,636.42); 20-day change +9.5%",
+   "news_score_24h": -2.0,
    "market_open": true,
-   "price": 1591.5,
+   "price": 1578.76,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "BRAKE",
-   "note": "news brake on (score -3.0) - price 42.73 is above its 50-day average (42.11); 20-day change +21.8%",
-   "news_score_24h": -3.0,
+   "note": "news brake on (score -4.0) - price 42.61 is above its 50-day average (42.10); 20-day change +21.5%",
+   "news_score_24h": -4.0,
    "market_open": true,
-   "price": 42.733,
+   "price": 42.611,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.39 is below its 50-day average (66.61); 20-day change +1.9%",
-   "news_score_24h": -7.0,
+   "note": "price 59.99 is below its 50-day average (66.60); 20-day change +1.3%",
+   "news_score_24h": -8.0,
    "market_open": true,
-   "price": 60.39,
+   "price": 59.99,
    "currency": "USD"
   }
  ],
@@ -114,7 +114,7 @@
   },
   "Silver miners news": {
    "ok": true,
-   "items": 9
+   "items": 8
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -250,7 +250,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 44
+   "items": 45
   }
  },
  "news_scores_24h": {
@@ -267,11 +267,11 @@
   "dollar_index": 0.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 0.0,
-  "eth": 0.0,
-  "ltc": -3.0,
-  "sol": -7.0
+  "btc": -1.0,
+  "eth": -2.0,
+  "ltc": -4.0,
+  "sol": -8.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 29
+ "new_headlines": 24
 }

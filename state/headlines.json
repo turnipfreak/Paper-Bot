@@ -1,101 +1,5 @@
 [
  {
-  "key": "87b6dac4d1ef6c98",
-  "seen": "2026-12-20T03:47:41Z",
-  "published": "2026-12-17T10:50:51Z",
-  "source": "Bloomberg",
-  "title": "Mexico Set to Hold Rates, Leaving Peso to Struggle for Lifeline - Bloomberg",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWcwVDRNUWpQSVEzTVdMSnRKYXB4VzliODVILWpoOEljWGpTV0xUNlZCUGxoblBIOG1SeWZ5ZzltdmRXXzR4TkF0T3hBWmxZaHI3RlJ0NWlzRUVaZ1hwdmlhN3Y5YXhoNVJiREhqTFBuOHRUYTRtcXJMQk8xNmFMN0RRdnFHTXFKVVJGa3BoSFEycjhWT3huTmNrWEFUVlFvSFBJLUVZZ25RcWlUR0lweXlnaw?oc=5",
-  "trust": 1.5,
-  "scores": {},
-  "words": {},
-  "price_at": {},
-  "price_after": {},
-  "move_pct": {},
-  "archived": true
- },
- {
-  "key": "f83dcd58f67bf997",
-  "seen": "2026-12-20T03:47:41Z",
-  "published": "2026-12-20T03:03:00Z",
-  "source": "Pound headlines",
-  "title": "Worst-Case Scenario? Aljo Injured At RAF 16 - MMA Mania",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOemxoUHAxSkpleTFHbWI2a0w1ai00NlFlQ0hwNllvTG5MSENxdmhQWllUOVdMM0NzMnRIay16QXlrRDd1bU9WS01fdng3eWhqajdfT1g2UkFSYVBEaXY1RTM3dThrQTdpaHR2R3phTzU1dEN6engtRWszNEJjcUh4YkFDS0ljUmNpWTZxSGRVMDE1T29fOXVzVE5wV0Fjc3lnSE5iN1ItTnNZMV90elVnUldKZkozY1BQM3Y4NV9CbzYyODQ3b3JqaWZzeDdoZXZmMkI2ZU5oTjltdFY3T3lDS2xWMzhjQQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "gbpeur": 0
-  },
-  "words": {
-   "gbpeur": []
-  },
-  "price_at": {
-   "gbpeur": 1.1967999935150146
-  },
-  "price_after": {
-   "gbpeur": 1.1957000494003296
-  },
-  "move_pct": {
-   "gbpeur": -0.092
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "d560051c428cbddd",
-  "seen": "2026-12-20T03:47:41Z",
-  "published": "2026-12-17T21:01:23Z",
-  "source": "Bloomberg",
-  "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "dollar_index": 0
-  },
-  "words": {
-   "dollar_index": [
-    "+rebound",
-    "-slide"
-   ]
-  },
-  "price_at": {
-   "dollar_index": 106.44100189208984
-  },
-  "price_after": {
-   "dollar_index": 106.33300018310547
-  },
-  "move_pct": {
-   "dollar_index": -0.101
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "d167dfb967575c6b",
-  "seen": "2026-12-20T03:47:41Z",
-  "published": "2026-12-20T02:30:15Z",
-  "source": "Ethereum news",
-  "title": "Last week's high and low on Ethereum - which one is still intact for BINANCE:ETHUSDT by chanceuponatrade - TradingView",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDg2MFR4R1REeERVcmt1R0RLSWJGQjlPM0VvM1kzdzRCdGp5NlRHNmgtVnBsV3pyXzNzYjFqRXlSenFIaTN2QTh6MWg2aVZnYjk4ZkNmc1oxTXBhVmhab2dUOE5FSlVicDBmUmp3R2xwZnJHeTNWQmNJQzJOakFVMTNTQVNPc3VwOENzcHQ4Z3VnZURGTkVCTXA5TVA3QzJBLVp4YUl1a1g5cWZlc0FUZXRMelQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1545.06005859375
-  },
-  "price_after": {
-   "eth": 1503.5999755859375
-  },
-  "move_pct": {
-   "eth": -2.683
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "5ceb97ace97343c6",
   "seen": "2026-12-20T03:47:41Z",
   "published": "2026-12-20T03:04:52Z",
@@ -79395,6 +79299,396 @@
   "archived": true
  },
  {
+  "key": "ade4b9abe3d8f1bd",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T02:00:00Z",
+  "source": "CoinDesk (via Google News - the direct feed blocks GitHub)",
+  "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0
+  },
+  "words": {
+   "btc": []
+  },
+  "price_at": {
+   "btc": 49278.69921875
+  },
+  "price_after": {
+   "btc": 49244.48828125
+  },
+  "move_pct": {
+   "btc": -0.069
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "d63a4e0dba103c44",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:14Z",
+  "source": "The Block (via Google News)",
+  "title": "Bridged USD Coin (Wormhole Ethereum) (USDCET) Risk Rating: Grade A- - The Block",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96WTlJZjZSM1NrZnFqak5meWJ1VENERlJ3SzBib0Ixb09Td0ljc0E0S3FxVkJnTzBCWFVKclAyNmJodEdJQ05nWG56dEZQZnBsTUJEbm1RNm5XQWFWalVj?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "a5f1a6875a8ee6f2",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:16Z",
+  "source": "The Block (via Google News)",
+  "title": "Aave V3 RLUSD on Ethereum Risk Rating: Grade A- - The Block",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WZV9XdVZOUzNWWFRtSURHWjJDYkVYRW5MTGx2SWFCdmw3dDNLOTRKd0xrLTNCQXFlSENFc2pTTVJxMndtUWJUMHo0YW9uaVVjRVdIWG5KMUdRREFBN05wZ1I4ZlFnbDBvZnViZU85djI?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "de9c6cb1fc044de9",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:13Z",
+  "source": "The Block (via Google News)",
+  "title": "IMF USDS on Ethereum Risk Rating: Grade D - The Block",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rQVVXRkVfLVI3cnBmNWJMZElMdU1zS3NxakFpRW9IX2VIY3NlaFVqLUdjS0hmUUUxcFJ4eHo1U3JOZjhCUVpvRFpDSk9vNFB6T0pOZ0h3UkxBWUpxaWtqZA?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "32c57ebba8d71148",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:15Z",
+  "source": "The Block (via Google News)",
+  "title": "Wintermute USDT Select on Ethereum Risk Rating: Grade A - The Block",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTkxrVFNOX3V3M1lNTUZSa05TUGtHc2xNczVfMzBJbEpTQlFOdzg5U2pMTVBZUzRSUncwRF9JU25DYlhkTVlPWVo2Wm1qbHJaVGE0SXhuQkFFMzRLemxvRVpMZk5LTzkwaThsUjNDZXpGSUk?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "87746171284103b3",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:14Z",
+  "source": "The Block (via Google News)",
+  "title": "FRAX yVault on Ethereum Risk Rating: Grade F - The Block",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tbmRXTXNaYWJZdUtWZTdiYXgzdTZ6aG5tQXBrc2FHQV9VRkVaQlhNMnNfXzY1bmZ0cEZ2UG1INGFsLVp6YmxhbmYxdWU3WmNMVzhLS051SGJGNkgyenoyRm5jYkw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "b3f922e7ab731e77",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:12Z",
+  "source": "The Block (via Google News)",
+  "title": "Flowdesk Confidential High Yield USDT on Ethereum Risk Rating: Grade A- - The Block",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjU4UDlieTFMTjJKM0FMLXN1dWVIbDNYajdXam9HcFBZbUJJNnZaeGhFZ0dhYy00TF9KalJsTFBNc29wWXBXYktnbWZZcEQ4QmRXMGQ5amRjajlGMUNTc19HSEhYTXMyT3hWOTl1Z1VWaERTeVQyaWs2RVI5MGg1TGtjdWVPcDQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "5ea1cb248badc62f",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:15Z",
+  "source": "The Block (via Google News)",
+  "title": "Fee Wrapper 1 USDCq on Ethereum Risk Rating: Grade C+ - The Block",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFQUhNOHpKbTRaTE1fakxNc0RvR3M0QmE5dk5LbjZ4UGJhYXNGUDdXZUdtbUJlazZfOC1reEdZZW80VzJKM3YxYlJEZEhIOTRYbUNTOXdvTDZiUmV0TDZwM2JUbmcyNTRHVC1zVDEzQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "745532e66ce0a64a",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:15Z",
+  "source": "The Block (via Google News)",
+  "title": "EVK Vault esyrupUSDC-4 on Ethereum Risk Rating: Grade A- - The Block",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4NzJEbmlQbVUtWlhqMFltanJ5TEJMNmhfWFZKSHVKcF84NTBLN1I1dmNaUW1ERzBDMGx4VmhocEVmRVBGYk5GZm1oUklEd21HcVFrVWh5THN4Tldlb1JYZmxuT3N5LV9BZ2JCeTg0QmpUUVk?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "1aca55424ca3a2fc",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:14Z",
+  "source": "The Block (via Google News)",
+  "title": "Staked msUSD on Ethereum Risk Rating: Grade F - The Block",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtWVdVOUZFT0hzZnViZjd2UG1BTlBfTlU5QXhaQktrdFlxenVUMm81dURzMnJBcXo3cmNYQ3hCNVU2ZE8yM1ZRZDBFclhnTllBdUlUczVXM0JDLTdKM1U4MDc3Nlg0dw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "2998dd78c7cf3a76",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:13Z",
+  "source": "The Block (via Google News)",
+  "title": "RWA Prime on Solana Risk Rating: Grade B- - The Block",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iYkxaVm52UkJXLVNQZzRGTkZTR2RYSmNEV2xfZDVhYnZMeENEaWdwMHh1cmpBSVpYWm5VTW9TQUVpazBuSWFNYmN0cXdVWnRFZmo5WFhmX21sN2pvcEJ4ZGFR?oc=5",
+  "trust": 1,
+  "scores": {
+   "sol": 0
+  },
+  "words": {
+   "sol": []
+  },
+  "price_at": {
+   "sol": 60.34000015258789
+  },
+  "price_after": {
+   "sol": 59.779998779296875
+  },
+  "move_pct": {
+   "sol": -0.928
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "f7adf9b518bc394d",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:20:14Z",
+  "source": "The Block (via Google News)",
+  "title": "Sentora x Spark RLUSD on Ethereum Risk Rating: Grade A - The Block",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Za09TWmRsaEgxZmZGR0lMS2lIODducEE0MWVzUFlXZUtBQk1qYUlGcVh3MHZ0TTZybnE1dkhETzFrLU96SThMMnlCYXpVM0ZBNVV5cEpka0FQMWk4OXNBOGE0RkxldG5IY3RUeGdJUERzdw?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "f946dd5385e12fb5",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:18:38Z",
+  "source": "The Block (via Google News)",
+  "title": "EVK Vault ePYUSD-6 on Ethereum Risk Rating: Grade A- - The Block",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wYXNpSEFRYjhrZU1FQmg0VXRLOW9LUjFCVDBfX3dkdXd0emxyRXZvekZZM2d3VU1saTF5VUZKb2pXNFd4RDd6OGoyY0Q3Nm5VZDdOWWRDMUs3QmQ1X2JPc09hN1VKVEVlNUJjV3B3?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "0002b473f02f51c0",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:00:00Z",
+  "source": "Litecoin news",
+  "title": "Litecoin price on 25 Dec at 10:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPYTRON2l0Nm50b3NnSjhjeTFTVWtKellNbElZQzRRNzRwRzRNcl9DbGlINC0wQXdIVTVFSGpmR2FaQ25lVFJ1MkpoMkFWck5FZEd1Y3dDSEp1LVJjclRQZGJzTTR1bDJKQVU3Tm5jbWJnS01DN2sw?oc=5",
+  "trust": 1,
+  "scores": {
+   "ltc": 0
+  },
+  "words": {
+   "ltc": []
+  },
+  "price_at": {
+   "ltc": 41.7130012512207
+  },
+  "price_after": {
+   "ltc": 41.83000183105469
+  },
+  "move_pct": {
+   "ltc": 0.28
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
+  "key": "58f724384df393e7",
+  "seen": "2026-12-26T03:52:08Z",
+  "published": "2026-12-26T03:03:57Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOE5BYlZfckh1eWVOM3RTUmFYb1ZmUEdVZ0RCUG5JdDhXRXVpRUE2cU93WG1QMzNiOVhNVVVXdmxMZlJHeEcxWl9BbVNiSWJnUVdjcUFvdnNacG9tVDA5SmN3WGhBYWd1MnZyVldjc0JCN2tHSmFrc1MzQ3dseHloZy1PREdON1hoUTBTM2tKUjhDSmg5WDM5Vm93S005eVZJdGNEZTNBQTFkdkNIaFY1cVdZeXJ5S1E?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1570.050048828125
+  },
+  "price_after": {
+   "eth": 1577.949951171875
+  },
+  "move_pct": {
+   "eth": 0.503
+  },
+  "followed": true,
+  "archived": true
+ },
+ {
   "key": "527744ca1f297922",
   "seen": "2026-12-26T03:52:08Z",
   "published": "2026-12-25T18:55:59Z",
@@ -79515,306 +79809,6 @@
    "eurusd": 1.0704345703125,
    "silver": 38.494998931884766,
    "gold": 332.5199890136719
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "ade4b9abe3d8f1bd",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T02:00:00Z",
-  "source": "CoinDesk (via Google News - the direct feed blocks GitHub)",
-  "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": 0
-  },
-  "words": {
-   "btc": []
-  },
-  "price_at": {
-   "btc": 49278.69921875
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "d63a4e0dba103c44",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:14Z",
-  "source": "The Block (via Google News)",
-  "title": "Bridged USD Coin (Wormhole Ethereum) (USDCET) Risk Rating: Grade A- - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96WTlJZjZSM1NrZnFqak5meWJ1VENERlJ3SzBib0Ixb09Td0ljc0E0S3FxVkJnTzBCWFVKclAyNmJodEdJQ05nWG56dEZQZnBsTUJEbm1RNm5XQWFWalVj?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "a5f1a6875a8ee6f2",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:16Z",
-  "source": "The Block (via Google News)",
-  "title": "Aave V3 RLUSD on Ethereum Risk Rating: Grade A- - The Block",
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WZV9XdVZOUzNWWFRtSURHWjJDYkVYRW5MTGx2SWFCdmw3dDNLOTRKd0xrLTNCQXFlSENFc2pTTVJxMndtUWJUMHo0YW9uaVVjRVdIWG5KMUdRREFBN05wZ1I4ZlFnbDBvZnViZU85djI?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "de9c6cb1fc044de9",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:13Z",
-  "source": "The Block (via Google News)",
-  "title": "IMF USDS on Ethereum Risk Rating: Grade D - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rQVVXRkVfLVI3cnBmNWJMZElMdU1zS3NxakFpRW9IX2VIY3NlaFVqLUdjS0hmUUUxcFJ4eHo1U3JOZjhCUVpvRFpDSk9vNFB6T0pOZ0h3UkxBWUpxaWtqZA?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "32c57ebba8d71148",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:15Z",
-  "source": "The Block (via Google News)",
-  "title": "Wintermute USDT Select on Ethereum Risk Rating: Grade A - The Block",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqTkxrVFNOX3V3M1lNTUZSa05TUGtHc2xNczVfMzBJbEpTQlFOdzg5U2pMTVBZUzRSUncwRF9JU25DYlhkTVlPWVo2Wm1qbHJaVGE0SXhuQkFFMzRLemxvRVpMZk5LTzkwaThsUjNDZXpGSUk?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "87746171284103b3",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:14Z",
-  "source": "The Block (via Google News)",
-  "title": "FRAX yVault on Ethereum Risk Rating: Grade F - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tbmRXTXNaYWJZdUtWZTdiYXgzdTZ6aG5tQXBrc2FHQV9VRkVaQlhNMnNfXzY1bmZ0cEZ2UG1INGFsLVp6YmxhbmYxdWU3WmNMVzhLS051SGJGNkgyenoyRm5jYkw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "b3f922e7ab731e77",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:12Z",
-  "source": "The Block (via Google News)",
-  "title": "Flowdesk Confidential High Yield USDT on Ethereum Risk Rating: Grade A- - The Block",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjU4UDlieTFMTjJKM0FMLXN1dWVIbDNYajdXam9HcFBZbUJJNnZaeGhFZ0dhYy00TF9KalJsTFBNc29wWXBXYktnbWZZcEQ4QmRXMGQ5amRjajlGMUNTc19HSEhYTXMyT3hWOTl1Z1VWaERTeVQyaWs2RVI5MGg1TGtjdWVPcDQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "5ea1cb248badc62f",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:15Z",
-  "source": "The Block (via Google News)",
-  "title": "Fee Wrapper 1 USDCq on Ethereum Risk Rating: Grade C+ - The Block",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFQUhNOHpKbTRaTE1fakxNc0RvR3M0QmE5dk5LbjZ4UGJhYXNGUDdXZUdtbUJlazZfOC1reEdZZW80VzJKM3YxYlJEZEhIOTRYbUNTOXdvTDZiUmV0TDZwM2JUbmcyNTRHVC1zVDEzQQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "745532e66ce0a64a",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:15Z",
-  "source": "The Block (via Google News)",
-  "title": "EVK Vault esyrupUSDC-4 on Ethereum Risk Rating: Grade A- - The Block",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4NzJEbmlQbVUtWlhqMFltanJ5TEJMNmhfWFZKSHVKcF84NTBLN1I1dmNaUW1ERzBDMGx4VmhocEVmRVBGYk5GZm1oUklEd21HcVFrVWh5THN4Tldlb1JYZmxuT3N5LV9BZ2JCeTg0QmpUUVk?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "1aca55424ca3a2fc",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:14Z",
-  "source": "The Block (via Google News)",
-  "title": "Staked msUSD on Ethereum Risk Rating: Grade F - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtWVdVOUZFT0hzZnViZjd2UG1BTlBfTlU5QXhaQktrdFlxenVUMm81dURzMnJBcXo3cmNYQ3hCNVU2ZE8yM1ZRZDBFclhnTllBdUlUczVXM0JDLTdKM1U4MDc3Nlg0dw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "2998dd78c7cf3a76",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:13Z",
-  "source": "The Block (via Google News)",
-  "title": "RWA Prime on Solana Risk Rating: Grade B- - The Block",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iYkxaVm52UkJXLVNQZzRGTkZTR2RYSmNEV2xfZDVhYnZMeENEaWdwMHh1cmpBSVpYWm5VTW9TQUVpazBuSWFNYmN0cXdVWnRFZmo5WFhmX21sN2pvcEJ4ZGFR?oc=5",
-  "trust": 1,
-  "scores": {
-   "sol": 0
-  },
-  "words": {
-   "sol": []
-  },
-  "price_at": {
-   "sol": 60.34000015258789
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "f7adf9b518bc394d",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:20:14Z",
-  "source": "The Block (via Google News)",
-  "title": "Sentora x Spark RLUSD on Ethereum Risk Rating: Grade A - The Block",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Za09TWmRsaEgxZmZGR0lMS2lIODducEE0MWVzUFlXZUtBQk1qYUlGcVh3MHZ0TTZybnE1dkhETzFrLU96SThMMnlCYXpVM0ZBNVV5cEpka0FQMWk4OXNBOGE0RkxldG5IY3RUeGdJUERzdw?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "f946dd5385e12fb5",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:18:38Z",
-  "source": "The Block (via Google News)",
-  "title": "EVK Vault ePYUSD-6 on Ethereum Risk Rating: Grade A- - The Block",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wYXNpSEFRYjhrZU1FQmg0VXRLOW9LUjFCVDBfX3dkdXd0emxyRXZvekZZM2d3VU1saTF5VUZKb2pXNFd4RDd6OGoyY0Q3Nm5VZDdOWWRDMUs3QmQ1X2JPc09hN1VKVEVlNUJjV3B3?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "0002b473f02f51c0",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:00:00Z",
-  "source": "Litecoin news",
-  "title": "Litecoin price on 25 Dec at 10:00 pm ET Prediction & Odds - Litecoin - OG Prediction Markets",
-  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPYTRON2l0Nm50b3NnSjhjeTFTVWtKellNbElZQzRRNzRwRzRNcl9DbGlINC0wQXdIVTVFSGpmR2FaQ25lVFJ1MkpoMkFWck5FZEd1Y3dDSEp1LVJjclRQZGJzTTR1bDJKQVU3Tm5jbWJnS01DN2sw?oc=5",
-  "trust": 1,
-  "scores": {
-   "ltc": 0
-  },
-  "words": {
-   "ltc": []
-  },
-  "price_at": {
-   "ltc": 41.7130012512207
-  },
-  "price_after": {},
-  "move_pct": {}
- },
- {
-  "key": "58f724384df393e7",
-  "seen": "2026-12-26T03:52:08Z",
-  "published": "2026-12-26T03:03:57Z",
-  "source": "Ethereum news",
-  "title": "ETH price range on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOE5BYlZfckh1eWVOM3RTUmFYb1ZmUEdVZ0RCUG5JdDhXRXVpRUE2cU93WG1QMzNiOVhNVVVXdmxMZlJHeEcxWl9BbVNiSWJnUVdjcUFvdnNacG9tVDA5SmN3WGhBYWd1MnZyVldjc0JCN2tHSmFrc1MzQ3dseHloZy1PREdON1hoUTBTM2tKUjhDSmg5WDM5Vm93S005eVZJdGNEZTNBQTFkdkNIaFY1cVdZeXJ5S1E?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": 0
-  },
-  "words": {
-   "eth": []
-  },
-  "price_at": {
-   "eth": 1570.050048828125
   },
   "price_after": {},
   "move_pct": {}
@@ -84290,6 +84284,76 @@
   },
   "price_at": {
    "eth": 1575.72998046875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "ac315cb23ade8612",
+  "seen": "2026-12-27T03:55:15Z",
+  "published": "2026-12-26T05:03:28Z",
+  "source": "Financial Times",
+  "title": "When do you call time on a party? - Financial Times",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT0U2TVhqMU9vME1kSlJscjVjMEd6cVFudWw2VExuUlBGN1VsVm4taHB1WUJUb0NjM2huMkRlV2VCd3A5RmxJZ2Q2NnhlV1N4bjd5N1lMb094eUU4b1plNDNyWmRrODhLUUNSVGpzQzJocEZtdFNNUS1WS2lkQ2VQbWRrZzU?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "fd3df128a2a1db85",
+  "seen": "2026-12-27T03:55:15Z",
+  "published": "2026-12-27T02:00:10Z",
+  "source": "Financial Times",
+  "title": "Japan\u2019s infrastructure \u2018time bombs\u2019 - Financial Times",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVm1xb0JRNnpwamY5dktiZTZtWXVnQng5QXo1YjcwZXE1SFFNYUlKSEZHbW9WVFMxMTlXRGw2b0FueUp2WjFZLVdmdGJVTlBKeER2d3B2MlczN0Z4ZWZQbnczeGFOclF5OEtiZk45Sk1zNjZ4ZjhNTi15RXB6SmtQckF5enA?oc=5",
+  "trust": 1,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "86c2ba61850aea82",
+  "seen": "2026-12-27T03:55:15Z",
+  "published": "2026-12-27T03:02:48Z",
+  "source": "Ethereum news",
+  "title": "ETH price range on Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX241SUdBb2VXSDRIcjJvY3FEVi02UW5tenFUZVh6b3V5UTZocm5HMXpMWmdDQWR2TUpldl9weUpoSHoxOWIxNExoYjlxWENUNGJXSnJJXzVua2ZuR191TEpYUEFPWTcwNEVfSmNzSWxoT2ZEVVBBd0NxaG1JQ2UyMnJYS0hxa01rSEdSMUdSZG5KM1RYdjV5a0ZUcHg3Tk1EMlRta0xqY3JMSDVxWVBsTHdFR052Q1U?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1577.949951171875
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "c0073ea2ca3b7485",
+  "seen": "2026-12-27T03:55:15Z",
+  "published": "2026-12-27T03:04:47Z",
+  "source": "Ethereum news",
+  "title": "ETH price at 11 PM EST on Dec 26, 2026 - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUN2Y0FHeFFDQ1RVYjFXMDZUWkdJMzYtaUdwbExxZXo3enlhMmJRU3NieW1nRW9qT0pPNnA0d0VFdlJBZ1VGVk1QQWJxWjFzZ1prbFFOUDI1ZmlSQzZXQ3dwN0paNElWaGJtbVJtUlNjZVZWOWRtcUlmaGZMWE44SUFUekdfMzVRNzZPdW15Z1BsTTJiNHU5REkxXzBXWktNdGtuUTZ3SV9XdHc1T25lTA?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1577.949951171875
   },
   "price_after": {},
   "move_pct": {}

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T02:54:18Z",
+ "time": "2026-12-27T03:55:15Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,185.45 is below its 50-day average (56,073.39); 20-day change +6.0%",
+   "note": "price 49,244.49 is below its 50-day average (56,074.57); 20-day change +6.1%",
    "news_score_24h": -8.0,
    "market_open": true,
-   "price": 49185.4492,
+   "price": 49244.4883,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,575.73 is below its 50-day average (1,649.52); 20-day change +10.1%",
+   "note": "price 1,577.95 is below its 50-day average (1,649.56); 20-day change +10.2%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 1575.73,
+   "price": 1577.95,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.80 is below its 50-day average (42.29); 20-day change +20.6%",
+   "note": "price 41.83 is below its 50-day average (42.29); 20-day change +20.7%",
    "news_score_24h": -9.0,
    "market_open": true,
-   "price": 41.802,
+   "price": 41.83,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.51 is below its 50-day average (67.18); 20-day change -2.8%",
+   "note": "price 59.78 is below its 50-day average (67.19); 20-day change -2.4%",
    "news_score_24h": -9.0,
    "market_open": true,
-   "price": 59.51,
+   "price": 59.78,
    "currency": "USD"
   }
  ],
@@ -142,15 +142,15 @@
   },
   "Trends Journal (site, via Google News)": {
    "ok": true,
-   "items": 5
+   "items": 6
   },
   "ITM Trading (gold & silver dealer)": {
    "ok": true,
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": true,
-   "items": 15
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
   },
   "Francis Hunt interviews (via Google News)": {
    "ok": true,
@@ -277,5 +277,5 @@
   "sol": -9.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 6
+ "new_headlines": 4
 }

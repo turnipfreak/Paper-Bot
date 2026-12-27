@@ -421,10 +421,13 @@ feeds:
 
   # Risk-warning feeds: hacks, exchange trouble, regulators, forced selling.
   # These mostly produce bad-news scores, which trip the news brake.
+  # 27 Dec: trust 1 -> 0. Scorecard: 43% right direction over 455 headlines (noise), and its
+  # stories about small unrelated projects kept every coin below the news sell level.
+  # Still logged and graded, so it can earn trust back.
   - name: RISK - crypto hacks & exploits
     url: https://news.google.com/rss/search?q=crypto+hack+OR+exploit+OR+%22exchange+hacked%22+OR+%22rug+pull%22+OR+drained&hl=en-GB&gl=GB&ceid=GB:en
     assets: [btc, eth, ltc, sol]
-    trust: 1
+    trust: 0
     match_topic: true
 
   - name: RISK - Rekt News (hack reports, via Google News)

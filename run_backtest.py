@@ -1,9 +1,11 @@
 """
-Replay the past 12 months: what would the bot's rules have done, day by day,
-with fees? Compared against simply buying and holding.
+Replay the past 12 months (or more): what would the bot's rules have done, day
+by day, with fees? Compared against simply buying and holding.
 Note: old headlines aren't available from the free feeds, so the replay uses
 the price rules only (no news brake).
 Run it yourself any time: python run_backtest.py
+Longer replay:              python run_backtest.py --years 10
+Decide once a week only:    python run_backtest.py --years 10 --weekly
 """
 import pandas as pd
 
@@ -19,7 +21,8 @@ def max_drawdown(values):
     return round(worst * 100, 2)
 
 
-def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=None, max_pos=None):
+def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=None, max_pos=None,
+         years=1, weekly=False):
     cfg = tb.load_config()
     if start_cash is not None:
         cfg["starting_cash_eur"] = start_cash
@@ -33,7 +36,7 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
     tradeable = [a for a in cfg["assets"] if a.get("trade")]
     tickers = tb.all_tickers(cfg)
     if daily is None:
-        daily = tb.fetch_daily(tickers, period="2y").sort_index()
+        daily = tb.fetch_daily(tickers, period=f"{int(years) + 1}y").sort_index()
     if daily.empty or tb.FX_TICKER not in daily.columns:
         raise SystemExit("!! Could not get price history from Yahoo Finance - try the replay again later.")
 
@@ -49,8 +52,14 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
                     glitches.append(f"{a['name']}: {ch:.0%} one-day move on {d_.date()} - probably bad data")
     for g in glitches:
         print("!! DATA CHECK:", g)
-    start_date = daily.index[-1] - pd.Timedelta(days=365)
+    start_date = daily.index[-1] - pd.Timedelta(days=round(365.25 * years))
     dates = daily.index[daily.index >= start_date]
+    # weekly mode: only look at the rules on the last trading day of each week
+    if weekly:
+        wk = pd.Series(dates, index=dates).groupby([dates.isocalendar().year, dates.isocalendar().week]).max()
+        decide_days = set(wk.values)
+    else:
+        decide_days = set(dates)
 
     # rolling indicators per asset (only past data at each date - no peeking ahead)
     ind = {}
@@ -75,7 +84,7 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
                 continue
             prices_eur[a["id"]] = tb.to_eur(float(s.iloc[-1]), a["currency"], float(fx.loc[d]))
         equity = tb.portfolio_value(pf, prices_eur)
-        for a in tradeable:
+        for a in (tradeable if d in decide_days else []):
             aid = a["id"]
             if aid not in ind or d not in ind[aid]["close"].index:
                 continue          # that market was shut that day
@@ -107,23 +116,37 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
             s = s / fx.reindex(s.index).ffill().bfill()
         if len(s) < 2:
             return None, []
+        first_day[ticker] = s.index[0]
         norm = (s / s.iloc[0] * start_cash).round(2)
         return round((s.iloc[-1] / s.iloc[0] - 1) * 100, 2), [
             {"date": i.strftime("%Y-%m-%d"), "equity": float(v)} for i, v in norm.items()]
 
+    first_day = {}
+    late = lambda t: (f" (history only from {first_day[t]:%Y-%m})"
+                      if t in first_day and first_day[t] - dates[0] > pd.Timedelta(days=30) else "")
     comparisons, curves = [], {"Bot (paper rules)": curve}
     for a in tradeable:
         r, _ = hold_return(a["ticker"], a["currency"])
         if r is not None:
-            comparisons.append({"name": "Just hold: " + a["name"], "return_pct": r})
+            comparisons.append({"name": "Just hold: " + a["name"] + late(a["ticker"]), "return_pct": r})
     eq_returns = [c["return_pct"] for c in comparisons]
     if eq_returns:
         comparisons.insert(0, {"name": "Just hold all of them equally", "return_pct": round(sum(eq_returns) / len(eq_returns), 2)})
     for b in cfg.get("benchmarks", []):
         r, c = hold_return(b["ticker"], b["currency"])
         if r is not None:
-            comparisons.append({"name": "Benchmark: " + b["name"], "return_pct": r})
+            comparisons.append({"name": "Benchmark: " + b["name"] + late(b["ticker"]), "return_pct": r})
             curves[b["name"]] = c
+
+    # year by year: did the rules keep working as the world changed?
+    def by_year(points):
+        ser = pd.Series({pd.Timestamp(p["date"]): p["equity"] for p in points}).sort_index()
+        out, prev = {}, ser.iloc[0]
+        for y, grp in ser.groupby(ser.index.year):
+            out[str(y)] = round((grp.iloc[-1] / prev - 1) * 100, 2)
+            prev = grp.iloc[-1]
+        return out
+    years_table = {name: by_year(pts) for name, pts in curves.items() if len(pts) > 1}
 
     result = {
         "generated": iso(now_utc()),
@@ -135,9 +158,15 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
         "still_holding": list(pf["positions"].keys()),
         "comparisons": comparisons, "curves": curves, "trade_list": trades,
         "data_warnings": glitches,
+        "years": years, "weekly": weekly, "by_year_pct": years_table,
+        "cagr_pct": round(((final / start_cash) ** (1 / max(len(curve) / 365.25, 1e-9)) - 1) * 100, 2)
+                    if years > 1 else None,
         "note": "Price rules only - old headlines aren't available, so no news brake in the replay. "
                 "Everything, including 'Just hold' and the benchmarks, is valued in euros. "
-                "One year is a small sample: a good result may be luck.",
+                + ("Decisions made once a week (last trading day), not every day. " if weekly else "")
+                + ("The asset list was picked in 2026, with hindsight - treat a long replay as a rough guide. "
+                   "Assets with shorter history only join once they have 50 days of prices. "
+                   if years > 1 else "One year is a small sample: a good result may be luck."),
     }
     result["min_fee_eur"] = float(cfg["fees"].get("min_fee_eur", 0))
     save_json(out, result)
@@ -147,6 +176,10 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
           f"({result['trades']} trades, EUR {result['fees_paid_eur']} fees, worst dip {result['max_drawdown_pct']}%)")
     for c in comparisons:
         print(f"   {c['return_pct']:+7.2f}%  {c['name']}")
+    if years > 1:
+        print("Year by year (%):")
+        for name, row in years_table.items():
+            print(f"   {name[:30]:30} " + "  ".join(f"{y}:{v:+.1f}" for y, v in row.items()))
 
 
 def small_account(sizes=(200,), min_fees=(1, 3), spreads=(None, 50)):
@@ -178,4 +211,7 @@ if __name__ == "__main__":
     if "--small" in sys.argv:
         small_account()
     else:
-        main()
+        yrs = int(sys.argv[sys.argv.index("--years") + 1]) if "--years" in sys.argv else 1
+        wkly = "--weekly" in sys.argv
+        name = "backtest.json" if yrs == 1 and not wkly else f"backtest_{yrs}y{'_weekly' if wkly else ''}.json"
+        main(years=yrs, weekly=wkly, out=name)

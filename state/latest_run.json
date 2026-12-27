@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T21:39:30Z",
+ "time": "2026-12-27T22:42:45Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 89.26 is below its 50-day average (90.32); 20-day change +7.2%",
-   "news_score_24h": 2.0,
+   "news_score_24h": 4.0,
    "market_open": false,
    "price": 89.26,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,513.16 is below its 50-day average (55,550.95); 20-day change +4.5%",
-   "news_score_24h": 9.0,
+   "note": "price 49,424.21 is below its 50-day average (55,549.17); 20-day change +4.3%",
+   "news_score_24h": 5.0,
    "market_open": true,
-   "price": 49513.1602,
+   "price": 49424.2109,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,581.97 is below its 50-day average (1,636.48); 20-day change +9.7%",
-   "news_score_24h": -1.0,
+   "note": "price 1,580.03 is below its 50-day average (1,636.44); 20-day change +9.6%",
+   "news_score_24h": -3.0,
    "market_open": true,
-   "price": 1581.97,
+   "price": 1580.03,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
-   "action": "SELL",
-   "note": "price 42.06 is below its 50-day average (42.09); 20-day change +19.9%",
-   "news_score_24h": -1.0,
+   "action": "WAIT",
+   "note": "price 41.72 is below its 50-day average (42.09); 20-day change +18.9%",
+   "news_score_24h": -4.0,
    "market_open": true,
-   "price": 42.055,
+   "price": 41.72,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.18 is below its 50-day average (66.60); 20-day change +1.6%",
-   "news_score_24h": -6.0,
+   "note": "price 59.92 is below its 50-day average (66.60); 20-day change +1.1%",
+   "news_score_24h": -9.0,
    "market_open": true,
-   "price": 60.18,
+   "price": 59.92,
    "currency": "USD"
   }
  ],
@@ -138,15 +138,15 @@
   },
   "Jumbo news": {
    "ok": true,
-   "items": 47
+   "items": 48
   },
   "Greek economy (Athens stock exchange)": {
    "ok": true,
    "items": 50
   },
   "ITM Trading (gold & silver dealer)": {
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.itmtrading.com', port=443): Read timed out. (read timeout=20)"
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
    "ok": true,
@@ -256,22 +256,22 @@
  "news_scores_24h": {
   "silver": 0.0,
   "silver_miners": -1.0,
-  "oil": 2.0,
+  "oil": 4.0,
   "nbg": -1.0,
   "motor_oil": -1.0,
   "jumbo": -1.0,
   "gold": 1.0,
-  "brent_crude": 2.0,
+  "brent_crude": 4.0,
   "eurusd": 1.0,
   "gbpeur": 0.0,
   "dollar_index": 1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 9.0,
-  "eth": -1.0,
-  "ltc": -1.0,
-  "sol": -6.0
+  "btc": 5.0,
+  "eth": -3.0,
+  "ltc": -4.0,
+  "sol": -9.0
  },
  "eurusd": 1.0704345703125,
- "new_headlines": 24
+ "new_headlines": 29
 }

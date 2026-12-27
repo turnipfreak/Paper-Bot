@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T04:55:47Z",
+ "time": "2026-12-27T05:49:49Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,155.15 is below its 50-day average (56,072.79); 20-day change +5.9%",
+   "note": "price 49,231.63 is below its 50-day average (56,074.32); 20-day change +6.1%",
    "news_score_24h": -9.0,
    "market_open": true,
-   "price": 49155.1484,
+   "price": 49231.6289,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,575.78 is below its 50-day average (1,649.52); 20-day change +10.1%",
+   "note": "price 1,577.36 is below its 50-day average (1,649.55); 20-day change +10.2%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 1575.78,
+   "price": 1577.36,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.69 is below its 50-day average (42.28); 20-day change +20.3%",
+   "note": "price 41.82 is below its 50-day average (42.29); 20-day change +20.7%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 41.688,
+   "price": 41.818,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.87 is below its 50-day average (67.19); 20-day change -2.3%",
+   "note": "price 59.95 is below its 50-day average (67.19); 20-day change -2.1%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 59.87,
+   "price": 59.95,
    "currency": "USD"
   }
  ],
@@ -157,8 +157,8 @@
    "items": 10
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
+   "ok": true,
+   "items": 15
   },
   "Predictive History (Substack)": {
    "ok": false,
@@ -254,7 +254,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 34
+   "items": 33
   }
  },
  "news_scores_24h": {

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-28T02:57:54Z",
+ "time": "2026-12-28T04:02:10Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 89.26 is below its 50-day average (90.32); 20-day change +7.2%",
-   "news_score_24h": 9.0,
+   "news_score_24h": 10.5,
    "market_open": false,
    "price": 89.26,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 51.25 is below its 50-day average (59.11); 20-day change -4.1%",
-   "news_score_24h": -5.0,
+   "news_score_24h": -6.5,
    "market_open": false,
    "price": 51.25,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 48,518.40 is below its 50-day average (55,531.05); 20-day change +2.4%",
-   "news_score_24h": 3.0,
+   "note": "price 48,517.07 is below its 50-day average (55,531.03); 20-day change +2.3%",
+   "news_score_24h": 5.0,
    "market_open": true,
-   "price": 48518.3984,
+   "price": 48517.0703,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,559.20 is below its 50-day average (1,636.02); 20-day change +8.1%",
-   "news_score_24h": -4.0,
+   "note": "price 1,561.62 is below its 50-day average (1,636.07); 20-day change +8.3%",
+   "news_score_24h": -3.0,
    "market_open": true,
-   "price": 1559.2,
+   "price": 1561.62,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.73 is below its 50-day average (42.09); 20-day change +19.0%",
-   "news_score_24h": -5.0,
+   "note": "price 41.66 is below its 50-day average (42.09); 20-day change +18.8%",
+   "news_score_24h": -4.0,
    "market_open": true,
-   "price": 41.733,
+   "price": 41.662,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.16 is below its 50-day average (66.58); 20-day change -0.1%",
-   "news_score_24h": -9.0,
+   "note": "price 59.30 is below its 50-day average (66.59); 20-day change +0.1%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 59.16,
+   "price": 59.3,
    "currency": "USD"
   }
  ],
@@ -153,8 +153,8 @@
    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
+   "ok": true,
+   "items": 15
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -250,28 +250,28 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 45
+   "items": 46
   }
  },
  "news_scores_24h": {
   "silver": 0.0,
   "silver_miners": -1.0,
-  "oil": 9.0,
+  "oil": 10.5,
   "nbg": -1.0,
-  "motor_oil": -5.0,
+  "motor_oil": -6.5,
   "jumbo": -1.0,
   "gold": 1.0,
-  "brent_crude": 9.0,
+  "brent_crude": 10.5,
   "eurusd": 1.0,
   "gbpeur": 0.0,
   "dollar_index": 1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 3.0,
-  "eth": -4.0,
-  "ltc": -5.0,
-  "sol": -9.0
+  "btc": 5.0,
+  "eth": -3.0,
+  "ltc": -4.0,
+  "sol": -7.0
  },
- "eurusd": 1.0688328742980957,
- "new_headlines": 24
+ "eurusd": 1.0680338144302368,
+ "new_headlines": 34
 }

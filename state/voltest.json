@@ -1,0 +1,29 @@
+{
+ "asset": "silver",
+ "ticker": "PHAG.L",
+ "started": "2026-12-29T09:02:40Z",
+ "start_cash": 1000.0,
+ "start_price_eur": 36.46499252868746,
+ "portfolio": {
+  "cash": 1000.0,
+  "positions": {}
+ },
+ "rest_until": null,
+ "trades": [],
+ "equity": [
+  {
+   "time": "2026-12-29T09:02:40Z",
+   "value": 1000.0,
+   "hold_value": 1000.0
+  }
+ ],
+ "name": "Silver (WisdomTree Physical Silver, London)",
+ "last_run": "2026-12-29T09:02:40Z",
+ "last_price_eur": 36.465,
+ "action": "WAIT",
+ "note": "volatility 47%, rank 37 of 100 (buys at 25 or less, sells at 80 or more)",
+ "volatility_pct": 47.0,
+ "rank": 37,
+ "value": 1000.0,
+ "hold_value": 1000.0
+}

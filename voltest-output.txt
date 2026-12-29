@@ -1,0 +1,7 @@
+volatility test: fake value €1,000.00 from €1,000.00 (just holding would be €1,000.00)  WAIT: market closed - volatility 47%, rank 37 of 100 (buys at 25 or less, sells at 80 or more)
+volatility replay Silver (WisdomTree Physical Silver, London) (2016-12-28 to 2026-12-24):
+     -19.6%  worst dip -45.92%  21 round trips (8 won, 8 stops)  invested 50%  halves -14.5/-6.0  Volatility rule (this test)
+     +18.1%  worst dip -42.89%  110 round trips (45 won, 0 stops)  invested 43%  halves +5.6/+11.8  Main bot's 50-day rule, silver only
+    +146.4%  worst dip -63.12%  0 round trips (0 won, 0 stops)  invested 100%  halves +26.8/+94.4  Just hold
+     -26.3%  worst dip -51.91%  16 round trips (5 won, 7 stops)  invested 44%  halves -22.4/-5.0  Volatility rule, buying at rank 15 instead
+      -7.5%  worst dip -47.01%  24 round trips (10 won, 9 stops)  invested 54%  halves +2.5/-9.8  Volatility rule, buying at rank 35 instead

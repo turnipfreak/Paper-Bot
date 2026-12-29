@@ -381,8 +381,14 @@ feeds:
     match_topic: true
 
   # ---------------- added 29 Dec: China and Russia angle ----------------
-  - name: South China Morning Post
-    url: https://news.google.com/rss/search?q=site:scmp.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+hormuz+OR+dollar+OR+euro+when:2d&hl=en-GB&gl=GB&ceid=GB:en
+  - name: South China Morning Post (business)
+    url: https://www.scmp.com/rss/92/feed
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, eurusd, dollar_index]
+    trust: 1
+    match_topic: true
+
+  - name: South China Morning Post (China economy)
+    url: https://www.scmp.com/rss/318421/feed
     assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, eurusd, dollar_index]
     trust: 1
     match_topic: true

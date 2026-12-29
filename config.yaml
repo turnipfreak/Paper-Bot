@@ -401,6 +401,12 @@ feeds:
     trust: 0
     match_topic: true
 
+  - name: Greek Reporter
+    url: https://greekreporter.com/feed/
+    assets: [nbg, motor_oil, jumbo, oil, brent_crude]
+    trust: 1
+    match_topic: true
+
   # ---------------- added 13 Dec: currency specialists ----------------
   - name: TradingView (euro & dollar news)
     url: https://news.google.com/rss/search?q=site:tradingview.com/news+EUR%2FUSD+OR+EURUSD+OR+%22euro%22+OR+%22dollar+index%22+OR+GBP%2FEUR+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en

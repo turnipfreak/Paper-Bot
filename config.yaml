@@ -380,6 +380,21 @@ feeds:
     trust: 1
     match_topic: true
 
+  # ---------------- added 29 Dec: China and Russia angle ----------------
+  - name: South China Morning Post
+    url: https://news.google.com/rss/search?q=site:scmp.com+silver+OR+gold+OR+oil+OR+brent+OR+opec+OR+hormuz+OR+dollar+OR+euro+when:2d&hl=en-GB&gl=GB&ceid=GB:en
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, eurusd, dollar_index]
+    trust: 1
+    match_topic: true
+
+  # Russian state-funded, so watch only for now. trust: 0 = headlines are logged
+  # and graded on the "News vs price" scorecard, but never move a trade.
+  - name: RT (Russia Today, state-funded)
+    url: https://www.rt.com/rss/
+    assets: [silver, silver_miners, gold, oil, brent_crude, motor_oil, eurusd, dollar_index]
+    trust: 0
+    match_topic: true
+
   # ---------------- added 13 Dec: currency specialists ----------------
   - name: TradingView (euro & dollar news)
     url: https://news.google.com/rss/search?q=site:tradingview.com/news+EUR%2FUSD+OR+EURUSD+OR+%22euro%22+OR+%22dollar+index%22+OR+GBP%2FEUR+OR+sterling&hl=en-GB&gl=GB&ceid=GB:en

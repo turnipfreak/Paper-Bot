@@ -1,5 +1,5 @@
 {
- "time": "2026-12-29T18:21:12Z",
+ "time": "2026-12-29T18:26:34Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,30 +66,30 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,856.40 is below its 50-day average (54,485.70); 20-day change -5.1%",
+   "note": "price 47,812.06 is below its 50-day average (54,484.81); 20-day change -5.2%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 47856.3984,
+   "price": 47812.0586,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,529.17 is below its 50-day average (1,613.38); 20-day change +1.3%",
-   "news_score_24h": -3.0,
+   "note": "price 1,529.46 is below its 50-day average (1,613.39); 20-day change +1.3%",
+   "news_score_24h": -2.0,
    "market_open": true,
-   "price": 1529.17,
+   "price": 1529.46,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.72 is below its 50-day average (41.65); 20-day change +10.6%",
+   "note": "price 39.60 is below its 50-day average (41.65); 20-day change +10.3%",
    "news_score_24h": -3.0,
    "market_open": true,
-   "price": 39.715,
+   "price": 39.603,
    "currency": "USD"
   },
   {
@@ -129,8 +129,8 @@
    "items": 50
   },
   "National Bank of Greece news": {
-   "ok": false,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22National+Bank+of+Greece%22&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "items": 50
   },
   "Motor Oil Hellas news": {
    "ok": true,
@@ -212,6 +212,10 @@
    "ok": true,
    "items": 50
   },
+  "Greek Reporter": {
+   "ok": true,
+   "items": 20
+  },
   "TradingView (euro & dollar news)": {
    "ok": true,
    "items": 50
@@ -262,7 +266,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 44
+   "items": 43
   }
  },
  "news_scores_24h": {
@@ -280,10 +284,10 @@
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
   "btc": 0.0,
-  "eth": -3.0,
+  "eth": -2.0,
   "ltc": -3.0,
   "sol": -1.0
  },
  "eurusd": 1.06326425075531,
- "new_headlines": 47
+ "new_headlines": 25
 }

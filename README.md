@@ -68,6 +68,13 @@ After big changes, re-run the past-year replay: *Actions → Re-run past-year re
   scorecard keeps learning) but makes no trades. Set it back to `false` to resume.
 - **Stop it completely**: *Actions → Hourly paper trading run → ⋯ → Disable workflow*.
 
+## Volatility test (separate fake pot)
+A second way of trading silver, run beside the main bot with its own fake €1,000: buy when the
+price has been calm, sell when it turns wild. It's a simplified take on Francis Hunt's
+(The Market Sniper) argument against moving averages. The dashboard shows it live, plus a
+10-year replay against the main bot's 50-day rule and simply holding. Settings are in the
+`voltest:` section of `config.yaml`; set `enabled: false` to switch it off.
+
 ## Start again from scratch
 Delete the `state` folder in the repository (open it, ⋯ menu → *Delete directory*), then
 run the workflow once.

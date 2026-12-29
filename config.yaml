@@ -66,6 +66,22 @@ grid:
       cash_eur: 100
 
 # ---------------------------------------------------------------------
+#  VOLATILITY TEST (separate fake pot - never touches the main bot)
+#  Buys when the price has been calm, sells when it turns wild.
+#  "Rank" = how jumpy it is now against the past year (0 calmest, 100 wildest).
+# ---------------------------------------------------------------------
+voltest:
+  enabled: true               # false = switch the volatility test off
+  asset: silver               # any id from the assets list below
+  cash_eur: 1000              # fake euros for this test (only used when it first starts)
+  vol_days: 20                # how many days "jumpy" is measured over
+  buy_below_rank: 25          # buy when it's in the calmest quarter of the past year
+  sell_above_rank: 80         # sell when it's in the wildest fifth
+  stop_loss_pct: 10           # sell if the price falls this far below what it paid
+  rest_days: 20               # trading days to rest after that
+  replay_years: 10            # how far back the replay goes
+
+# ---------------------------------------------------------------------
 #  WHAT THE BOT WATCHES
 #  trade: true  -> the bot can buy and sell it (with fake money)
 #  trade: false -> watched for information only

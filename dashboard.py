@@ -70,6 +70,16 @@ def safe_grid_data(cfg):
         return None
 
 
+def vol_data(cfg):
+    """What the dashboard needs from the volatility test (None = switched off)."""
+    if not (cfg.get("voltest") or {}).get("enabled"):
+        return None
+    st = load_json("voltest.json", None)
+    if st:
+        st = dict(st, equity=st["equity"][-2000:], trades=st["trades"][-60:])
+    return {"live": st, "backtest": load_json("voltest_backtest.json", None)}
+
+
 def build():
     cfg = tb.load_config()
     names = {a["id"]: a["name"] for a in cfg["assets"]}
@@ -88,6 +98,7 @@ def build():
         "headlines": load_json("headlines.json", [])[-60:],
         "bench_names": {b["id"]: b["name"] for b in cfg.get("benchmarks", [])},
         "grid": safe_grid_data(cfg),
+        "vol": vol_data(cfg),
     }
     tb.DOCS.mkdir(exist_ok=True)
     html = TEMPLATE.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
@@ -140,6 +151,14 @@ a{color:var(--accent)}
 <h2 style="font-size:15px;margin:16px 0 6px">Grid trades</h2><div class="scroll"><table id="gridTrades"></table></div>
 <h2 style="font-size:15px;margin:16px 0 6px">Would it have worked? Replay of the past months</h2>
 <div class="scroll"><table id="gridBt"></table></div><div class="small" id="gridBtNote"></div></div>
+
+<div class="card" id="volCard" style="display:none"><h2>Volatility test: buy calm, sell wild (separate fake pot)</h2>
+<div class="small" style="margin-bottom:8px">An idea from Francis Hunt (The Market Sniper), simplified. Rank 0 = the calmest the price has been in a year, 100 = the wildest. Fake money, no borrowing. Ignores news and trends.</div>
+<div class="grid" id="volTiles"></div><div class="small" id="volNow"></div>
+<canvas id="volChart"></canvas>
+<h2 style="font-size:15px;margin:16px 0 6px">Volatility test trades</h2><div class="scroll"><table id="volTrades"></table></div>
+<h2 style="font-size:15px;margin:16px 0 6px">Would it have worked? Replay of the past years</h2>
+<div class="scroll"><table id="volBt"></table></div><div class="small" id="volBtNote"></div></div>
 
 <div class="card scroll"><h2>News source scorecard</h2>
 <div class="small" style="margin-bottom:8px">When a source's headline looked good or bad for an asset, did the price move that way over the next 24 hours? 50% is a coin flip. Needs a few weeks of data before it means anything.</div>
@@ -246,6 +265,32 @@ if (G){
       eur(r.final_eur)+` <span class="small">from ${eur(c.cash_eur)}</span>`, pct(r.return_pct), pct(r.hold_return_pct), r.round_trips, r.stops, `<span class="down">${r.worst_dip_pct}%</span>`])));
     table("gridBt",["Coin","Gap between rungs","Ended with","Grid return","Just holding","Round trips","Safety stops","Worst dip"],rows);
     document.getElementById("gridBtNote").textContent = (GB.coins[0]?GB.coins[0].period+". ":"") + GB.note;
+  }
+}
+
+const V = D.vol;
+if (V){
+  document.getElementById("volCard").style.display = "";
+  const S = V.live;
+  const vt = S ? [["Pot now", eur(S.value)], ["Return", pct((S.value/S.start_cash-1)*100)], ["Just holding instead", pct((S.hold_value/S.start_cash-1)*100)],
+                  ["Volatility rank", S.rank+" / 100"], ["Now", `<span class="pill ${S.action}">${S.action}</span>`]]
+               : [["Volatility test", "starts on the next run"]];
+  document.getElementById("volTiles").innerHTML = vt.map(([k,v])=>`<div class="card tile" style="margin:0"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+  if (S) document.getElementById("volNow").textContent = S.name + ": " + S.note;
+  if (S && S.equity.length > 1 && window.Chart) new Chart(document.getElementById("volChart"),{type:"line",data:{labels:S.equity.map(e=>e.time.slice(5,16).replace("T"," ")),
+    datasets:[{label:"Volatility test",data:S.equity.map(e=>e.value),borderColor:palette[0],borderWidth:2.5,pointRadius:0,tension:.2},
+              {label:"Just holding",data:S.equity.map(e=>e.hold_value),borderColor:palette[1],borderWidth:1.5,pointRadius:0,tension:.2,borderDash:[4,3]}]},
+    options:{interaction:{mode:"index",intersect:false},scales:{x:{ticks:{maxTicksLimit:8}},y:{ticks:{callback:v=>"€"+v}}},plugins:{legend:{labels:{boxWidth:12}}}}});
+  else document.getElementById("volChart").style.display = "none";
+  table("volTrades",["Time","","Value","Fee","Profit","Why"],(S?S.trades:[]).slice().reverse().map(t=>[
+    fmtT(t.time).slice(0,16), `<span class="pill ${t.side}">${t.side}</span>`, eur(t.value_eur), eur(t.fee_eur),
+    t.pnl_eur==null?"":`<span class="${t.pnl_eur>=0?'up':'down'}">${eur(t.pnl_eur)}</span>`, esc(t.reason)]));
+  const VB = V.backtest;
+  if (VB){
+    table("volBt",["Rule","Return","First half","Second half","Worst dip","Round trips (won)","Safety stops","Time invested"],
+      VB.rows.map((r,i)=>[(i?"":"<b>")+esc(r.name)+(i?"":"</b>"), pct(r.return_pct), pct(r.first_half_pct), pct(r.second_half_pct),
+        `<span class="down">${r.worst_dip_pct}%</span>`, `${r.round_trips} (${r.wins})`, r.stops, r.days_invested_pct+"%"]));
+    document.getElementById("volBtNote").textContent = VB.period + ". " + VB.note + (VB.data_warnings.length ? "  DATA WARNING: " + VB.data_warnings.join("; ") : "");
   }
 }
 

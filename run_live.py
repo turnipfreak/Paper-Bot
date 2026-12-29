@@ -254,6 +254,13 @@ def main():
     except (Exception, SystemExit) as ex:
         print("!! grid test failed this hour (main bot unaffected):", str(ex)[:300])
 
+    # volatility test (fake money, separate pot) - same rule: never stops the main bot
+    try:
+        import voltest
+        voltest.run(cfg, latest=latest, eurusd=eurusd)
+    except (Exception, SystemExit) as ex:
+        print("!! volatility test failed this hour (main bot unaffected):", str(ex)[:300])
+
     import analyse
     analyse.main(quiet=True)
 

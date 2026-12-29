@@ -1,5 +1,5 @@
 {
- "time": "2026-12-29T18:18:39Z",
+ "time": "2026-12-29T18:21:12Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 47,897.99 is below its 50-day average (54,486.53); 20-day change -5.0%",
+   "note": "price 47,856.40 is below its 50-day average (54,485.70); 20-day change -5.1%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 47897.9883,
+   "price": 47856.3984,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,530.02 is below its 50-day average (1,613.40); 20-day change +1.4%",
+   "note": "price 1,529.17 is below its 50-day average (1,613.38); 20-day change +1.3%",
    "news_score_24h": -3.0,
    "market_open": true,
-   "price": 1530.02,
+   "price": 1529.17,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.82 is below its 50-day average (41.65); 20-day change +10.9%",
+   "note": "price 39.72 is below its 50-day average (41.65); 20-day change +10.6%",
    "news_score_24h": -3.0,
    "market_open": true,
-   "price": 39.824,
+   "price": 39.715,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 58.92 is below its 50-day average (65.52); 20-day change -5.6%",
+   "note": "price 58.79 is below its 50-day average (65.51); 20-day change -5.8%",
    "news_score_24h": -1.0,
    "market_open": true,
-   "price": 58.92,
+   "price": 58.79,
    "currency": "USD"
   }
  ],
@@ -114,7 +114,7 @@
   },
   "Silver miners news": {
    "ok": true,
-   "items": 29
+   "items": 28
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -129,8 +129,8 @@
    "items": 50
   },
   "National Bank of Greece news": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22National+Bank+of+Greece%22&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Motor Oil Hellas news": {
    "ok": true,
@@ -200,7 +200,11 @@
    "ok": true,
    "items": 50
   },
-  "South China Morning Post": {
+  "South China Morning Post (business)": {
+   "ok": true,
+   "items": 50
+  },
+  "South China Morning Post (China economy)": {
    "ok": true,
    "items": 50
   },
@@ -258,7 +262,7 @@
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
    "ok": true,
-   "items": 42
+   "items": 44
   }
  },
  "news_scores_24h": {
@@ -281,5 +285,5 @@
   "sol": -1.0
  },
  "eurusd": 1.06326425075531,
- "new_headlines": 131
+ "new_headlines": 47
 }

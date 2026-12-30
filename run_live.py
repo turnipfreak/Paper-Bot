@@ -254,6 +254,13 @@ def main():
     except (Exception, SystemExit) as ex:
         print("!! grid test failed this hour (main bot unaffected):", str(ex)[:300])
 
+    # half-and-half test (fake money, separate pot) - same rule: never stops the main bot
+    try:
+        import halfgrid
+        halfgrid.run(cfg)
+    except (Exception, SystemExit) as ex:
+        print("!! half-and-half test failed this hour (main bot unaffected):", str(ex)[:300])
+
     # volatility test (fake money, separate pot) - same rule: never stops the main bot
     try:
         import voltest

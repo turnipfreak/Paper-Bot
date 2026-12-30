@@ -80,6 +80,16 @@ def vol_data(cfg):
     return {"live": st, "backtest": load_json("voltest_backtest.json", None)}
 
 
+def half_data(cfg):
+    """What the dashboard needs from the half-and-half test (None = switched off)."""
+    if not (cfg.get("halfgrid") or {}).get("enabled"):
+        return None
+    st = load_json("halfgrid.json", None)
+    if st:
+        st = {"equity": st["equity"][-2000:], "coins": list(st["coins"].values())}
+    return {"live": st, "backtest": load_json("halfgrid_backtest.json", None)}
+
+
 def build():
     cfg = tb.load_config()
     names = {a["id"]: a["name"] for a in cfg["assets"]}
@@ -99,6 +109,7 @@ def build():
         "bench_names": {b["id"]: b["name"] for b in cfg.get("benchmarks", [])},
         "grid": safe_grid_data(cfg),
         "vol": vol_data(cfg),
+        "half": half_data(cfg),
     }
     tb.DOCS.mkdir(exist_ok=True)
     html = TEMPLATE.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
@@ -151,6 +162,13 @@ a{color:var(--accent)}
 <h2 style="font-size:15px;margin:16px 0 6px">Grid trades</h2><div class="scroll"><table id="gridTrades"></table></div>
 <h2 style="font-size:15px;margin:16px 0 6px">Would it have worked? Replay of the past months</h2>
 <div class="scroll"><table id="gridBt"></table></div><div class="small" id="gridBtNote"></div></div>
+
+<div class="card" id="halfCard" style="display:none"><h2>Half-and-half test: hold some, grid the rest (separate fake pot)</h2>
+<div class="small" style="margin-bottom:8px">Half of each coin is bought and held, half runs the grid. All three versions started at the same moment with the same money. Half-and-half always lands between the other two; the question is whether the smaller dips are worth it. Fake money.</div>
+<div class="grid" id="halfTiles"></div>
+<canvas id="halfChart"></canvas>
+<h2 style="font-size:15px;margin:16px 0 6px">Would it have worked? Replay of the past year</h2>
+<div class="scroll"><table id="halfBt"></table></div><div class="small" id="halfBtNote"></div></div>
 
 <div class="card" id="volCard" style="display:none"><h2>Volatility test: buy calm, sell wild (separate fake pot)</h2>
 <div class="small" style="margin-bottom:8px">An idea from Francis Hunt (The Market Sniper), simplified. Rank 0 = the calmest the price has been in a year, 100 = the wildest. Fake money, no borrowing. Ignores news and trends.</div>
@@ -265,6 +283,26 @@ if (G){
       eur(r.final_eur)+` <span class="small">from ${eur(c.cash_eur)}</span>`, pct(r.return_pct), pct(r.hold_return_pct), r.round_trips, r.stops, `<span class="down">${r.worst_dip_pct}%</span>`])));
     table("gridBt",["Coin","Gap between rungs","Ended with","Grid return","Just holding","Round trips","Safety stops","Worst dip"],rows);
     document.getElementById("gridBtNote").textContent = (GB.coins[0]?GB.coins[0].period+". ":"") + GB.note;
+  }
+}
+
+const HF = D.half;
+if (HF){
+  document.getElementById("halfCard").style.display = "";
+  const E = HF.live ? HF.live.equity : [], last = E[E.length-1];
+  const ht = last ? [["Half-and-half", last.half], ["Grid only", last.grid], ["Just holding", last.hold]].map(([k,v])=>[k, `${eur(v)} <span class="small">${pct((v/last.start-1)*100)}</span>`])
+                  : [["Half-and-half test", "starts on the next run"]];
+  document.getElementById("halfTiles").innerHTML = ht.map(([k,v])=>`<div class="card tile" style="margin:0"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+  if (E.length > 1 && window.Chart) new Chart(document.getElementById("halfChart"),{type:"line",data:{labels:E.map(e=>e.time.slice(5,16).replace("T"," ")),
+    datasets:[["Half-and-half","half"],["Grid only","grid"],["Just holding","hold"]].map(([l,k],i)=>({label:l,data:E.map(e=>e[k]),borderColor:palette[i],borderWidth:i?1.5:2.5,pointRadius:0,tension:.2,borderDash:i?[4,3]:[]}))},
+    options:{interaction:{mode:"index",intersect:false},scales:{x:{ticks:{maxTicksLimit:8}},y:{ticks:{callback:v=>"€"+v}}},plugins:{legend:{labels:{boxWidth:12}}}}});
+  else document.getElementById("halfChart").style.display = "none";
+  const HB = HF.backtest;
+  if (HB){
+    const dip = v => `<span class="down">${v}%</span>`;
+    table("halfBt",["","Dates","Half-and-half","Grid only","Just holding","Worst dip: half","Worst dip: grid","Worst dip: holding"],
+      HB.rows.map(r=>[esc(r.name), esc(r.period), pct(r.return_pct.half), pct(r.return_pct.grid), pct(r.return_pct.hold), dip(r.worst_dip_pct.half), dip(r.worst_dip_pct.grid), dip(r.worst_dip_pct.hold)]));
+    document.getElementById("halfBtNote").textContent = HB.note;
   }
 }
 

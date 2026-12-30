@@ -66,6 +66,16 @@ grid:
       cash_eur: 100
 
 # ---------------------------------------------------------------------
+#  HALF-AND-HALF TEST (separate fake pot - the grid test above is untouched)
+#  Holds part of each coin and runs the grid on the rest. Uses the coins,
+#  cash and ladder settings from grid: above. Changing hold_pct only affects
+#  a fresh start (delete state/halfgrid.json to restart it).
+# ---------------------------------------------------------------------
+halfgrid:
+  enabled: true               # false = switch the half-and-half test off
+  hold_pct: 50                # % of each coin's pot that is simply bought and held
+
+# ---------------------------------------------------------------------
 #  VOLATILITY TEST (separate fake pot - never touches the main bot)
 #  Buys when the price has been calm, sells when it turns wild.
 #  "Rank" = how jumpy it is now against the past year (0 calmest, 100 wildest).

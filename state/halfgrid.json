@@ -1,0 +1,192 @@
+{
+ "coins": {
+  "ltc": {
+   "id": "ltc",
+   "name": "Litecoin",
+   "ticker": "LTC-EUR",
+   "start_cash": 100.0,
+   "hold_share": 0.5,
+   "start_price": 37.15599822998047,
+   "started": "2026-12-30T18:53:06Z",
+   "hold_units": 2.6913554947720906,
+   "ladder": {
+    "id": "ltc",
+    "name": "Litecoin",
+    "ticker": "LTC-EUR",
+    "start_cash": 100.0,
+    "cash": 100.0,
+    "start_price": 37.15599822998047,
+    "started": "2026-12-30T18:53:06Z",
+    "last_bar": "2026-12-30T17:00:00Z",
+    "stopped_until": null,
+    "round_trips": 0,
+    "profit_eur": 0.0,
+    "stops": 0,
+    "fees_eur": 0.0,
+    "centre": 37.15599822998047,
+    "slice_eur": 25.0,
+    "rungs": [
+     {
+      "buy": 36.227098274230954,
+      "sell": 37.132775731086724,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 35.321420817375184,
+      "sell": 36.20445633780956,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 34.4383852969408,
+      "sell": 35.29934492936432,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 33.57742566451728,
+      "sell": 34.41686130613021,
+      "units": 0.0,
+      "cost": 0.0
+     }
+    ]
+   },
+   "last_price": 37.14400100708008,
+   "values": {
+    "half": 99.98,
+    "grid": 100.0,
+    "hold": 99.97
+   }
+  },
+  "eth": {
+   "id": "eth",
+   "name": "Ethereum",
+   "ticker": "ETH-EUR",
+   "start_cash": 100.0,
+   "hold_share": 0.5,
+   "start_price": 1468.6800537109375,
+   "started": "2026-12-30T18:53:06Z",
+   "hold_units": 0.06808834895478316,
+   "ladder": {
+    "id": "eth",
+    "name": "Ethereum",
+    "ticker": "ETH-EUR",
+    "start_cash": 100.0,
+    "cash": 100.0,
+    "start_price": 1468.6800537109375,
+    "started": "2026-12-30T18:53:06Z",
+    "last_bar": "2026-12-30T17:00:00Z",
+    "stopped_until": null,
+    "round_trips": 0,
+    "profit_eur": 0.0,
+    "stops": 0,
+    "fees_eur": 0.0,
+    "centre": 1468.6800537109375,
+    "slice_eur": 25.0,
+    "rungs": [
+     {
+      "buy": 1431.963052368164,
+      "sell": 1467.7621286773679,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 1396.1639760589599,
+      "sell": 1431.0680754604336,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 1361.2598766574858,
+      "sell": 1395.2913735739228,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 1327.2283797410487,
+      "sell": 1360.4090892345748,
+      "units": 0.0,
+      "cost": 0.0
+     }
+    ]
+   },
+   "last_price": 1472.199951171875,
+   "values": {
+    "half": 100.12,
+    "grid": 100.0,
+    "hold": 100.24
+   }
+  },
+  "sol": {
+   "id": "sol",
+   "name": "Solana",
+   "ticker": "SOL-EUR",
+   "start_cash": 100.0,
+   "hold_share": 0.5,
+   "start_price": 55.5099983215332,
+   "started": "2026-12-30T18:53:06Z",
+   "hold_units": 1.8014772657848996,
+   "ladder": {
+    "id": "sol",
+    "name": "Solana",
+    "ticker": "SOL-EUR",
+    "start_cash": 100.0,
+    "cash": 100.0,
+    "start_price": 55.5099983215332,
+    "started": "2026-12-30T18:53:06Z",
+    "last_bar": "2026-12-30T17:00:00Z",
+    "stopped_until": null,
+    "round_trips": 0,
+    "profit_eur": 0.0,
+    "stops": 0,
+    "fees_eur": 0.0,
+    "centre": 55.5099983215332,
+    "slice_eur": 25.0,
+    "rungs": [
+     {
+      "buy": 54.12224836349487,
+      "sell": 55.47530457258224,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 52.7691921544075,
+      "sell": 54.08842195826768,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 51.44996235054731,
+      "sell": 52.73621140931099,
+      "units": 0.0,
+      "cost": 0.0
+     },
+     {
+      "buy": 50.16371329178362,
+      "sell": 51.41780612407821,
+      "units": 0.0,
+      "cost": 0.0
+     }
+    ]
+   },
+   "last_price": 55.459999084472656,
+   "values": {
+    "half": 99.95,
+    "grid": 100.0,
+    "hold": 99.91
+   }
+  }
+ },
+ "trades": [],
+ "equity": [
+  {
+   "time": "2026-12-30T18:53:06Z",
+   "start": 300.0,
+   "half": 300.06,
+   "grid": 300.0,
+   "hold": 300.12
+  }
+ ],
+ "last_run": "2026-12-30T18:53:06Z"
+}

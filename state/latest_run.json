@@ -1,15 +1,15 @@
 {
- "time": "2026-12-30T07:13:31Z",
+ "time": "2026-12-30T08:16:31Z",
  "status": "Trading normally.",
  "decisions": [
   {
    "asset": "silver",
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
-   "note": "market closed - price 37.65 is below its 50-day average (42.83); 20-day change -4.3%",
+   "note": "price 37.62 is below its 50-day average (43.13); 20-day change -0.3%",
    "news_score_24h": 3.0,
-   "market_open": false,
-   "price": 37.65,
+   "market_open": true,
+   "price": 37.62,
    "currency": "USD"
   },
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 88.71 is below its 50-day average (90.05); 20-day change +2.4%",
-   "news_score_24h": 61.0,
+   "news_score_24h": 52.0,
    "market_open": false,
    "price": 88.71,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 53.30 is below its 50-day average (58.79); 20-day change +0.8%",
-   "news_score_24h": -2.5,
+   "news_score_24h": -7.0,
    "market_open": false,
    "price": 53.3,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 48,597.87 is below its 50-day average (54,500.53); 20-day change -3.6%",
-   "news_score_24h": 12.0,
+   "note": "price 48,556.86 is below its 50-day average (53,985.97); 20-day change +3.6%",
+   "news_score_24h": 8.0,
    "market_open": true,
-   "price": 48597.8711,
+   "price": 48556.8594,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,569.14 is below its 50-day average (1,614.18); 20-day change +3.9%",
+   "note": "price 1,572.32 is below its 50-day average (1,603.97); 20-day change +8.6%",
    "news_score_24h": 0.0,
    "market_open": true,
-   "price": 1569.14,
+   "price": 1572.3199,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.61 is below its 50-day average (41.65); 20-day change +10.3%",
-   "news_score_24h": -5.0,
+   "note": "price 39.58 is below its 50-day average (41.42); 20-day change +10.1%",
+   "news_score_24h": -6.0,
    "market_open": true,
-   "price": 39.607,
+   "price": 39.582,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.98 is below its 50-day average (65.54); 20-day change -3.9%",
-   "news_score_24h": -4.0,
+   "note": "price 60.05 is below its 50-day average (65.06); 20-day change +3.8%",
+   "news_score_24h": -5.0,
    "market_open": true,
-   "price": 59.98,
+   "price": 60.05,
    "currency": "USD"
   }
  ],
@@ -114,7 +114,7 @@
   },
   "Silver miners news": {
    "ok": true,
-   "items": 32
+   "items": 31
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -149,12 +149,12 @@
    "items": 10
   },
   "The Market Sniper (Francis Hunt, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCRJ-LnYo_-ILdEmwLNfAr0A"
+   "ok": true,
+   "items": 15
   },
   "Predictive History (Prof. Jiang, YouTube)": {
-   "ok": false,
-   "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC11aHtNnc5bEPLI4jf6mnYg"
+   "ok": true,
+   "items": 15
   },
   "Shipping attacks & UKMTO alerts": {
    "ok": true,
@@ -272,22 +272,22 @@
  "news_scores_24h": {
   "silver": 3.0,
   "silver_miners": 0.0,
-  "oil": 61.0,
+  "oil": 52.0,
   "nbg": 0.0,
-  "motor_oil": -2.5,
+  "motor_oil": -7.0,
   "jumbo": 0.0,
   "gold": -2.5,
-  "brent_crude": 61.0,
+  "brent_crude": 52.0,
   "eurusd": 1.0,
   "gbpeur": 6.0,
   "dollar_index": 1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 12.0,
+  "btc": 8.0,
   "eth": 0.0,
-  "ltc": -5.0,
-  "sol": -4.0
+  "ltc": -6.0,
+  "sol": -5.0
  },
- "eurusd": 1.062699317932129,
- "new_headlines": 64
+ "eurusd": 1.062134861946106,
+ "new_headlines": 41
 }

@@ -5,11 +5,30 @@
  "start_cash": 1000.0,
  "start_price_eur": 36.46499252868746,
  "portfolio": {
-  "cash": 1000.0,
-  "positions": {}
+  "cash": 0.0,
+  "positions": {
+   "silver": {
+    "units": 28.37774039493311,
+    "cost_eur": 1000.0,
+    "since": "2026-12-30T09:55:56Z",
+    "entry_price": 35.16840967994035
+   }
+  }
  },
  "rest_until": null,
- "trades": [],
+ "trades": [
+  {
+   "time": "2026-12-30T09:55:56Z",
+   "asset": "silver",
+   "side": "BUY",
+   "units": 28.37774,
+   "price_eur": 35.1684,
+   "value_eur": 1000.0,
+   "fee_eur": 2.0,
+   "reason": "market is calm: volatility 41%, rank 20 of 100 (buys at 25 or less, sells at 80 or more)",
+   "headlines": []
+  }
+ ],
  "equity": [
   {
    "time": "2026-12-29T09:02:40Z",
@@ -150,15 +169,20 @@
    "time": "2026-12-30T09:03:48Z",
    "value": 1000.0,
    "hold_value": 967.24
+  },
+  {
+   "time": "2026-12-30T09:55:56Z",
+   "value": 998.0,
+   "hold_value": 964.44
   }
  ],
  "name": "Silver (WisdomTree Physical Silver, London)",
- "last_run": "2026-12-30T09:03:48Z",
- "last_price_eur": 35.2703,
- "action": "WAIT",
- "note": "volatility 47%, rank 37 of 100 (buys at 25 or less, sells at 80 or more)",
- "volatility_pct": 47.0,
- "rank": 37,
- "value": 1000.0,
- "hold_value": 967.24
+ "last_run": "2026-12-30T09:55:56Z",
+ "last_price_eur": 35.1684,
+ "action": "BUY",
+ "note": "volatility 41%, rank 20 of 100 (buys at 25 or less, sells at 80 or more)",
+ "volatility_pct": 41.2,
+ "rank": 20,
+ "value": 998.0,
+ "hold_value": 964.44
 }

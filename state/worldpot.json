@@ -1,0 +1,39 @@
+{
+ "name": "World share fund (Vanguard FTSE All-World UCITS, Xetra)",
+ "ticker": "VWCE.DE",
+ "units": 0.0,
+ "paid_in": 0.0,
+ "fees_eur": 0.0,
+ "payments": [],
+ "equity": [],
+ "last_price": 173.13999938964844,
+ "value": 0.0,
+ "last_run": "2026-12-30T19:12:05Z",
+ "next_note": "First payment on the first trading day of 2027-01.",
+ "to_beat": [
+  {
+   "name": "Main bot",
+   "since": "2026-12-13",
+   "test_pct": -0.83,
+   "fund_pct": 4.93
+  },
+  {
+   "name": "Crypto grid",
+   "since": "2026-12-16",
+   "test_pct": 2.87,
+   "fund_pct": 7.09
+  },
+  {
+   "name": "Half-and-half",
+   "since": "2026-12-30",
+   "test_pct": -0.11,
+   "fund_pct": 0.0
+  },
+  {
+   "name": "Silver volatility",
+   "since": "2026-12-29",
+   "test_pct": -1.78,
+   "fund_pct": 0.57
+  }
+ ]
+}

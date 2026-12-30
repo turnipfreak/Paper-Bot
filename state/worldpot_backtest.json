@@ -1,0 +1,43 @@
+{
+ "generated": "2026-12-30T19:12:06Z",
+ "monthly_eur": 100.0,
+ "rows": [
+  {
+   "years": 1,
+   "paid_in": 1200.0,
+   "value": 1294.94,
+   "gain_eur": 94.94,
+   "gain_pct": 7.91,
+   "worst_vs_paid_pct": -5.61,
+   "fund_worst_fall_pct": -8.55
+  },
+  {
+   "years": 3,
+   "paid_in": 3600.0,
+   "value": 4545.33,
+   "gain_eur": 945.33,
+   "gain_pct": 26.26,
+   "worst_vs_paid_pct": -10.98,
+   "fund_worst_fall_pct": -21.07
+  },
+  {
+   "years": 5,
+   "paid_in": 6000.0,
+   "value": 8756.68,
+   "gain_eur": 2756.68,
+   "gain_pct": 45.94,
+   "worst_vs_paid_pct": -12.15,
+   "fund_worst_fall_pct": -21.07
+  },
+  {
+   "years": 7,
+   "paid_in": 8400.0,
+   "value": 13832.14,
+   "gain_eur": 5432.14,
+   "gain_pct": 64.67,
+   "worst_vs_paid_pct": -28.08,
+   "fund_worst_fall_pct": -33.43
+  }
+ ],
+ "note": "Fake-money replay in euros, after fees. These were good years for world shares; the fund can also fall a lot and stay down for years. Past results don't tell you what comes next."
+}

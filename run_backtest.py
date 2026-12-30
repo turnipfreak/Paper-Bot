@@ -91,8 +91,8 @@ def main(start_cash=None, min_fee=None, out="backtest.json", quiet=False, daily=
             c = float(ind[aid]["close"].loc[d]); avg = ind[aid]["avg"].loc[d]; past = ind[aid]["past"].loc[d]
             if pd.isna(avg) or pd.isna(past):
                 continue
-            want = c > avg and c / past - 1 > 0
             holding = aid in pf["positions"]
+            want = tb.trend_wanted(c, float(avg), float(past), holding, float(scfg.get("buffer_pct") or 0) / 100)
             when = d.strftime("%Y-%m-%d")
             why = f"price {c:,.2f} vs {td}-day avg {avg:,.2f}, {md}-day change {c / past - 1:+.1%}"
             if holding and not want:

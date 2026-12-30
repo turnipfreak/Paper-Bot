@@ -42,6 +42,8 @@ def settings(cfg):
     if not 0 < share < 1:
         raise ValueError("config.yaml halfgrid: hold_pct must be between 0 and 100")
     coins = grid.settings(cfg)           # same coins and ladder settings as the grid test
+    for s in coins or []:
+        s["pause_below_days"] = None     # keeps the original always-on grid rule, as a comparison
     return (share, coins) if coins else None
 
 

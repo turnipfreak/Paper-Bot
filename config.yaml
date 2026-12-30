@@ -30,6 +30,10 @@ strategy:
   # AND has risen over the recent period. Otherwise it sits in cash.
   trend_days: 50              # long-run average (trading days)
   momentum_days: 20           # recent period (trading days)
+  # BUFFER (added 30 Dec 2026): the price must be this far past the average, and have
+  # moved at least this much, before the bot buys or sells. Stops it buying and selling
+  # within hours. Tested on 2 years of hourly prices. 0 = off (the old rule).
+  buffer_pct: 2
   news_brake_score: -3        # 24h headline score this low = don't buy
   news_sell_score: -6         # 24h headline score this low = sell (set to null to switch off)
 
@@ -50,6 +54,10 @@ grid:
   stop_loss_pct: 8            # price this far BELOW the lowest rung = sell everything and rest (null = never)
   cooldown_days: 3            # how long to rest after that, then start a fresh ladder
   recentre_after_pct: 5       # holding nothing and price this far ABOVE the start = move the ladder up
+  # PAUSE (added 30 Dec 2026): while a coin is below its average price of the last
+  # this-many days, buy nothing new. Rungs already holding still sell. null = never pause.
+  # The half-and-half test below keeps the old rule, so the two can be compared.
+  pause_below_days: 20
   coins:
     - id: ltc
       name: Litecoin
@@ -74,6 +82,18 @@ grid:
 halfgrid:
   enabled: true               # false = switch the half-and-half test off
   hold_pct: 50                # % of each coin's pot that is simply bought and held
+
+# ---------------------------------------------------------------------
+#  WORLD FUND POT (separate fake pot - the yardstick for everything else)
+#  Same amount every month into one broad world share fund, never sells.
+#  It's a yardstick, not a recommendation to buy this fund.
+# ---------------------------------------------------------------------
+worldpot:
+  enabled: true               # false = switch it off
+  name: World share fund (Vanguard FTSE All-World UCITS, Xetra)
+  ticker: VWCE.DE             # priced in euros
+  monthly_eur: 100            # fake euros paid in each month
+  first_month: "2027-01"      # first payment: the first trading day of this month
 
 # ---------------------------------------------------------------------
 #  VOLATILITY TEST (separate fake pot - never touches the main bot)

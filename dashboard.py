@@ -51,7 +51,7 @@ def grid_data(cfg):
                           "units": units, "value": c["cash"] + units * price,
                           "start_cash": c["start_cash"], "start_price": c["start_price"],
                           "round_trips": c["round_trips"], "profit_eur": c["profit_eur"], "stops": c["stops"],
-                          "stopped_until": c.get("stopped_until"), "started": c["started"],
+                          "stopped_until": c.get("stopped_until"), "paused": c.get("paused"), "started": c["started"],
                           "rungs": c["rungs"]})
     return {"coins": coins,
             "equity": (st or {}).get("equity", [])[-2000:],
@@ -90,6 +90,16 @@ def half_data(cfg):
     return {"live": st, "backtest": load_json("halfgrid_backtest.json", None)}
 
 
+def world_data(cfg):
+    """What the dashboard needs from the world fund pot (None = switched off)."""
+    if not (cfg.get("worldpot") or {}).get("enabled"):
+        return None
+    st = load_json("worldpot.json", None)
+    if st:
+        st = dict(st, equity=st["equity"][-2000:])
+    return {"live": st, "backtest": load_json("worldpot_backtest.json", None)}
+
+
 def build():
     cfg = tb.load_config()
     names = {a["id"]: a["name"] for a in cfg["assets"]}
@@ -110,6 +120,7 @@ def build():
         "grid": safe_grid_data(cfg),
         "vol": vol_data(cfg),
         "half": half_data(cfg),
+        "world": world_data(cfg),
     }
     tb.DOCS.mkdir(exist_ok=True)
     html = TEMPLATE.replace("__DATA__", json.dumps(data, default=str).replace("</", "<\\/"))
@@ -153,6 +164,13 @@ a{color:var(--accent)}
 
 <div class="card scroll"><h2>Latest decisions</h2><table id="decisions"></table></div>
 <div class="card scroll"><h2>Holdings</h2><table id="holdings"></table></div>
+
+<div class="card" id="worldCard" style="display:none"><h2>World fund pot: the yardstick (separate fake pot)</h2>
+<div class="small" style="margin-bottom:8px">The same amount every month into one broad world share fund, never sold. Fake money. Every other test has to beat this to be worth the effort. It's a yardstick, not a tip.</div>
+<div class="grid" id="worldTiles"></div><div class="small" id="worldNow"></div>
+<canvas id="worldChart"></canvas>
+<h2 style="font-size:15px;margin:16px 0 6px">Is each test beating the fund?</h2><div class="scroll"><table id="worldBeat"></table></div>
+<h2 style="font-size:15px;margin:16px 0 6px">Paying in monthly over past years</h2><div class="scroll"><table id="worldBt"></table></div><div class="small" id="worldBtNote"></div></div>
 
 <div class="card" id="gridCard" style="display:none"><h2>Grid test: buy the dip, sell the bounce (separate fake pot)</h2>
 <div class="small" style="margin-bottom:8px">The same ladder you can run by hand on Revolut X with limit orders. Buy rungs sit below the price; each rung that buys sells one step higher. Fake money, no fees (Revolut X limit orders are free). Ignores news and trends.</div>
@@ -270,7 +288,7 @@ if (G){
   document.getElementById("gridLadders").innerHTML = G.coins.map(c=>{
     const rows = c.rungs.slice().reverse().map((r,j)=>{const i=c.rungs.length-j;
       return `<tr><td>Rung ${i}</td><td>${px(r.buy)}</td><td>${px(r.sell)}</td><td>${r.units>0?`<span class="pill BUY">holding</span> ${r.units.toFixed(6)} (paid ${eur(r.cost)})`:`<span class="small">waiting to buy</span>`}</td></tr>`;}).join("");
-    const rest = c.stopped_until ? `<div class="small down">Resting after a safety stop until ${fmtT(c.stopped_until).slice(0,16)}.</div>` : "";
+    const rest = c.stopped_until ? `<div class="small down">Resting after a safety stop until ${fmtT(c.stopped_until).slice(0,16)}.</div>` : (c.paused ? `<div class="small">Paused: the price is below its recent average, so it is buying nothing new.</div>` : "");
     return `<h2 style="font-size:14px;margin:14px 0 4px">${esc(c.name)} &ndash; price now ${px(c.price)} · cash ${eur(c.cash)} · ${c.round_trips} round trips · banked ${eur(c.profit_eur)}</h2>${rest}
       <table><tr><th></th><th>Buys at</th><th>Then sells at</th><th>Status</th></tr>${rows}</table>`;}).join("");
   table("gridTrades",["Time","Coin","","Price","Value","Profit","What happened"],G.trades.slice().reverse().map(t=>[
@@ -279,10 +297,32 @@ if (G){
   const GB = G.backtest;
   if (GB){
     const rows = [];
-    GB.coins.forEach(c=>c.rows.forEach(r=>rows.push([(r.your_setting?"<b>":"")+esc(c.name)+(r.your_setting?"</b>":""), r.spacing_pct+"%"+(r.your_setting?" <span class='small'>(your setting)</span>":""),
+    GB.coins.forEach(c=>c.rows.forEach(r=>rows.push([(r.your_setting?"<b>":"")+esc(c.name)+(r.your_setting?"</b>":""), r.spacing_pct+"%"+(r.your_setting?" <span class='small'>(your setting)</span>":(GB.coins[0].rows.some(q=>q.pause_below_days)&&!r.pause_below_days?" <span class='small'>(old rule, no pause)</span>":"")),
       eur(r.final_eur)+` <span class="small">from ${eur(c.cash_eur)}</span>`, pct(r.return_pct), pct(r.hold_return_pct), r.round_trips, r.stops, `<span class="down">${r.worst_dip_pct}%</span>`])));
     table("gridBt",["Coin","Gap between rungs","Ended with","Grid return","Just holding","Round trips","Safety stops","Worst dip"],rows);
     document.getElementById("gridBtNote").textContent = (GB.coins[0]?GB.coins[0].period+". ":"") + GB.note;
+  }
+}
+
+const WF = D.world;
+if (WF){
+  document.getElementById("worldCard").style.display = "";
+  const S = WF.live, paid = S && S.payments.length;
+  const wt = paid ? [["Paid in", eur(S.paid_in)], ["Worth now", eur(S.value)], ["Gain or loss", pct((S.value/S.paid_in-1)*100)], ["Payments", S.payments.length]]
+                  : [["World fund pot", "waiting for first payment"]];
+  document.getElementById("worldTiles").innerHTML = wt.map(([k,v])=>`<div class="card tile" style="margin:0"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+  if (S) document.getElementById("worldNow").textContent = S.name + ". " + S.next_note;
+  if (paid && S.equity.length > 1 && window.Chart) new Chart(document.getElementById("worldChart"),{type:"line",data:{labels:S.equity.map(e=>e.time.slice(5,16).replace("T"," ")),
+    datasets:[{label:"Worth",data:S.equity.map(e=>e.value),borderColor:palette[0],borderWidth:2.5,pointRadius:0,tension:.2},
+              {label:"Paid in",data:S.equity.map(e=>e.paid_in),borderColor:palette[1],borderWidth:1.5,pointRadius:0,borderDash:[4,3]}]},
+    options:{interaction:{mode:"index",intersect:false},scales:{x:{ticks:{maxTicksLimit:8}},y:{ticks:{callback:v=>"€"+v}}},plugins:{legend:{labels:{boxWidth:12}}}}});
+  else document.getElementById("worldChart").style.display = "none";
+  table("worldBeat",["Test","Since","The test","The fund","Beating it?"],(S?S.to_beat:[]).map(r=>[esc(r.name), esc(r.since), pct(r.test_pct), pct(r.fund_pct), r.test_pct>r.fund_pct?"yes":"no"]));
+  const WB = WF.backtest;
+  if (WB){
+    table("worldBt",["Years","Paid in","Ended with","Gain","Lowest point vs paid in","Fund's biggest fall"],
+      WB.rows.map(r=>[r.years, eur(r.paid_in), eur(r.value), pct(r.gain_pct), `<span class="down">${r.worst_vs_paid_pct}%</span>`, `<span class="down">${r.fund_worst_fall_pct}%</span>`]));
+    document.getElementById("worldBtNote").textContent = WB.note;
   }
 }
 

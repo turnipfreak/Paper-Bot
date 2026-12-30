@@ -364,7 +364,17 @@ def news_scores(headlines, cfg, now, hours=24):
 
 
 # ---------------------------------------------------------------- strategy
-def trend_signal(closes, scfg):
+def trend_wanted(price, avg, past, holding, buffer=0.0):
+    """The trend rule. With a buffer, small wobbles around the average are ignored:
+    to BUY, the price must be clearly above its average and clearly up; to SELL, clearly
+    below its average or clearly down. In between, the bot leaves things as they are."""
+    mom = price / past - 1
+    if holding and buffer:
+        return price >= avg * (1 - buffer) and mom > -buffer
+    return price > avg * (1 + buffer) and mom > buffer
+
+
+def trend_signal(closes, scfg, holding=False):
     """Return (wants_to_hold, plain-English reason) from daily closes."""
     s = closes.dropna()
     td, md = int(scfg["trend_days"]), int(scfg["momentum_days"])
@@ -373,9 +383,12 @@ def trend_signal(closes, scfg):
     price = float(s.iloc[-1])
     avg = float(s.iloc[-td:].mean())
     mom = price / float(s.iloc[-1 - md]) - 1
-    up = price > avg and mom > 0
+    buffer = float(scfg.get("buffer_pct") or 0) / 100
+    up = trend_wanted(price, avg, float(s.iloc[-1 - md]), holding, buffer)
     reason = (f"price {price:,.2f} is {'above' if price > avg else 'below'} its {td}-day average "
               f"({avg:,.2f}); {md}-day change {mom:+.1%}")
+    if up != (price > avg and mom > 0):
+        reason += f" (inside the {buffer:.0%} buffer, so no change)"
     return up, reason
 
 

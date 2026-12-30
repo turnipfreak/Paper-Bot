@@ -12,6 +12,8 @@ Revolut X with limit orders:
   - Safety: if the price falls stop_loss_pct below the lowest rung, it sells
     everything and rests for cooldown_days, then starts a fresh ladder.
   - If the price runs away upwards while it holds nothing, it moves the ladder up.
+  - Pause: while the price is below its average of the last pause_below_days days,
+    it buys nothing new (rungs already holding still sell, and the safety stop still works).
 
 It reads hourly price bars (high and low, not just the last price), so a dip
 that happened between runs still counts - like a real limit order waiting
@@ -32,7 +34,7 @@ import tradebot as tb
 from tradebot import iso, load_json, now_utc, parse_iso, save_json
 
 BAR = timedelta(hours=1)
-BACKTEST_PERIOD = "180d"          # how far back the replay goes (Yahoo keeps ~2 years of hourly bars)
+BACKTEST_DAYS = 180               # how far back the replay goes (Yahoo keeps ~2 years of hourly bars)
 BACKTEST_SPACINGS = [1.5, 2.5, 4.0]
 REFRESH_BACKTEST_DAYS = 7         # re-run the replay automatically once a week
 MAX_TRADES_KEPT = 1000
@@ -51,6 +53,7 @@ def settings(cfg):
         "stop_loss_pct": g.get("stop_loss_pct", 8),
         "cooldown_days": float(g.get("cooldown_days", 3)),
         "recentre_after_pct": g.get("recentre_after_pct", 5),
+        "pause_below_days": g.get("pause_below_days"),
     }
     coins, seen = [], set()
     for c in g.get("coins") or []:
@@ -63,7 +66,7 @@ def settings(cfg):
         s["spacing_pct"] = float(s["spacing_pct"])
         s["levels"] = int(float(s["levels"]))
         s["cooldown_days"] = float(s["cooldown_days"])
-        for k in ("stop_loss_pct", "recentre_after_pct"):
+        for k in ("stop_loss_pct", "recentre_after_pct", "pause_below_days"):
             s[k] = None if s[k] is None else float(s[k])
         s.update(id=str(c["id"]), name=c.get("name", c["id"]), ticker=c["ticker"],
                  cash_eur=float(c.get("cash_eur", 100)))
@@ -160,8 +163,22 @@ def coin_value(c, price):
     return c["cash"] + sum(r["units"] for r in c["rungs"]) * price
 
 
-def step(c, s, when, low, high, close, trades):
+def falling(df, s):
+    """For each hourly bar: was the price below its recent average BEFORE that bar? (never peeks ahead)"""
+    days = s.get("pause_below_days")
+    if not days:
+        return pd.Series(False, index=df.index)
+    n = int(float(days) * 24)
+    return (df["Close"] < df["Close"].rolling(n).mean()).shift(1, fill_value=False)
+
+
+def step(c, s, when, low, high, close, trades, paused=False, prev_close=None):
     """Process one finished hourly bar. Adds any fake trades to `trades`."""
+    if s.get("pause_below_days"):
+        resuming = c.get("paused") and not paused
+        c["paused"] = bool(paused)
+        if resuming and prev_close and not holding(c) and not c.get("stopped_until"):
+            set_ladder(c, s, prev_close)     # the market has moved on: start from today's price
     fee = s["maker_fee_pct"] / 100
     t = parse_iso(when)
 
@@ -193,16 +210,20 @@ def step(c, s, when, low, high, close, trades):
 
     # 2. buys: empty rungs the price dipped to (not one that sold this same hour)
     for i, r in enumerate(c["rungs"]):
+        if paused:
+            break                            # price is falling: no new buys
         if r["units"] == 0 and i not in just_sold and low <= r["buy"]:
             amount = min(c["slice_eur"], c["cash"])
             if amount < c["slice_eur"] * 0.99:
                 continue                     # not enough cash left for a full slice
             f = amount * fee
-            r["units"] = (amount - f) / r["buy"]
+            # after a pause the market can already be below the rung: a real order fills at the market
+            fill = min(r["buy"], prev_close) if s.get("pause_below_days") and prev_close else r["buy"]
+            r["units"] = (amount - f) / fill
             r["cost"] = amount
             c["cash"] -= amount
             c["fees_eur"] += f
-            trades.append({"time": when, "coin": c["id"], "side": "BUY", "price": round(r["buy"], 6),
+            trades.append({"time": when, "coin": c["id"], "side": "BUY", "price": round(fill, 6),
                            "units": round(r["units"], 8), "value_eur": round(amount, 2),
                            "note": f"rung {i + 1} bought the dip"})
 
@@ -255,7 +276,7 @@ def run(cfg=None, quiet=False):
     now = now_utc()
     stamp = iso(now)
     state = load_json("grid.json", {"coins": {}, "trades": [], "equity": []})
-    bars = fetch_bars(sorted({s["ticker"] for s in coins_cfg}), period="5d")
+    bars = fetch_bars(sorted({s["ticker"] for s in coins_cfg}), period=f"{int(max([float(s.get('pause_below_days') or 0) for s in coins_cfg]) + 10)}d")
     new_trades = []
     prices = {}
     for s in coins_cfg:
@@ -283,9 +304,11 @@ def run(cfg=None, quiet=False):
             new_trades.append({"time": stamp, "coin": s["id"], "side": "NEW SETTINGS",
                                "price": round(c["centre"], 6),
                                "note": f"ladder rebuilt with {s['levels']} rungs, {s['spacing_pct']:g}% apart"})
+        fall, prev = falling(df, s), df["Close"].shift(1)
         for ts, row in finished_bars(df, c["last_bar"], now).iterrows():
             when = iso(ts.to_pydatetime())
-            step(c, s, when, float(row["Low"]), float(row["High"]), float(row["Close"]), new_trades)
+            step(c, s, when, float(row["Low"]), float(row["High"]), float(row["Close"]), new_trades,
+                 paused=bool(fall[ts]), prev_close=None if pd.isna(prev[ts]) else float(prev[ts]))
             c["last_bar"] = when
         prices[s["id"]] = float(df["Close"].iloc[-1])
         c["last_price"] = prices[s["id"]]
@@ -329,19 +352,24 @@ def max_drawdown(values):
     return round(worst * 100, 2)
 
 
-def replay(s, df):
-    """Run one coin's ladder over past hourly bars. Returns a summary dict."""
+def replay(s, df, begin=None):
+    """Run one coin's ladder over past hourly bars. Returns a summary dict.
+    Bars before `begin` are only used to work out the pause rule's average."""
+    fall, prev = falling(df, s), df["Close"].shift(1)
+    if begin is not None:
+        df = df[df.index >= begin]
     first = df.iloc[0]
     when0 = iso(df.index[0].to_pydatetime())
     c = new_coin(s, float(first["Close"]), when0)
     trades, values = [], []
     for ts, row in df.iloc[1:].iterrows():
-        step(c, s, iso(ts.to_pydatetime()), float(row["Low"]), float(row["High"]), float(row["Close"]), trades)
+        step(c, s, iso(ts.to_pydatetime()), float(row["Low"]), float(row["High"]), float(row["Close"]), trades,
+             paused=bool(fall[ts]), prev_close=float(prev[ts]))
         values.append(coin_value(c, float(row["Close"])))
     last = float(df["Close"].iloc[-1])
     final = coin_value(c, last)
     return {
-        "spacing_pct": s["spacing_pct"], "levels": s["levels"],
+        "spacing_pct": s["spacing_pct"], "levels": s["levels"], "pause_below_days": s.get("pause_below_days"),
         "final_eur": round(final, 2),
         "return_pct": round((final / s["cash_eur"] - 1) * 100, 2),
         "hold_return_pct": round((last / float(first["Close"]) - 1) * 100, 2),
@@ -358,7 +386,7 @@ def backtest(cfg=None, quiet=False):
     coins_cfg = settings(cfg)
     if not coins_cfg:
         return None
-    bars = fetch_bars(sorted({s["ticker"] for s in coins_cfg}), period=BACKTEST_PERIOD)
+    bars = fetch_bars(sorted({s["ticker"] for s in coins_cfg}), period=f"{BACKTEST_DAYS + 60}d")
     out = {"generated": iso(now_utc()), "coins": [],
            "note": ("Fake-money replay of the same ladder over past hourly prices, starting from the price at the "
                     "beginning. 'Just hold' = put the same money in on day one and do nothing. "
@@ -375,23 +403,26 @@ def backtest(cfg=None, quiet=False):
         return old
     for s in coins_cfg:
         df = bars[s["ticker"]]
+        begin = df.index[-1] - pd.Timedelta(days=BACKTEST_DAYS)
         rows = []
-        for sp in sorted(set(BACKTEST_SPACINGS + [s["spacing_pct"]])):
-            s2 = dict(s, spacing_pct=sp)
-            r = replay(s2, df)
-            r["your_setting"] = (sp == s["spacing_pct"])
+        variants = [dict(s, spacing_pct=sp) for sp in sorted(set(BACKTEST_SPACINGS + [s["spacing_pct"]]))]
+        if s.get("pause_below_days"):
+            variants.append(dict(s, pause_below_days=None))      # the old rule, for comparison
+        for s2 in variants:
+            r = replay(s2, df, begin)
+            r["your_setting"] = (s2 == s)
             if not r["your_setting"]:
                 r.pop("curve")
             rows.append(r)
         out["coins"].append({"id": s["id"], "name": s["name"], "ticker": s["ticker"], "cash_eur": s["cash_eur"],
-                             "period": f"{iso(df.index[0].to_pydatetime())[:10]} to {iso(df.index[-1].to_pydatetime())[:10]}",
+                             "period": f"{iso(begin.to_pydatetime())[:10]} to {iso(df.index[-1].to_pydatetime())[:10]}",
                              "rows": rows})
     save_json("grid_backtest.json", out)
     if not quiet:
         for c in out["coins"]:
             print(f"grid replay {c['name']} ({c['period']}):")
             for r in c["rows"]:
-                mark = " <- your setting" if r["your_setting"] else ""
+                mark = " <- your setting" if r["your_setting"] else ("" if r["pause_below_days"] else " (no pause)")
                 print(f"   gap {r['spacing_pct']}%: {r['return_pct']:+.1f}% ({r['round_trips']} round trips, "
                       f"{r['stops']} stops) vs just holding {r['hold_return_pct']:+.1f}%{mark}")
     return out

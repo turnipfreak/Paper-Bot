@@ -181,7 +181,7 @@ def main():
         series = series.copy()
         if aid in raw_price:          # make sure the latest price is the last point
             series.iloc[-1] = raw_price[aid] if series.index[-1].date() == now.date() else series.iloc[-1]
-        want, why = tb.trend_signal(series, scfg)
+        want, why = tb.trend_signal(series, scfg, holding=aid in pf["positions"])
         ns = round(scores24.get(aid, 0.0), 2)
         holding = aid in pf["positions"]
         recent = [h["title"] for h in reversed(headlines)
@@ -267,6 +267,13 @@ def main():
         voltest.run(cfg, latest=latest, eurusd=eurusd)
     except (Exception, SystemExit) as ex:
         print("!! volatility test failed this hour (main bot unaffected):", str(ex)[:300])
+
+    # world fund pot (fake money, the yardstick) - runs last so it can compare with the others
+    try:
+        import worldpot
+        worldpot.run(cfg)
+    except (Exception, SystemExit) as ex:
+        print("!! world fund pot failed this hour (main bot unaffected):", str(ex)[:300])
 
     import analyse
     analyse.main(quiet=True)

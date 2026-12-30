@@ -1,40 +1,17 @@
 name: Re-run past-year replay
-
 on:
-  workflow_dispatch:          # run by hand after changing settings in config.yaml
-
+  workflow_dispatch:
 permissions:
-  contents: write
-
+  contents: read
 concurrency:
-  group: paper-bot
-  cancel-in-progress: false
-
+  group: experiment
 jobs:
-  backtest:
+  x:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main           # latest results, even if this run waited in the queue
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-      - run: pip install -r requirements.txt
-      - run: python run_backtest.py && python run_backtest.py --small
-      - run: python grid.py --backtest || echo "grid replay failed - main replay results are still saved"
-      - run: python halfgrid.py --backtest || echo "half-and-half replay failed - main replay results are still saved"
-      - run: python worldpot.py --backtest || echo "world fund replay failed - main replay results are still saved"
-      - run: python voltest.py --backtest || echo "volatility replay failed - main replay results are still saved"
-      - run: python dashboard.py
-      - name: Save results
-        run: |
-          git config user.name "paper-bot"
-          git config user.email "paper-bot@users.noreply.github.com"
-          git add state docs
-          git diff --cached --quiet || git commit -m "Backtest $(date -u +'%Y-%m-%d %H:%M') UTC"
-          # if anything else saved in the meantime, keep both - this run's files win any clash
-          git pull --rebase -X theirs --quiet
-          git push
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - run: python experiment.py

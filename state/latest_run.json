@@ -1,5 +1,5 @@
 {
- "time": "2026-12-30T18:51:24Z",
+ "time": "2026-12-30T18:56:52Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 86.31 is below its 50-day average (89.89); 20-day change +0.5%",
-   "news_score_24h": 13.5,
+   "news_score_24h": 15.0,
    "market_open": false,
    "price": 86.31,
    "currency": "EUR"
@@ -66,20 +66,20 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 48,339.76 is below its 50-day average (53,981.62); 20-day change +3.1%",
+   "note": "price 48,270.65 is below its 50-day average (53,980.24); 20-day change +3.0%",
    "news_score_24h": 4.0,
    "market_open": true,
-   "price": 48339.7617,
+   "price": 48270.6484,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,559.36 is below its 50-day average (1,603.71); 20-day change +7.7%",
+   "note": "price 1,557.79 is below its 50-day average (1,603.68); 20-day change +7.6%",
    "news_score_24h": -4.0,
    "market_open": true,
-   "price": 1559.36,
+   "price": 1557.79,
    "currency": "USD"
   },
   {
@@ -96,10 +96,10 @@
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 58.76 is below its 50-day average (65.03); 20-day change +1.5%",
+   "note": "price 58.70 is below its 50-day average (65.03); 20-day change +1.4%",
    "news_score_24h": -23.5,
    "market_open": true,
-   "price": 58.76,
+   "price": 58.7,
    "currency": "USD"
   }
  ],
@@ -114,7 +114,7 @@
   },
   "Silver miners news": {
    "ok": true,
-   "items": 37
+   "items": 38
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -272,12 +272,12 @@
  "news_scores_24h": {
   "silver": -4.0,
   "silver_miners": -5.0,
-  "oil": 13.5,
+  "oil": 15.0,
   "nbg": -3.5,
   "motor_oil": -17.5,
   "jumbo": -3.5,
   "gold": -2.0,
-  "brent_crude": 13.5,
+  "brent_crude": 15.0,
   "eurusd": -1.0,
   "gbpeur": 3.0,
   "dollar_index": 4.0,
@@ -288,6 +288,6 @@
   "ltc": -9.0,
   "sol": -23.5
  },
- "eurusd": 1.060333013534546,
- "new_headlines": 63
+ "eurusd": 1.0605578422546387,
+ "new_headlines": 8
 }

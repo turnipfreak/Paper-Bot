@@ -1,290 +1,5 @@
 [
  {
-  "key": "d0fd05fb83552ced",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-27T00:03:01Z",
-  "source": "RISK - liquidations, ETF flows & stablecoin depegs",
-  "title": "Ethereum Falls Below $2,400, Breaks 50-Day Moving Average; October ETF Outflows Reach $955 Million - BigGo Finance",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iUFlRZDhyQTBuYkdOWjI4TjM1VjB3empwWWdic3BaZ3hic25QTzMzTmg3S2gxbDFaT2hOdXY1VF9uMnpodmVSS29yOVZXTzdNV3pSX0lRUWpfeGJaZHZRV1FNREFjdGc1ZVFYR3hJNU05V09Vb0E?oc=5",
-  "trust": 1,
-  "scores": {
-   "eth": -2
-  },
-  "words": {
-   "eth": [
-    "-falls",
-    "-outflows"
-   ]
-  },
-  "price_at": {
-   "eth": 1561.6199951171875
-  },
-  "price_after": {
-   "eth": 1580.3399658203125
-  },
-  "move_pct": {
-   "eth": 1.199
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "6060b5590bd69dae",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-28T02:52:00Z",
-  "source": "RISK - liquidations, ETF flows & stablecoin depegs",
-  "title": "Bitcoin Long Liquidations Total $6.79 Million Across Three Exchanges - TOKENPOST",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zb01zaXdJLU1aaVRZVko5WllGanRtaE04a24yTFB6Y1ZLdVFmQk1RbVJnSXdaWndWTGNaTEdOcVZuY0gwRkdTclpZYldNZDRUQ2NRa0drbG03Zw?oc=5",
-  "trust": 1,
-  "scores": {
-   "btc": -1
-  },
-  "words": {
-   "btc": [
-    "-liquidations"
-   ]
-  },
-  "price_at": {
-   "btc": 48517.0703125
-  },
-  "price_after": {
-   "btc": 49133.5703125
-  },
-  "move_pct": {
-   "btc": 1.271
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "2eb6f1e9dcd61dde",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-28T02:18:29Z",
-  "source": "Silver market headlines",
-  "title": "Silver Price Faces Increasing Negative Pressure \u2013 Analysis- 28-12-2026 - Economies.com",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUMxdnJOWTZuSWQxNTB3VjB4WmFILTV5bEdKejRMa1lIeFpieEdCX19pVnhRWFRKYjZSX3JDRk5tMEhCU0luZUtQWkpYeGpTWWIxOW1qYXFOYnBPRE94SGc5X1Y4SEMxdGxZd2puanZQcmpXRHJmQm04U3loc1JxTU5WOVR1RElHc0czSWx4c0VZZS1tX0lSb2IxQ0JLY1lEbEVuX2s5MFloMUY4eUtoTFd6MU40RzlPWktwX3FiaXh6YWFPckpzVy1oRG5ERzJOd2dmU2RB?oc=5",
-  "trust": 1,
-  "scores": {
-   "silver": 0,
-   "silver_miners": 0
-  },
-  "words": {
-   "silver": [],
-   "silver_miners": []
-  },
-  "price_at": {
-   "silver": 38.494998931884766,
-   "silver_miners": 29.940000534057617
-  },
-  "price_after": {
-   "silver": 38.95000076293945,
-   "silver_miners": 30.350000381469727
-  },
-  "move_pct": {
-   "silver": 1.182,
-   "silver_miners": 1.369
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "95b9847fee23824f",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-27T15:30:12Z",
-  "source": "eKathimerini business (Greek paper, English)",
-  "title": "Fewer options in the market for \u2018My Home III\u2019 beneficiaries - eKathimerini.com",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaExqS1JYdlh6Tk50NmpqOGo1emFpTkJlZFhTam9xSk1pd2VqNUpaajZlMzdlOUpJU094NkZ1SnpaRVU5b1dJcXRjV2cySTZLNW5KeDNzUzdDb25OMUcxZ1M3MDRCNExTQmYxMXVUc2RWV0h1bEN4d1ppSURxcEpWWjZWWkd0Z3RPSHRxbDVscEV5b2xoaWNta052Sk9UeGtZU0JKOGsxVjJtTi02UUlMcjZhU1J0UQ?oc=5",
-  "trust": 1,
-  "scores": {
-   "nbg": 0,
-   "motor_oil": 0,
-   "jumbo": 0
-  },
-  "words": {
-   "nbg": [],
-   "motor_oil": [],
-   "jumbo": []
-  },
-  "price_at": {
-   "nbg": 15.385000228881836,
-   "motor_oil": 51.25,
-   "jumbo": 27.959999084472656
-  },
-  "price_after": {
-   "nbg": 15.699999809265137,
-   "motor_oil": 51.900001525878906,
-   "jumbo": 27.780000686645508
-  },
-  "move_pct": {
-   "nbg": 2.047,
-   "motor_oil": 1.268,
-   "jumbo": -0.644
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "b6c55ca9eb79e57a",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-28T02:24:00Z",
-  "source": "Reuters",
-  "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": -1,
-   "brent_crude": -1,
-   "motor_oil": -1
-  },
-  "words": {
-   "oil": [
-    "-falls"
-   ],
-   "brent_crude": [
-    "-falls"
-   ],
-   "motor_oil": [
-    "-falls"
-   ]
-  },
-  "price_at": {
-   "oil": 89.26000213623047,
-   "brent_crude": 88.16999816894531,
-   "motor_oil": 51.25
-  },
-  "price_after": {
-   "brent_crude": 89.04000091552734,
-   "oil": 89.0,
-   "motor_oil": 51.900001525878906
-  },
-  "move_pct": {
-   "brent_crude": 0.987,
-   "oil": -0.291,
-   "motor_oil": 1.268
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "1cf6b50b7eb14800",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-28T01:42:38Z",
-  "source": "Reuters",
-  "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 0,
-   "brent_crude": 0,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [],
-   "brent_crude": [],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 89.26000213623047,
-   "brent_crude": 88.16999816894531,
-   "motor_oil": 51.25
-  },
-  "price_after": {
-   "brent_crude": 89.04000091552734,
-   "oil": 89.0,
-   "motor_oil": 51.900001525878906
-  },
-  "move_pct": {
-   "brent_crude": 0.987,
-   "oil": -0.291,
-   "motor_oil": 1.268
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "e7465681be63ac5d",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-28T03:09:00Z",
-  "source": "Bloomberg",
-  "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5",
-  "trust": 1.5,
-  "scores": {
-   "oil": 2,
-   "brent_crude": 2,
-   "motor_oil": 0
-  },
-  "words": {
-   "oil": [
-    "+attacks",
-    "+hormuz"
-   ],
-   "brent_crude": [
-    "+attacks",
-    "+hormuz"
-   ],
-   "motor_oil": []
-  },
-  "price_at": {
-   "oil": 89.26000213623047,
-   "brent_crude": 88.16999816894531,
-   "motor_oil": 51.25
-  },
-  "price_after": {
-   "brent_crude": 89.04000091552734,
-   "oil": 89.0,
-   "motor_oil": 51.900001525878906
-  },
-  "move_pct": {
-   "brent_crude": 0.987,
-   "oil": -0.291,
-   "motor_oil": 1.268
-  },
-  "followed": true,
-  "archived": true
- },
- {
-  "key": "4a284b4acae0d894",
-  "seen": "2026-12-28T04:02:10Z",
-  "published": "2026-12-28T01:30:07Z",
-  "source": "Dollar & euro headlines",
-  "title": "EUR/USD Risks Fresh Lows as Bearish Momentum Gains Strength - Action Forex",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDdHRDNWT21kRms0dDNFdElkVElDWjJNNThkd2g3SkhNZXNDVjFJMzI3OXNjWWg2U2dxTXFvNDhiYmdnZVdjWENNTi1WVmFrRFUxUzV2T1VMRUg4b3c5NTJ1d3V2YW9WRWt2ZzBRNGxiMXk5dEdHWEltU2VjVURKZU5EQ3JlT010NGdQMXhyOE1lSEJjRTJ5VDJaMHhwM1JpWm1SWVRlSldjTjlWRkcwdThsQzFMNmx2dlV1M3o5Z1VHNThwWWc?oc=5",
-  "trust": 1,
-  "scores": {
-   "dollar_index": 0,
-   "eurusd": 0,
-   "silver": 0,
-   "gold": 0
-  },
-  "words": {
-   "dollar_index": [],
-   "eurusd": [],
-   "silver": [],
-   "gold": []
-  },
-  "price_at": {
-   "dollar_index": 106.2969970703125,
-   "eurusd": 1.0680338144302368,
-   "silver": 38.494998931884766,
-   "gold": 332.5199890136719
-  },
-  "price_after": {
-   "dollar_index": 106.45800018310547,
-   "eurusd": 1.067008137702942,
-   "silver": 38.95000076293945,
-   "gold": 327.510009765625
-  },
-  "move_pct": {
-   "dollar_index": 0.151,
-   "eurusd": -0.096,
-   "silver": 1.182,
-   "gold": -1.507
-  },
-  "followed": true,
-  "archived": true
- },
- {
   "key": "241cfbe44467da82",
   "seen": "2026-12-28T04:02:10Z",
   "published": "2026-12-28T02:39:35Z",
@@ -76720,6 +76435,209 @@
   },
   "price_at": {
    "sol": 58.7599983215332
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "919bd2dd2e0ca78f",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-29T17:51:58Z",
+  "source": "Reuters",
+  "title": "France loses bird flu-free status with new farm outbreak - Reuters",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekxQOWgxeWtkak4wc1ZBNXV0eXh2V1hBOUYzS0FlN2dwVVpwa051S19kUjhaOU9kRnE5QzZmbU9uMmZkVW93c0VFNHV4SXZiSFRWWEUtU3ZCbU9CX3ZFVl9TQ0NJZWRjekVpZVNLcDdWRk5vc1dtNGUyWVF0a0szZ1ZJV2J0SmlsZXFlMHd3amR0SFdGR0xuMlNGNk5hMEtUYmp1UWZZek1JMEsydWtObVdqd25WZFFXMFFOVU0ycmlGdlI0R0g4?oc=5",
+  "trust": 1.5,
+  "scores": {},
+  "words": {},
+  "price_at": {},
+  "price_after": {},
+  "move_pct": {},
+  "archived": true
+ },
+ {
+  "key": "22e29b0cbbc4c5c0",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-27T22:10:37Z",
+  "source": "Shipping attacks & UKMTO alerts",
+  "title": "JMIC warns of further attacks in Strait of Hormuz as regional maritime incidents reach 251 - Iran International",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxM0xUZGJCLTBibGJmMlZtMDZ1Z2xBaXZHaEhkN0pacGo5Wl9BaGFaenctSGRsclhJVUN5ckk2N0N1TTd1SDFuOFJJQmFBQjBhU2c?oc=5",
+  "trust": 1,
+  "scores": {
+   "oil": 2,
+   "brent_crude": 2,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+attacks",
+    "+hormuz"
+   ],
+   "brent_crude": [
+    "+attacks",
+    "+hormuz"
+   ],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 86.30999755859375,
+   "brent_crude": 84.9800033569336,
+   "motor_oil": 53.150001525878906
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "5907a11a536c4699",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-30T16:05:06Z",
+  "source": "Bloomberg",
+  "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks - Bloomberg",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTc3Y1BkeWplSXB2enk1MUtMVzBELUx3ZWE3VEtodXhxQ0tmdkFfZ1hneldkZzliNExEZ2xaZUN1clNaSXI1cUtzUE5Ddk96anNIaUw5U0xMY3JTUVNPc0tkWlhjUFFMQTZMa3FKOXZzZ2cwcUktRXhNV3ZJelRzX0hvbE9ZaDBWVmN1bW56M0xqSzU4YW02cDBNQlZyM3FpbFhqRWh6ZS1SMkROV0FybUNFU0Y?oc=5",
+  "trust": 1.5,
+  "scores": {
+   "oil": 1,
+   "brent_crude": 1,
+   "motor_oil": 0
+  },
+  "words": {
+   "oil": [
+    "+attacks"
+   ],
+   "brent_crude": [
+    "+attacks"
+   ],
+   "motor_oil": []
+  },
+  "price_at": {
+   "oil": 86.30999755859375,
+   "brent_crude": 84.9800033569336,
+   "motor_oil": 53.150001525878906
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "b1731de84b8e6edf",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-28T01:50:00Z",
+  "source": "TradingView (euro & dollar news)",
+  "title": "Euro set for worst year since 2015; yen on intervention watch - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPck9hVl9PeW8zN3BYV29zdWdydW9XbEdXS0xPRDhwLVJBZVhRUXlVYk9NNWY3OVRwTVdCRndSMVNqX1NqczBfaS1NZ2hFbnVNVE80VDZRZzlQRnI5QUduR0IxdUhVX2ZmdllqV1hrUVU3eEN5TGF6MzZiT0VZMU9CQWd3WmtLSlVXT1VkX3BTNDdhWmJSUW1Wd3UzeVFrTWN5Sld5bmdvVTBBWmc2SmxZbkVUQnFRbG5YSGl3NVBVZEsxSjJGQkVIR3ZR?oc=5",
+  "trust": 1,
+  "scores": {
+   "eurusd": 0
+  },
+  "words": {
+   "eurusd": []
+  },
+  "price_at": {
+   "eurusd": 1.0605578422546387
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "9f46edd93488dee5",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-29T08:00:10Z",
+  "source": "Ethereum news",
+  "title": "Ethereum Price, ETH to USD, Research, News & Fundraising | Blockworks Intel - Blockworks",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWOHpob09nb0ZlWXRkbDNRZDVXRElrdjFWV1NOeHVrMnNOeFpfRFRNRDZJeVp5Zmt4SEp4QS0tZjRzR2lSTzJ0ajFWNE5BbkJ1WVVEakYxQQ?oc=5",
+  "trust": 1,
+  "scores": {
+   "eth": 0
+  },
+  "words": {
+   "eth": []
+  },
+  "price_at": {
+   "eth": 1557.7900390625
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "572fb0eb97b46d7c",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-30T14:03:14Z",
+  "source": "Solana news",
+  "title": "SOL price on Dec 30, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2VzOU9UdVpsZHBxaWpsOHZ3WE1EcTJRanFXNklBdVJINnJmWDVXaDZEVFZyQWxtdHNKLW0tVEJmeHhibl9VMmFSN3RSYWd0V0JSMWhBWGpmcEk4ZnlSeWY0aG1vWlVCTDZxc2x3Ulp1ZFBma0VwMDlRdmw1dDQwelRQeFBNWWJwN1NrSi1IOUp6SmJFWGFGNWhfUkVXSWVxNm9TMzFjcXkwNEpJazhv?oc=5",
+  "trust": 1,
+  "scores": {
+   "sol": 0
+  },
+  "words": {
+   "sol": []
+  },
+  "price_at": {
+   "sol": 58.70000076293945
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "7735a27ae97f954d",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-27T22:15:00Z",
+  "source": "RISK - crypto hacks & exploits",
+  "title": "Are Security Audits Dead? Why Balancer\u2019s Hack Changed How Crypto Thinks - unchainedcrypto.com",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRm1XRU8wTTFrak1tSHRoSnRzNE5RdzBfTjNURnRUem1kQW1Dc05VdGE1b3Vfc0pmbk9ocGJnWEpvUGlUSkhKV3pJemdJMTRqb3JYWjl6TnYzdWxuYjZZTS04R0F5V2J6VTdxUC1JT2lPUHFST3k4SDFTNFlPYnNiRWQzQU4xOEJvV1lGRTl5R05ONG5yNWVNcU9PR1U5bXM?oc=5",
+  "trust": 0,
+  "scores": {
+   "btc": -1,
+   "eth": -1,
+   "ltc": -1,
+   "sol": -1
+  },
+  "words": {
+   "btc": [
+    "-hack"
+   ],
+   "eth": [
+    "-hack"
+   ],
+   "ltc": [
+    "-hack"
+   ],
+   "sol": [
+    "-hack"
+   ]
+  },
+  "price_at": {
+   "btc": 48270.6484375,
+   "eth": 1557.7900390625,
+   "ltc": 39.36399841308594,
+   "sol": 58.70000076293945
+  },
+  "price_after": {},
+  "move_pct": {}
+ },
+ {
+  "key": "417ac375cd52a4c2",
+  "seen": "2026-12-30T18:56:52Z",
+  "published": "2026-12-30T16:06:58Z",
+  "source": "RISK - crypto regulation (SEC, MiCA, ESMA, FCA)",
+  "title": "CBN vs SEC: What Nigeria\u2019s new crypto regulations mean for virtual asset businesses - TechCabal",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWZWOC1nekhzYUxMVmpYLW1sX1EyWHE1Q0dzaXBHUUlJWnYxdUJScTh3MnpneWdFWHFCR0tkRVcyTUxPTFFqQXlIRHdhTmUtSjlPT1pOOVJRNVBKeFVNcDVodXdybG94TTJYS21wSmFyTnA5ck5xdmVqQVV4bDB4d0g4cVZWYmVRQTIwVEhFWEhQNzk5NFlnSGg0VWNkNkhweU02dk94YThXTEZ3eTk4R3Q3TjZkZw?oc=5",
+  "trust": 1,
+  "scores": {
+   "btc": 0,
+   "eth": 0,
+   "ltc": 0,
+   "sol": 0
+  },
+  "words": {
+   "btc": [],
+   "eth": [],
+   "ltc": [],
+   "sol": []
+  },
+  "price_at": {
+   "btc": 48270.6484375,
+   "eth": 1557.7900390625,
+   "ltc": 39.36399841308594,
+   "sol": 58.70000076293945
   },
   "price_after": {},
   "move_pct": {}

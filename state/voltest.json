@@ -234,10 +234,15 @@
    "time": "2026-12-30T19:56:46Z",
    "value": 982.68,
    "hold_value": 949.64
+  },
+  {
+   "time": "2026-12-30T20:52:30Z",
+   "value": 982.68,
+   "hold_value": 949.64
   }
  ],
  "name": "Silver (WisdomTree Physical Silver, London)",
- "last_run": "2026-12-30T19:56:46Z",
+ "last_run": "2026-12-30T20:52:30Z",
  "last_price_eur": 34.6285,
  "action": "HOLD",
  "note": "market closed - volatility 41%, rank 20 of 100 (buys at 25 or less, sells at 80 or more)",

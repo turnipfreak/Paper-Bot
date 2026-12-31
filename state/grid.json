@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 39.42499923706055,
+   "last_price": 38.72700119018555,
    "paused": false
   },
   "eth": {
@@ -87,7 +87,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1548.75,
+   "last_price": 1543.18994140625,
    "paused": false
   },
   "sol": {
@@ -132,7 +132,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 59.02000045776367,
+   "last_price": 58.15999984741211,
    "paused": false
   }
  },
@@ -2896,7 +2896,13 @@
    "value": 314.11,
    "hold_value": 345.43,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-31T14:59:50Z",
+   "value": 313.22,
+   "hold_value": 341.38,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-31T14:05:20Z"
+ "last_run": "2026-12-31T14:59:50Z"
 }

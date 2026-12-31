@@ -1,14 +1,14 @@
 {
- "time": "2026-12-31T12:58:53Z",
+ "time": "2026-12-31T14:03:45Z",
  "status": "Trading normally.",
  "decisions": [
   {
    "asset": "silver",
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
-   "note": "price 38.01 is below its 50-day average (42.54); 20-day change -2.5%",
-   "news_score_24h": -3.0,
-   "market_open": true,
+   "note": "market closed - price 38.01 is below its 50-day average (42.54); 20-day change -2.5%",
+   "news_score_24h": -2.0,
+   "market_open": false,
    "price": 38.01,
    "currency": "USD"
   },
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 86.31 is below its 50-day average (89.70); 20-day change -1.8%",
-   "news_score_24h": 0.0,
+   "news_score_24h": 2.0,
    "market_open": false,
    "price": 86.31,
    "currency": "EUR"
@@ -36,10 +36,10 @@
    "asset": "nbg",
    "name": "National Bank of Greece",
    "action": "WAIT",
-   "note": "price 15.60 is below its 50-day average (16.15); 20-day change -6.9%",
+   "note": "price 15.54 is below its 50-day average (16.15); 20-day change -7.3%",
    "news_score_24h": -0.5,
    "market_open": true,
-   "price": 15.605,
+   "price": 15.54,
    "currency": "EUR"
   },
   {
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "price 53.00 is below its 50-day average (58.17); 20-day change -8.6%",
-   "news_score_24h": -2.5,
+   "news_score_24h": -0.5,
    "market_open": true,
    "price": 53.0,
    "currency": "EUR"
@@ -56,50 +56,50 @@
    "asset": "jumbo",
    "name": "Jumbo",
    "action": "HOLD",
-   "note": "price 27.58 is above its 50-day average (27.07); 20-day change +0.1%",
+   "note": "price 27.68 is above its 50-day average (27.07); 20-day change +0.5%",
    "news_score_24h": -0.5,
    "market_open": true,
-   "price": 27.58,
+   "price": 27.68,
    "currency": "EUR"
   },
   {
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 50,924.06 is below its 50-day average (53,552.78); 20-day change +8.5%",
-   "news_score_24h": 1.0,
+   "note": "price 50,846.27 is below its 50-day average (53,551.23); 20-day change +8.3%",
+   "news_score_24h": 6.0,
    "market_open": true,
-   "price": 50924.0586,
+   "price": 50846.2695,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
-   "action": "SELL",
-   "note": "price 1,636.84 is above its 50-day average (1,596.03); 20-day change +13.0%",
-   "news_score_24h": -6.0,
+   "action": "BRAKE",
+   "note": "news brake on (score -4.0) - price 1,638.56 is above its 50-day average (1,596.07); 20-day change +13.1%",
+   "news_score_24h": -4.0,
    "market_open": true,
-   "price": 1636.84,
+   "price": 1638.5601,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 41.55 is above its 50-day average (41.26); 20-day change +7.5% (inside the 2% buffer, so no change)",
-   "news_score_24h": -18.0,
+   "note": "price 41.54 is above its 50-day average (41.26); 20-day change +7.5% (inside the 2% buffer, so no change)",
+   "news_score_24h": -14.0,
    "market_open": true,
-   "price": 41.551,
+   "price": 41.536,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 62.24 is below its 50-day average (64.64); 20-day change +8.7%",
-   "news_score_24h": -24.5,
+   "note": "price 62.56 is below its 50-day average (64.65); 20-day change +9.2%",
+   "news_score_24h": -19.5,
    "market_open": true,
-   "price": 62.24,
+   "price": 62.56,
    "currency": "USD"
   }
  ],
@@ -270,24 +270,24 @@
   }
  },
  "news_scores_24h": {
-  "silver": -3.0,
+  "silver": -2.0,
   "silver_miners": -3.0,
-  "oil": 0.0,
+  "oil": 2.0,
   "nbg": -0.5,
-  "motor_oil": -2.5,
+  "motor_oil": -0.5,
   "jumbo": -0.5,
-  "gold": -10.5,
-  "brent_crude": 0.0,
-  "eurusd": -4.5,
+  "gold": -11.0,
+  "brent_crude": 2.0,
+  "eurusd": -2.0,
   "gbpeur": -4.0,
-  "dollar_index": 2.5,
+  "dollar_index": 2.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 1.0,
-  "eth": -6.0,
-  "ltc": -18.0,
-  "sol": -24.5
+  "btc": 6.0,
+  "eth": -4.0,
+  "ltc": -14.0,
+  "sol": -19.5
  },
- "eurusd": 1.0590976476669312,
- "new_headlines": 50
+ "eurusd": 1.0586491823196411,
+ "new_headlines": 58
 }

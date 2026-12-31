@@ -17,7 +17,7 @@
     "cash": 100.0,
     "start_price": 37.15599822998047,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2026-12-31T13:00:00Z",
+    "last_bar": "2026-12-31T14:00:00Z",
     "stopped_until": null,
     "round_trips": 0,
     "profit_eur": 0.0,
@@ -52,11 +52,11 @@
      }
     ]
    },
-   "last_price": 38.72700119018555,
+   "last_price": 38.50699996948242,
    "values": {
-    "half": 102.11,
+    "half": 101.82,
     "grid": 100.0,
-    "hold": 104.23
+    "hold": 103.64
    }
   },
   "eth": {
@@ -76,7 +76,7 @@
     "cash": 100.0,
     "start_price": 1468.6800537109375,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2026-12-31T13:00:00Z",
+    "last_bar": "2026-12-31T14:00:00Z",
     "stopped_until": null,
     "round_trips": 0,
     "profit_eur": 0.0,
@@ -111,11 +111,11 @@
      }
     ]
    },
-   "last_price": 1543.18994140625,
+   "last_price": 1525.68994140625,
    "values": {
-    "half": 102.54,
+    "half": 101.94,
     "grid": 100.0,
-    "hold": 105.07
+    "hold": 103.88
    }
   },
   "sol": {
@@ -135,7 +135,7 @@
     "cash": 100.0,
     "start_price": 55.5099983215332,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2026-12-31T13:00:00Z",
+    "last_bar": "2026-12-31T14:00:00Z",
     "stopped_until": null,
     "round_trips": 0,
     "profit_eur": 0.0,
@@ -170,11 +170,11 @@
      }
     ]
    },
-   "last_price": 58.15999984741211,
+   "last_price": 56.81999969482422,
    "values": {
-    "half": 102.39,
+    "half": 101.18,
     "grid": 100.0,
-    "hold": 104.77
+    "hold": 102.36
    }
   }
  },
@@ -355,7 +355,14 @@
    "half": 307.04,
    "grid": 300.0,
    "hold": 314.08
+  },
+  {
+   "time": "2026-12-31T15:55:35Z",
+   "start": 300.0,
+   "half": 304.94,
+   "grid": 300.0,
+   "hold": 309.88
   }
  ],
- "last_run": "2026-12-31T14:59:51Z"
+ "last_run": "2026-12-31T15:55:35Z"
 }

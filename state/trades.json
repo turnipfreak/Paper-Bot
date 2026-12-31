@@ -183,5 +183,21 @@
    "Crypto Liquidations Reach $118 Million in Four Hours as Shorts Lead - TOKENPOST",
    "Crypto Liquidations Reach $43.32 Million Across Three Exchanges - TOKENPOST"
   ]
+ },
+ {
+  "time": "2026-12-31T12:58:53Z",
+  "asset": "eth",
+  "side": "SELL",
+  "units": 1.018241,
+  "price_eur": 1545.5043,
+  "value_eur": 1573.7,
+  "fee_eur": 3.15,
+  "pnl_eur": -16.23,
+  "reason": "bad news burst (score -6.0): price 1,636.84 is above its 50-day average (1,596.03); 20-day change +13.0%",
+  "headlines": [
+   "Lista DAO integrates PancakeSwap aggregator for liquidations and buybacks - Crypto Briefing",
+   "Latvia courts Polish crypto firms while Poland\u2019s MiCA law stays stuck - Crypto Briefing",
+   "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock - TradingView"
+  ]
  }
 ]

@@ -17,7 +17,7 @@
     "cash": 100.0,
     "start_price": 37.15599822998047,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2026-12-31T10:00:00Z",
+    "last_bar": "2026-12-31T12:00:00Z",
     "stopped_until": null,
     "round_trips": 0,
     "profit_eur": 0.0,
@@ -52,11 +52,11 @@
      }
     ]
    },
-   "last_price": 39.20500183105469,
+   "last_price": 39.26499938964844,
    "values": {
-    "half": 102.76,
+    "half": 102.84,
     "grid": 100.0,
-    "hold": 105.51
+    "hold": 105.68
    }
   },
   "eth": {
@@ -76,7 +76,7 @@
     "cash": 100.0,
     "start_price": 1468.6800537109375,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2026-12-31T10:00:00Z",
+    "last_bar": "2026-12-31T12:00:00Z",
     "stopped_until": null,
     "round_trips": 0,
     "profit_eur": 0.0,
@@ -111,11 +111,11 @@
      }
     ]
    },
-   "last_price": 1548.5899658203125,
+   "last_price": 1546.949951171875,
    "values": {
-    "half": 102.72,
+    "half": 102.66,
     "grid": 100.0,
-    "hold": 105.44
+    "hold": 105.33
    }
   },
   "sol": {
@@ -135,46 +135,46 @@
     "cash": 100.0,
     "start_price": 55.5099983215332,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2026-12-31T10:00:00Z",
+    "last_bar": "2026-12-31T12:00:00Z",
     "stopped_until": null,
     "round_trips": 0,
     "profit_eur": 0.0,
     "stops": 0,
     "fees_eur": 0.0,
-    "centre": 55.5099983215332,
+    "centre": 58.97999954223633,
     "slice_eur": 25.0,
     "rungs": [
      {
-      "buy": 54.12224836349487,
-      "sell": 55.47530457258224,
+      "buy": 57.505499553680416,
+      "sell": 58.94313704252242,
       "units": 0.0,
       "cost": 0.0
      },
      {
-      "buy": 52.7691921544075,
-      "sell": 54.08842195826768,
+      "buy": 56.06786206483841,
+      "sell": 57.469558616459366,
       "units": 0.0,
       "cost": 0.0
      },
      {
-      "buy": 51.44996235054731,
-      "sell": 52.73621140931099,
+      "buy": 54.66616551321744,
+      "sell": 56.03281965104787,
       "units": 0.0,
       "cost": 0.0
      },
      {
-      "buy": 50.16371329178362,
-      "sell": 51.41780612407821,
+      "buy": 53.299511375387006,
+      "sell": 54.631999159771674,
       "units": 0.0,
       "cost": 0.0
      }
     ]
    },
-   "last_price": 57.93000030517578,
+   "last_price": 59.02000045776367,
    "values": {
-    "half": 102.18,
+    "half": 103.16,
     "grid": 100.0,
-    "hold": 104.36
+    "hold": 106.32
    }
   }
  },
@@ -192,6 +192,13 @@
    "side": "MOVE UP",
    "price": 39.153999,
    "note": "price rose 5.0%+ above the ladder (37.16) while holding nothing - ladder moved up to start from 39.15"
+  },
+  {
+   "time": "2026-12-31T12:00:00Z",
+   "coin": "sol",
+   "side": "MOVE UP",
+   "price": 58.98,
+   "note": "price rose 5.0%+ above the ladder (55.51) while holding nothing - ladder moved up to start from 58.98"
   }
  ],
  "equity": [
@@ -327,7 +334,14 @@
    "half": 307.66,
    "grid": 300.0,
    "hold": 315.32
+  },
+  {
+   "time": "2026-12-31T13:00:49Z",
+   "start": 300.0,
+   "half": 308.66,
+   "grid": 300.0,
+   "hold": 317.33
   }
  ],
- "last_run": "2026-12-31T11:51:59Z"
+ "last_run": "2026-12-31T13:00:49Z"
 }

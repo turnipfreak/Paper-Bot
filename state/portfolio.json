@@ -1,15 +1,10 @@
 {
- "cash": 6704.216982108506,
+ "cash": 8274.765246573419,
  "positions": {
   "jumbo": {
    "units": 58.54398242393606,
    "cost_eur": 1594.41428872624,
    "since": "2026-12-21T09:06:41Z"
-  },
-  "eth": {
-   "units": 1.0182408799758549,
-   "cost_eur": 1586.7750198179833,
-   "since": "2026-12-31T01:02:06Z"
   }
  },
  "started": "2026-12-13T10:09:11Z",
@@ -18,24 +13,24 @@
   "athens": 2539.659912109375
  },
  "peak": 10016.931850705907,
- "last_run": "2026-12-31T11:50:04Z",
+ "last_run": "2026-12-31T12:58:53Z",
  "last_prices_eur": {
-  "silver": 36.0156,
+  "silver": 35.889,
   "silver_miners": 29.41,
   "oil": 86.31,
-  "nbg": 15.635,
-  "motor_oil": 53.3,
-  "jumbo": 27.74,
-  "gold": 304.2912,
-  "brent_crude": 84.4393,
+  "nbg": 15.605,
+  "motor_oil": 53.0,
+  "jumbo": 27.58,
+  "gold": 304.259,
+  "brent_crude": 84.1093,
   "eurusd": 1.0,
-  "gbpeur": 1.1999,
-  "dollar_index": 101.0392,
-  "gold_weekend_paxg": 3341.6511,
-  "gold_weekend_xaut": 3349.357,
-  "btc": 48152.7572,
-  "eth": 1547.1506,
-  "ltc": 39.2102,
-  "sol": 57.8667
+  "gbpeur": 1.2006,
+  "dollar_index": 101.0757,
+  "gold_weekend_paxg": 3335.3109,
+  "gold_weekend_xaut": 3342.6971,
+  "btc": 48082.4962,
+  "eth": 1545.5043,
+  "ltc": 39.2325,
+  "sol": 58.767
  }
 }

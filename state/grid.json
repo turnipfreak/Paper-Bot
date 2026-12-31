@@ -8,7 +8,7 @@
    "cash": 54.42187499999999,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-31T14:00:00Z",
+   "last_bar": "2026-12-31T15:00:00Z",
    "stopped_until": null,
    "round_trips": 8,
    "profit_eur": 5.046874999999982,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 38.50699996948242,
+   "last_price": 37.70899963378906,
    "paused": false
   },
   "eth": {
@@ -53,7 +53,7 @@
    "cash": 106.34018554687502,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2026-12-31T14:00:00Z",
+   "last_bar": "2026-12-31T15:00:00Z",
    "stopped_until": null,
    "round_trips": 10,
    "profit_eur": 6.340185546874984,
@@ -87,7 +87,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1526.81005859375,
+   "last_price": 1499.5400390625,
    "paused": false
   },
   "sol": {
@@ -95,10 +95,10 @@
    "name": "Solana",
    "ticker": "SOL-EUR",
    "start_cash": 100.0,
-   "cash": 103.140625,
+   "cash": 77.35546875,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2026-12-31T14:00:00Z",
+   "last_bar": "2026-12-31T15:00:00Z",
    "stopped_until": null,
    "round_trips": 5,
    "profit_eur": 3.140624999999986,
@@ -110,8 +110,8 @@
     {
      "buy": 57.505499553680416,
      "sell": 58.94313704252242,
-     "units": 0.0,
-     "cost": 0.0
+     "units": 0.44839461356091675,
+     "cost": 25.78515625
     },
     {
      "buy": 56.06786206483841,
@@ -132,7 +132,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 56.81999969482422,
+   "last_price": 56.11000061035156,
    "paused": false
   }
  },
@@ -668,6 +668,15 @@
    "side": "MOVE UP",
    "price": 58.98,
    "note": "price rose 5.0%+ above the ladder (55.75) while holding nothing - ladder moved up to start from 58.98"
+  },
+  {
+   "time": "2026-12-31T15:00:00Z",
+   "coin": "sol",
+   "side": "BUY",
+   "price": 57.5055,
+   "units": 0.44839461,
+   "value_eur": 25.79,
+   "note": "rung 1 bought the dip"
   }
  ],
  "equity": [
@@ -2908,7 +2917,13 @@
    "value": 312.94,
    "hold_value": 336.84,
    "start": 300.0
+  },
+  {
+   "time": "2026-12-31T16:56:46Z",
+   "value": 311.3,
+   "hold_value": 331.13,
+   "start": 300.0
   }
  ],
- "last_run": "2026-12-31T15:55:34Z"
+ "last_run": "2026-12-31T16:56:46Z"
 }

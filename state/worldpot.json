@@ -8,31 +8,31 @@
  "equity": [],
  "last_price": 173.13999938964844,
  "value": 0.0,
- "last_run": "2026-12-31T06:00:05Z",
+ "last_run": "2026-12-31T07:17:55Z",
  "next_note": "First payment on the first trading day of 2027-01.",
  "to_beat": [
   {
    "name": "Main bot",
    "since": "2026-12-13",
-   "test_pct": -0.82,
+   "test_pct": -0.93,
    "fund_pct": 4.93
   },
   {
    "name": "Crypto grid",
    "since": "2026-12-16",
-   "test_pct": 4.57,
+   "test_pct": 4.6,
    "fund_pct": 7.09
   },
   {
    "name": "Half-and-half",
    "since": "2026-12-30",
-   "test_pct": 2.65,
+   "test_pct": 2.45,
    "fund_pct": 0.57
   },
   {
    "name": "Silver volatility",
    "since": "2026-12-29",
-   "test_pct": -1.65,
+   "test_pct": -1.62,
    "fund_pct": 0.57
   }
  ]

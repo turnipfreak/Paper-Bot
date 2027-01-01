@@ -1,5 +1,5 @@
 {
- "time": "2027-01-01T05:04:43Z",
+ "time": "2027-01-01T06:00:33Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 86.31 is below its 50-day average (89.70); 20-day change -1.8%",
-   "news_score_24h": 33.5,
+   "news_score_24h": 34.5,
    "market_open": false,
    "price": 86.31,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,048.23 is below its 50-day average (53,515.27); 20-day change +4.5%",
-   "news_score_24h": 18.0,
+   "note": "price 49,098.90 is below its 50-day average (53,516.28); 20-day change +4.6%",
+   "news_score_24h": 14.0,
    "market_open": true,
-   "price": 49048.2305,
+   "price": 49098.8984,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,587.25 is below its 50-day average (1,595.04); 20-day change +9.6%",
-   "news_score_24h": -8.0,
+   "note": "price 1,591.58 is below its 50-day average (1,595.13); 20-day change +9.9%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 1587.25,
+   "price": 1591.58,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.54 is below its 50-day average (41.22); 20-day change +2.3%",
+   "note": "price 39.55 is below its 50-day average (41.22); 20-day change +2.3%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 39.543,
+   "price": 39.55,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.84 is below its 50-day average (64.60); 20-day change +4.5%",
+   "note": "price 59.81 is below its 50-day average (64.60); 20-day change +4.4%",
    "news_score_24h": -11.0,
    "market_open": true,
-   "price": 59.84,
+   "price": 59.81,
    "currency": "USD"
   }
  ],
@@ -173,12 +173,12 @@
    "items": 50
   },
   "Dollar & euro headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22dollar+index%22+OR+%22euro+dollar%22+OR+EUR%2FUSD+OR+forex&hl=en-"
   },
   "Pound headlines": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=sterling+OR+%22pound+euro%22+OR+GBP%2FEUR&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Reuters": {
    "ok": true,
@@ -265,29 +265,29 @@
    "items": 50
   },
   "RISK - liquidations, ETF flows & stablecoin depegs": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=crypto+liquidations+OR+%22ETF+outflows%22+OR+%22ETF+inflows%22+OR+%2"
   }
  },
  "news_scores_24h": {
   "silver": 6.0,
   "silver_miners": 6.0,
-  "oil": 33.5,
+  "oil": 34.5,
   "nbg": 0.0,
   "motor_oil": 18.5,
   "jumbo": 0.0,
   "gold": -0.5,
-  "brent_crude": 33.5,
+  "brent_crude": 34.5,
   "eurusd": 2.0,
   "gbpeur": -1.0,
   "dollar_index": 7.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 18.0,
-  "eth": -8.0,
+  "btc": 14.0,
+  "eth": -10.0,
   "ltc": -11.0,
   "sol": -11.0
  },
  "eurusd": 1.0551862716674805,
- "new_headlines": 21
+ "new_headlines": 13
 }

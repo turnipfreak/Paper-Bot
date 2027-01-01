@@ -8,7 +8,7 @@
    "cash": 54.42187499999999,
    "start_price": 36.5890007019043,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2027-01-01T07:00:00Z",
+   "last_bar": "2027-01-01T08:00:00Z",
    "stopped_until": null,
    "round_trips": 8,
    "profit_eur": 5.046874999999982,
@@ -42,7 +42,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 37.70000076293945,
+   "last_price": 37.86800003051758,
    "paused": true
   },
   "eth": {
@@ -53,7 +53,7 @@
    "cash": 79.75513916015626,
    "start_price": 1289.9300537109375,
    "started": "2026-12-15T18:14:22Z",
-   "last_bar": "2027-01-01T07:00:00Z",
+   "last_bar": "2027-01-01T08:00:00Z",
    "stopped_until": null,
    "round_trips": 10,
    "profit_eur": 6.340185546874984,
@@ -87,7 +87,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 1520.0,
+   "last_price": 1529.31005859375,
    "paused": false
   },
   "sol": {
@@ -98,7 +98,7 @@
    "cash": 51.5703125,
    "start_price": 50.18000030517578,
    "started": "2026-12-16T16:50:51Z",
-   "last_bar": "2027-01-01T07:00:00Z",
+   "last_bar": "2027-01-01T08:00:00Z",
    "stopped_until": null,
    "round_trips": 5,
    "profit_eur": 3.140624999999986,
@@ -132,7 +132,7 @@
      "cost": 0.0
     }
    ],
-   "last_price": 57.189998626708984,
+   "last_price": 57.5099983215332,
    "paused": false
   }
  },
@@ -3031,7 +3031,13 @@
    "value": 312.56,
    "hold_value": 334.84,
    "start": 300.0
+  },
+  {
+   "time": "2027-01-01T09:56:19Z",
+   "value": 313.23,
+   "hold_value": 336.66,
+   "start": 300.0
   }
  ],
- "last_run": "2027-01-01T08:57:36Z"
+ "last_run": "2027-01-01T09:56:19Z"
 }

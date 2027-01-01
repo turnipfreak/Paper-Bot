@@ -1,5 +1,5 @@
 {
- "time": "2027-01-01T12:58:17Z",
+ "time": "2027-01-01T13:59:50Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.20 is below its 50-day average (42.25); 20-day change -2.7%",
-   "news_score_24h": 2.0,
+   "news_score_24h": 0.0,
    "market_open": false,
    "price": 38.2,
    "currency": "USD"
@@ -17,7 +17,7 @@
    "name": "Silver miners (Global X Silver Miners UCITS, Xetra)",
    "action": "WAIT",
    "note": "market closed - price 29.41 is below its 50-day average (30.49); 20-day change -1.3%",
-   "news_score_24h": 0.0,
+   "news_score_24h": -2.0,
    "market_open": false,
    "price": 29.41,
    "currency": "EUR"
@@ -27,7 +27,7 @@
    "name": "Brent oil (WisdomTree Brent Crude Oil, Milan)",
    "action": "WAIT",
    "note": "market closed - price 86.31 is below its 50-day average (89.70); 20-day change -1.8%",
-   "news_score_24h": 29.0,
+   "news_score_24h": 33.5,
    "market_open": false,
    "price": 86.31,
    "currency": "EUR"
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 53.95 is below its 50-day average (57.89); 20-day change -8.0%",
-   "news_score_24h": 10.0,
+   "news_score_24h": 12.5,
    "market_open": false,
    "price": 53.95,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,315.34 is below its 50-day average (53,080.21); 20-day change +3.6%",
-   "news_score_24h": 3.0,
+   "note": "price 49,470.20 is below its 50-day average (53,083.31); 20-day change +3.9%",
+   "news_score_24h": -2.0,
    "market_open": true,
-   "price": 49315.3398,
+   "price": 49470.1992,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
-   "action": "WAIT",
-   "note": "price 1,613.12 is above its 50-day average (1,587.17); 20-day change +10.7% (inside the 2% buffer, so no change)",
+   "action": "BRAKE",
+   "note": "news brake on (score -10.0) - price 1,619.85 is above its 50-day average (1,587.31); 20-day change +11.1%",
    "news_score_24h": -10.0,
    "market_open": true,
-   "price": 1613.12,
+   "price": 1619.85,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.97 is below its 50-day average (41.03); 20-day change +0.3%",
-   "news_score_24h": -9.0,
+   "note": "price 40.15 is below its 50-day average (41.03); 20-day change +0.8%",
+   "news_score_24h": -10.0,
    "market_open": true,
-   "price": 39.969,
+   "price": 40.155,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 60.61 is below its 50-day average (64.17); 20-day change +6.2%",
-   "news_score_24h": -8.0,
+   "note": "price 60.92 is below its 50-day average (64.18); 20-day change +6.7%",
+   "news_score_24h": -9.0,
    "market_open": true,
-   "price": 60.61,
+   "price": 60.92,
    "currency": "USD"
   }
  ],
@@ -241,12 +241,12 @@
    "items": 50
   },
   "Ethereum news": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ethereum+OR+%22ETH+price%22+OR+%22ether+price%22&hl=en-GB&gl=GB&ceid"
   },
   "Bitcoin news": {
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=bitcoin+OR+%22BTC+price%22+when:2d&hl=en-GB&gl=GB&ceid=GB:en"
   },
   "Solana news": {
    "ok": true,
@@ -270,24 +270,24 @@
   }
  },
  "news_scores_24h": {
-  "silver": 2.0,
-  "silver_miners": 0.0,
-  "oil": 29.0,
+  "silver": 0.0,
+  "silver_miners": -2.0,
+  "oil": 33.5,
   "nbg": 0.0,
-  "motor_oil": 10.0,
+  "motor_oil": 12.5,
   "jumbo": 0.0,
-  "gold": 4.5,
-  "brent_crude": 29.0,
+  "gold": 4.0,
+  "brent_crude": 33.5,
   "eurusd": 4.0,
   "gbpeur": 0.0,
-  "dollar_index": 9.0,
+  "dollar_index": 7.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 3.0,
+  "btc": -2.0,
   "eth": -10.0,
-  "ltc": -9.0,
-  "sol": -8.0
+  "ltc": -10.0,
+  "sol": -9.0
  },
  "eurusd": 1.0551862716674805,
- "new_headlines": 37
+ "new_headlines": 27
 }

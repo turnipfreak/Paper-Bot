@@ -17,7 +17,7 @@
     "cash": 75.0,
     "start_price": 37.15599822998047,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2027-01-01T12:00:00Z",
+    "last_bar": "2027-01-01T13:00:00Z",
     "stopped_until": null,
     "round_trips": 0,
     "profit_eur": 0.0,
@@ -52,11 +52,11 @@
      }
     ]
    },
-   "last_price": 37.96200180053711,
+   "last_price": 38.185001373291016,
    "values": {
-    "half": 101.01,
-    "grid": 99.86,
-    "hold": 102.17
+    "half": 101.39,
+    "grid": 100.01,
+    "hold": 102.77
    }
   },
   "eth": {
@@ -73,13 +73,13 @@
     "name": "Ethereum",
     "ticker": "ETH-EUR",
     "start_cash": 100.0,
-    "cash": 75.0,
+    "cash": 100.625,
     "start_price": 1468.6800537109375,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2027-01-01T12:00:00Z",
+    "last_bar": "2027-01-01T13:00:00Z",
     "stopped_until": null,
-    "round_trips": 0,
-    "profit_eur": 0.0,
+    "round_trips": 1,
+    "profit_eur": 0.6249999999999964,
     "stops": 0,
     "fees_eur": 0.0,
     "centre": 1543.1300048828125,
@@ -88,8 +88,8 @@
      {
       "buy": 1504.5517547607421,
       "sell": 1542.1655486297605,
-      "units": 0.016616244619631293,
-      "cost": 25.0
+      "units": 0.0,
+      "cost": 0.0
      },
      {
       "buy": 1466.9379608917236,
@@ -111,11 +111,11 @@
      }
     ]
    },
-   "last_price": 1532.8699951171875,
+   "last_price": 1540.5699462890625,
    "values": {
-    "half": 102.42,
-    "grid": 100.47,
-    "hold": 104.37
+    "half": 102.76,
+    "grid": 100.62,
+    "hold": 104.89
    }
   },
   "sol": {
@@ -135,7 +135,7 @@
     "cash": 75.625,
     "start_price": 55.5099983215332,
     "started": "2026-12-30T18:53:06Z",
-    "last_bar": "2027-01-01T12:00:00Z",
+    "last_bar": "2027-01-01T13:00:00Z",
     "stopped_until": null,
     "round_trips": 1,
     "profit_eur": 0.6249999999999964,
@@ -170,11 +170,11 @@
      }
     ]
    },
-   "last_price": 57.630001068115234,
+   "last_price": 57.970001220703125,
    "values": {
-    "half": 102.25,
-    "grid": 100.68,
-    "hold": 103.82
+    "half": 102.63,
+    "grid": 100.83,
+    "hold": 104.43
    }
   }
  },
@@ -245,6 +245,16 @@
    "value_eur": 25.62,
    "pnl_eur": 0.62,
    "note": "rung 2 sold one step up"
+  },
+  {
+   "time": "2027-01-01T13:00:00Z",
+   "coin": "eth",
+   "side": "SELL",
+   "price": 1542.165549,
+   "units": 0.01661624,
+   "value_eur": 25.62,
+   "pnl_eur": 0.62,
+   "note": "rung 1 sold one step up"
   }
  ],
  "equity": [
@@ -548,7 +558,14 @@
    "half": 305.68,
    "grid": 301.01,
    "hold": 310.36
+  },
+  {
+   "time": "2027-01-01T14:02:15Z",
+   "start": 300.0,
+   "half": 306.78,
+   "grid": 301.46,
+   "hold": 312.1
   }
  ],
- "last_run": "2027-01-01T13:00:12Z"
+ "last_run": "2027-01-01T14:02:15Z"
 }

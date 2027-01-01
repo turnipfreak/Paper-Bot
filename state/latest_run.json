@@ -1,5 +1,5 @@
 {
- "time": "2026-12-31T23:41:36Z",
+ "time": "2027-01-01T01:13:05Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -7,7 +7,7 @@
    "name": "Silver (WisdomTree Physical Silver, London)",
    "action": "WAIT",
    "note": "market closed - price 38.20 is below its 50-day average (42.54); 20-day change -2.0%",
-   "news_score_24h": 8.0,
+   "news_score_24h": 9.0,
    "market_open": false,
    "price": 38.2,
    "currency": "USD"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 49,173.92 is below its 50-day average (53,517.78); 20-day change +4.8%",
-   "news_score_24h": 23.0,
+   "note": "price 49,141.53 is below its 50-day average (53,517.13); 20-day change +4.7%",
+   "news_score_24h": 26.0,
    "market_open": true,
-   "price": 49173.9219,
+   "price": 49141.5312,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,593.47 is below its 50-day average (1,595.16); 20-day change +10.0%",
-   "news_score_24h": -10.0,
+   "note": "price 1,591.01 is below its 50-day average (1,595.11); 20-day change +9.8%",
+   "news_score_24h": -7.0,
    "market_open": true,
-   "price": 1593.47,
+   "price": 1591.01,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 39.92 is below its 50-day average (41.23); 20-day change +3.3%",
-   "news_score_24h": -15.0,
+   "note": "price 39.90 is below its 50-day average (41.23); 20-day change +3.3%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 39.915,
+   "price": 39.903,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 59.55 is below its 50-day average (64.59); 20-day change +4.0%",
-   "news_score_24h": -15.0,
+   "note": "price 59.74 is below its 50-day average (64.59); 20-day change +4.3%",
+   "news_score_24h": -11.0,
    "market_open": true,
-   "price": 59.55,
+   "price": 59.74,
    "currency": "USD"
   }
  ],
@@ -114,7 +114,7 @@
   },
   "Silver miners news": {
    "ok": true,
-   "items": 35
+   "items": 34
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -270,24 +270,24 @@
   }
  },
  "news_scores_24h": {
-  "silver": 8.0,
+  "silver": 9.0,
   "silver_miners": 9.0,
   "oil": 26.0,
   "nbg": 0.0,
   "motor_oil": 15.5,
   "jumbo": 0.0,
-  "gold": -6.5,
+  "gold": -5.5,
   "brent_crude": 26.0,
-  "eurusd": 1.5,
+  "eurusd": 2.5,
   "gbpeur": -1.0,
-  "dollar_index": 4.5,
+  "dollar_index": 5.5,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": 23.0,
-  "eth": -10.0,
-  "ltc": -15.0,
-  "sol": -15.0
+  "btc": 26.0,
+  "eth": -7.0,
+  "ltc": -11.0,
+  "sol": -11.0
  },
  "eurusd": 1.0539628267288208,
- "new_headlines": 32
+ "new_headlines": 36
 }

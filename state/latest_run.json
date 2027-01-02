@@ -1,5 +1,5 @@
 {
- "time": "2027-01-02T01:02:36Z",
+ "time": "2027-01-02T01:59:18Z",
  "status": "Trading normally.",
  "decisions": [
   {
@@ -47,7 +47,7 @@
    "name": "Motor Oil Hellas",
    "action": "WAIT",
    "note": "market closed - price 53.95 is below its 50-day average (57.89); 20-day change -8.0%",
-   "news_score_24h": 5.0,
+   "news_score_24h": 6.0,
    "market_open": false,
    "price": 53.95,
    "currency": "EUR"
@@ -66,40 +66,40 @@
    "asset": "btc",
    "name": "Bitcoin",
    "action": "WAIT",
-   "note": "price 46,789.03 is below its 50-day average (53,029.69); 20-day change -1.7%",
-   "news_score_24h": -24.0,
+   "note": "price 47,126.40 is below its 50-day average (53,036.44); 20-day change -1.0%",
+   "news_score_24h": -27.0,
    "market_open": true,
-   "price": 46789.0312,
+   "price": 47126.3984,
    "currency": "USD"
   },
   {
    "asset": "eth",
    "name": "Ethereum",
    "action": "WAIT",
-   "note": "price 1,535.00 is below its 50-day average (1,585.61); 20-day change +5.3%",
+   "note": "price 1,546.03 is below its 50-day average (1,585.83); 20-day change +6.1%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 1535.0,
+   "price": 1546.03,
    "currency": "USD"
   },
   {
    "asset": "ltc",
    "name": "Litecoin",
    "action": "WAIT",
-   "note": "price 38.55 is below its 50-day average (41.00); 20-day change -3.2%",
+   "note": "price 38.72 is below its 50-day average (41.00); 20-day change -2.8%",
    "news_score_24h": -7.0,
    "market_open": true,
-   "price": 38.551,
+   "price": 38.721,
    "currency": "USD"
   },
   {
    "asset": "sol",
    "name": "Solana",
    "action": "WAIT",
-   "note": "price 57.56 is below its 50-day average (64.11); 20-day change +0.8%",
+   "note": "price 58.07 is below its 50-day average (64.12); 20-day change +1.7%",
    "news_score_24h": -5.0,
    "market_open": true,
-   "price": 57.56,
+   "price": 58.07,
    "currency": "USD"
   }
  ],
@@ -114,7 +114,7 @@
   },
   "Silver miners news": {
    "ok": true,
-   "items": 22
+   "items": 24
   },
   "US Federal Reserve (official)": {
    "ok": true,
@@ -274,7 +274,7 @@
   "silver_miners": -5.0,
   "oil": 20.0,
   "nbg": 0.0,
-  "motor_oil": 5.0,
+  "motor_oil": 6.0,
   "jumbo": 0.0,
   "gold": 1.0,
   "brent_crude": 20.0,
@@ -283,11 +283,11 @@
   "dollar_index": 1.0,
   "gold_weekend_paxg": 0.0,
   "gold_weekend_xaut": 0.0,
-  "btc": -24.0,
+  "btc": -27.0,
   "eth": -7.0,
   "ltc": -7.0,
   "sol": -5.0
  },
  "eurusd": 1.0544073581695557,
- "new_headlines": 44
+ "new_headlines": 26
 }
